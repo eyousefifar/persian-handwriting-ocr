@@ -1,0 +1,11 @@
+# dots.ocr HF path — transformers 4.5x (5.x broke generate on this machine)
+torch==2.6.0
+torchvision==0.21.0
+transformers==4.51.3
+tokenizers>=0.20,<0.22
+accelerate
+pillow
+qwen-vl-utils
+safetensors
+sentencepiece
+protobuf

@@ -1,0 +1,10 @@
+**grokking**
+
+# algorithms
+
+An *illustrated* guide for  
+programmers and other curious people
+
+Aditya Y. Bhargava
+
+![A black and white line drawing of a crowd of anthropomorphic mice. In the foreground, several mice are shown from the chest up, looking upwards. One mouse on the left wears a striped shirt and a tie. Another mouse in the center has a red star on its forehead. A mouse on the right wears glasses. In the background, a tall mouse wearing a dark suit and tie stands prominently, looking down at the crowd. The drawing is done in a sketchy, hand-drawn style with dense cross-hatching for the mice's fur and the background.](06d89000fca1c59691f289d12ae426e0_5_img.webp)![A small logo in the bottom right corner, consisting of two vertical white rectangles of equal height, resembling a stylized 'M' or a book spine.](06d89000fca1c59691f289d12ae426e0_6_img.webp)

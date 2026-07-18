@@ -1,0 +1,14 @@
+# DeepSeek-OCR official pin (eager attn; flash-attn optional)
+torch==2.6.0
+torchvision==0.21.0
+transformers==4.46.3
+tokenizers==0.20.3
+einops
+addict
+easydict
+pillow
+accelerate
+sentencepiece
+protobuf
+matplotlib
+requests

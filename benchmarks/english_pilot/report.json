@@ -1,0 +1,223 @@
+{
+  "generated_at": "2026-07-18T13:34:17",
+  "winner": "glm-ocr",
+  "scores": {
+    "glm-ocr": {
+      "ok_pages": 10,
+      "total_pages": 10,
+      "avg_chars": 2618.3,
+      "avg_seconds": 51.31,
+      "score": 125.15680519485474
+    },
+    "chandra_4bit": {
+      "ok_pages": 8,
+      "total_pages": 10,
+      "avg_chars": 1104.5,
+      "avg_seconds": 39.36,
+      "score": 90.25783131504059
+    }
+  },
+  "results": [
+    {
+      "engine": "glm-ocr",
+      "rel": "electronics/Forrest Mims - Getting Started in Electronics.pdf",
+      "page": 1,
+      "seconds": 58.154393434524536,
+      "chars": 765,
+      "error": null,
+      "preview": "GETTING STARTED IN ELECTRONICS\n\nBY\n\nFORREST M. MIMS, III\n\nFIRST PRINTING – 1983\nSECOND PRINTING – 1984\nTHIRD PRINTING – 1985\nFOURTH PRINTING – 1986\nFIFTH PRINTING – 1987\nSIXTH PRINTING – 1987\nSEVENTH PRINTING – 1988\nEIGHTH PRINTING – 1991\nNINTH PRINTING – 1991\nTENTH PRINTING – 1992\nELEVENTH PRINTING",
+      "has_latin": true
+    },
+    {
+      "engine": "glm-ocr",
+      "rel": "electronics/Forrest Mims - Getting Started in Electronics.pdf",
+      "page": 2,
+      "seconds": 53.889201402664185,
+      "chars": 1208,
+      "error": null,
+      "preview": "THIS BOOK IS FOR THE ENTERTAINMENT AND EDIFICATION OF ITS READERS. WHILE REASONABLE CARE HAS BEEN EXERCISED WITH RESPECT TO ITS ACCURACY, THE AUTHOR AND RADIO SHACK ASSUME NO RESPONSIBILITY FOR ERRORS, OMISSIONS OR SUITABILITY OF ITS CONTENTS FOR ANY APPLICATION. NEITHER DO WE ASSUME ANY LIABILITY F",
+      "has_latin": true
+    },
+    {
+      "engine": "glm-ocr",
+      "rel": "readings/Ordinary Men.pdf",
+      "page": 1,
+      "seconds": 52.76250147819519,
+      "chars": 243,
+      "error": null,
+      "preview": "ORDINARY MEN\n\nRESERVE POLICE BATTALION 101 AND THE FINAL SOLUTION IN POLAND\n\nChristopher R. Browning\nAaron Asher Books\nHarperCollins Publishers\nSTUDIO - SOCIAL SECURITY LIBRARY\nTHE INSTITUTE FOR ADVANCED STUDY\nFACULTAD DE NEW JERSEY CALIFORNIA",
+      "has_latin": true
+    },
+    {
+      "engine": "glm-ocr",
+      "rel": "readings/Ordinary Men.pdf",
+      "page": 2,
+      "seconds": 55.76309061050415,
+      "chars": 2998,
+      "error": null,
+      "preview": "PREFACE\n\nIn mid-March 1942 some 75 to 80 percent of all victims of the Holocaust were still alive, while 20 to 25 percent had perished. A mere eleven months later, in mid-February 1943, the percentages were exactly the reverse. At the core of the Holocaust was a short, intense wave of mass murder. T",
+      "has_latin": true
+    },
+    {
+      "engine": "glm-ocr",
+      "rel": "computer science/ceh_v11_lab_kaliboys.com.pdf",
+      "page": 1,
+      "seconds": 59.603450298309326,
+      "chars": 4153,
+      "error": null,
+      "preview": "Ethical Hacking and Countermeasures\n\nVersion 11\n\nLab Manual\n```markdown\n\nEthical Hacking and Countermeasures\n\nVersion 11\n\nLab Manual\n```\n```\nLab Manual\n```\n```\nLab Manual\n```\n```\nLab Manual\n```\nLab Manual\n```\nLab Manual\n```\nLab Manual\n```\nLab Manual\n```\nLab Manual\n```\nLab Manual\n```\nLab Manual\n```\nL",
+      "has_latin": true
+    },
+    {
+      "engine": "glm-ocr",
+      "rel": "computer science/ceh_v11_lab_kaliboys.com.pdf",
+      "page": 2,
+      "seconds": 57.304465770721436,
+      "chars": 3492,
+      "error": null,
+      "preview": "EC-Council\n\nCopyright © 2020 by EC-Council. All rights reserved. Except as permitted under the Copyright Act of 1976, no part of this publication may be reproduced or distributed in any form or by any means, or stored in a database or retrieval system, without the prior written permission of the pub",
+      "has_latin": true
+    },
+    {
+      "engine": "glm-ocr",
+      "rel": "computer science/grokking-algorithms-illustrated-programmers-curious.pdf",
+      "page": 1,
+      "seconds": 43.560853004455566,
+      "chars": 3262,
+      "error": null,
+      "preview": "grokking algorithms\n\nAn illustrated guide for programmers and other curious people\n\nAditya Y. Bhargava\n```markdown\n\ngrokking\nalgorithms\n\nAn illustrated guide for\nprogrammers and other curious people\n\nAditya Y. Bhargava\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n`",
+      "has_latin": true
+    },
+    {
+      "engine": "glm-ocr",
+      "rel": "computer science/grokking-algorithms-illustrated-programmers-curious.pdf",
+      "page": 2,
+      "seconds": 40.69111776351929,
+      "chars": 1166,
+      "error": null,
+      "preview": "grokking algorithms\nalgorithms\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-",
+      "has_latin": true
+    },
+    {
+      "engine": "glm-ocr",
+      "rel": "physics/azdoc.pl_physics-for-dummies.pdf",
+      "page": 1,
+      "seconds": 45.65034508705139,
+      "chars": 5748,
+      "error": null,
+      "preview": "Physics FOR DUMMIES®\n\nby Steven Holzner\n\nWILEY\nWiley Publishing, Inc.\nPhysics FOR DUMMIES®\n\nby Steven Holzner\nWILEY\nWiley Publishing, Inc.\nPhysics FOR DUMMIES®\n\nby Steven Holzner\nWILEY\nWiley Publishing, Inc.\nPhysics FOR DUMMIES®\n\nby Steven Holzner\nWILEY\nWiley Publishing, Inc.\nPhysics FOR DUMMIES®\n\nb",
+      "has_latin": true
+    },
+    {
+      "engine": "glm-ocr",
+      "rel": "physics/azdoc.pl_physics-for-dummies.pdf",
+      "page": 2,
+      "seconds": 45.71798372268677,
+      "chars": 3148,
+      "error": null,
+      "preview": "```markdown\n\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```",
+      "has_latin": true
+    },
+    {
+      "engine": "chandra_4bit",
+      "rel": "electronics/Forrest Mims - Getting Started in Electronics.pdf",
+      "page": 1,
+      "seconds": 42.836461544036865,
+      "chars": 461,
+      "error": null,
+      "preview": "# GETTING STARTED IN ELECTRONICS\n\nBY\n\nFORREST M. MIMS, III\n\nFIRST PRINTING - 1983  \nSECOND PRINTING - 1984  \nTHIRD PRINTING - 1985  \nFOURTH PRINTING - 1986  \nFIFTH PRINTING - 1987  \nSIXTH PRINTING - 1987  \nSEVENTH PRINTING - 1988  \nEIGHTH PRINTING - 1991  \nNINTH PRINTING - 1991  \nTENTH PRINTING - 19",
+      "has_latin": true
+    },
+    {
+      "engine": "chandra_4bit",
+      "rel": "electronics/Forrest Mims - Getting Started in Electronics.pdf",
+      "page": 2,
+      "seconds": 29.123122692108154,
+      "chars": 1555,
+      "error": null,
+      "preview": "![A cartoon drawing of a robot character with a square head, a smiling face, and a long neck. It is holding a pointer stick that points to a large rectangular sign. The sign has the words 'READ THIS...' written on it in a hand-drawn, blocky font. The robot is standing on a small base with four legs.",
+      "has_latin": true
+    },
+    {
+      "engine": "chandra_4bit",
+      "rel": "readings/Ordinary Men.pdf",
+      "page": 1,
+      "seconds": 157.52796912193298,
+      "chars": 3131,
+      "error": null,
+      "preview": "# ORDINARY MIEEN\n\n---\n\n---\n\nRESERVE POLICE BATTALION 101  \nAND THE FINAL SOLUTION IN POLAND\n\n---\n\n*Christopher R. Browning*\n\n![HarperCollins Publishers logo](80097238be48ac2553d5955ed35d8f33_4_img.webp)A small, dark, stylized logo consisting of three horizontal bars of varying lengths, resembling a ",
+      "has_latin": true
+    },
+    {
+      "engine": "chandra_4bit",
+      "rel": "readings/Ordinary Men.pdf",
+      "page": 2,
+      "seconds": 19.234116792678833,
+      "chars": 1009,
+      "error": null,
+      "preview": "## PREFACE\n\n---\n\nIn mid-March 1942 some 75 to 80 percent of all victims of the Holocaust were still alive, while 20 to 25 percent had perished. A mere eleven months later, in mid-February 1943, the percentages were exactly the reverse. At the core of the Holocaust was a short, intense wave of mass m",
+      "has_latin": true
+    },
+    {
+      "engine": "chandra_4bit",
+      "rel": "computer science/ceh_v11_lab_kaliboys.com.pdf",
+      "page": 1,
+      "seconds": 10.253351926803589,
+      "chars": 69,
+      "error": null,
+      "preview": "# **Ethical Hacking and Countermeasures**\n\nVersion 11\n\n**Lab Manual**",
+      "has_latin": true
+    },
+    {
+      "engine": "chandra_4bit",
+      "rel": "computer science/ceh_v11_lab_kaliboys.com.pdf",
+      "page": 2,
+      "seconds": 84.21211051940918,
+      "chars": 3593,
+      "error": null,
+      "preview": "## EC-Council\n\nCopyright © 2020 by EC-Council. All rights reserved. Except as permitted under the Copyright Act of 1976, no part of this publication may be reproduced or distributed in any form or by any means, or stored in a database or retrieval system, without the prior written permission of the ",
+      "has_latin": true
+    },
+    {
+      "engine": "chandra_4bit",
+      "rel": "computer science/grokking-algorithms-illustrated-programmers-curious.pdf",
+      "page": 1,
+      "seconds": 26.665343523025513,
+      "chars": 873,
+      "error": null,
+      "preview": "**grokking**\n\n# algorithms\n\nAn *illustrated* guide for  \nprogrammers and other curious people\n\nAditya Y. Bhargava\n\n![A black and white line drawing of a crowd of anthropomorphic mice. In the foreground, several mice are shown from the chest up, looking upwards. One mouse on the left wears a striped ",
+      "has_latin": true
+    },
+    {
+      "engine": "chandra_4bit",
+      "rel": "computer science/grokking-algorithms-illustrated-programmers-curious.pdf",
+      "page": 2,
+      "seconds": 3.5809595584869385,
+      "chars": 25,
+      "error": null,
+      "preview": "grokking  \n**algorithms**",
+      "has_latin": true
+    },
+    {
+      "engine": "chandra_4bit",
+      "rel": "physics/azdoc.pl_physics-for-dummies.pdf",
+      "page": 1,
+      "seconds": 14.355842590332031,
+      "chars": 192,
+      "error": null,
+      "preview": "*Physics*  \nFOR  \nDUMMIES®\n\nby Steven Holzner\n\n![Wiley logo](0212599b89285098dfebd0ba1a049289_3_img.webp)The Wiley logo, which is a stylized 'W' inside a circle.\n\nWILEY\n\nWiley Publishing, Inc.",
+      "has_latin": true
+    },
+    {
+      "engine": "chandra_4bit",
+      "rel": "physics/azdoc.pl_physics-for-dummies.pdf",
+      "page": 2,
+      "seconds": 5.795064210891724,
+      "chars": 137,
+      "error": null,
+      "preview": "![Blank white page](d4431144f24800d628695019952307ab_1_img.webp)A completely blank white page with no visible content, text, or markings.",
+      "has_latin": true
+    }
+  ],
+  "note": "Heuristic pilot on English/scan pages; use winner for KNOWIT_OCR_ENGINE_EN"
+}
