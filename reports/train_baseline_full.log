@@ -1,0 +1,100 @@
+reader v9: 181 characters, 48 px lines, 5.6 M parameters on cuda; autocast torch.bfloat16
+CTC loss on cuda
+data mphd (data/prepared/mphd/train.tsv, weight 1.0): 3521 lines, 0 held out; nothing left out
+data mr3z4_words (data/prepared/mr3z4_words/train.tsv, weight 1.0): 116138 lines, 0 held out; left out 19 too narrow, 6 unknown character [ۀ 6]
+data mr3z4_lines (data/prepared/mr3z4_lines/train.tsv, weight 1.0): 14639 lines, 0 held out; left out 81 too narrow, 6 unknown character [ۀ 6]
+data dastkhat (data/prepared/dastkhat/train.tsv, weight 1.0): 1692 lines, 0 held out; left out 198 too narrow
+training: 135990 lines, 319 batches an epoch, 4785 optimizer steps of 1 batches, warmup 239
+held-out lines before training:
+val epoch 1 step 0: CER 45.06%, WER 92.34%, exact 0.5% | dastkhat CER 67.20% | mphd CER 40.20% | mr3z4_lines CER 44.22% (best)
+step 100/4785 epoch 1: loss 1.9676, lr 4.23e-05, grad norm 1.98, 3626 lines/s
+step 200/4785 epoch 1: loss 1.3590, lr 8.41e-05, grad norm 0.93, 3911 lines/s
+step 300/4785 epoch 1: loss 1.0993, lr 1.00e-04, grad norm 0.76, 3401 lines/s
+epoch 1: 135990 lines, loss 1.4512, 3680 lines/s, 37.0 s
+val epoch 1 step 319: CER 26.01%, WER 70.99%, exact 3.7% | dastkhat CER 57.96% | mphd CER 24.74% | mr3z4_lines CER 21.75% (best)
+step 400/4785 epoch 2: loss 0.9777, lr 9.97e-05, grad norm 0.74, 3228 lines/s
+step 500/4785 epoch 2: loss 0.9407, lr 9.92e-05, grad norm 0.72, 3708 lines/s
+step 600/4785 epoch 2: loss 0.8543, lr 9.85e-05, grad norm 0.67, 3958 lines/s
+epoch 2: 135990 lines, loss 0.9098, 3645 lines/s, 37.3 s
+val epoch 2 step 638: CER 22.62%, WER 63.88%, exact 6.1% | dastkhat CER 56.38% | mphd CER 20.54% | mr3z4_lines CER 18.51% (best)
+step 700/4785 epoch 3: loss 0.8710, lr 9.75e-05, grad norm 0.71, 3523 lines/s
+step 800/4785 epoch 3: loss 0.8296, lr 9.63e-05, grad norm 0.69, 3723 lines/s
+step 900/4785 epoch 3: loss 0.7437, lr 9.49e-05, grad norm 0.65, 3800 lines/s
+epoch 3: 135990 lines, loss 0.7962, 3641 lines/s, 37.3 s
+val epoch 3 step 957: CER 20.93%, WER 60.69%, exact 7.8% | dastkhat CER 54.21% | mphd CER 18.35% | mr3z4_lines CER 17.17% (best)
+step 1000/4785 epoch 4: loss 0.7150, lr 9.32e-05, grad norm 0.72, 3196 lines/s
+step 1100/4785 epoch 4: loss 0.7654, lr 9.14e-05, grad norm 0.69, 3698 lines/s
+step 1200/4785 epoch 4: loss 0.7137, lr 8.94e-05, grad norm 0.64, 3657 lines/s
+epoch 4: 135990 lines, loss 0.7339, 3640 lines/s, 37.4 s
+val epoch 4 step 1276: CER 19.90%, WER 58.21%, exact 8.5% | dastkhat CER 52.33% | mphd CER 16.98% | mr3z4_lines CER 16.45% (best)
+step 1300/4785 epoch 5: loss 0.7866, lr 8.72e-05, grad norm 0.68, 3014 lines/s
+step 1400/4785 epoch 5: loss 0.6808, lr 8.48e-05, grad norm 0.61, 3752 lines/s
+step 1500/4785 epoch 5: loss 0.6916, lr 8.22e-05, grad norm 0.69, 3953 lines/s
+epoch 5: 135990 lines, loss 0.6921, 3646 lines/s, 37.3 s
+val epoch 5 step 1595: CER 19.22%, WER 56.48%, exact 9.4% | dastkhat CER 51.40% | mphd CER 16.15% | mr3z4_lines CER 15.88% (best)
+step 1600/4785 epoch 6: loss 0.6754, lr 7.95e-05, grad norm 0.54, 3022 lines/s
+step 1700/4785 epoch 6: loss 0.6823, lr 7.66e-05, grad norm 0.70, 3937 lines/s
+step 1800/4785 epoch 6: loss 0.6481, lr 7.36e-05, grad norm 0.65, 3344 lines/s
+step 1900/4785 epoch 6: loss 0.6547, lr 7.05e-05, grad norm 0.66, 3541 lines/s
+epoch 6: 135990 lines, loss 0.6598, 3615 lines/s, 37.6 s
+val epoch 6 step 1914: CER 18.77%, WER 55.25%, exact 9.7% | dastkhat CER 51.06% | mphd CER 15.52% | mr3z4_lines CER 15.51% (best)
+step 2000/4785 epoch 7: loss 0.6191, lr 6.73e-05, grad norm 0.62, 3403 lines/s
+step 2100/4785 epoch 7: loss 0.6312, lr 6.40e-05, grad norm 0.64, 3589 lines/s
+step 2200/4785 epoch 7: loss 0.6778, lr 6.07e-05, grad norm 0.69, 3485 lines/s
+epoch 7: 135990 lines, loss 0.6394, 3473 lines/s, 39.2 s
+val epoch 7 step 2233: CER 18.27%, WER 54.28%, exact 10.4% | dastkhat CER 50.50% | mphd CER 14.85% | mr3z4_lines CER 15.12% (best)
+step 2300/4785 epoch 8: loss 0.6450, lr 5.73e-05, grad norm 0.83, 3020 lines/s
+step 2400/4785 epoch 8: loss 0.6305, lr 5.39e-05, grad norm 0.65, 3888 lines/s
+step 2500/4785 epoch 8: loss 0.6017, lr 5.04e-05, grad norm 0.62, 3052 lines/s
+epoch 8: 135990 lines, loss 0.6207, 3487 lines/s, 39.0 s
+val epoch 8 step 2552: CER 18.05%, WER 53.50%, exact 11.0% | dastkhat CER 50.25% | mphd CER 14.66% | mr3z4_lines CER 14.89% (best)
+step 2600/4785 epoch 9: loss 0.5493, lr 4.70e-05, grad norm 0.66, 3021 lines/s
+step 2700/4785 epoch 9: loss 0.6112, lr 4.35e-05, grad norm 0.66, 3750 lines/s
+step 2800/4785 epoch 9: loss 0.6449, lr 4.01e-05, grad norm 0.71, 3776 lines/s
+epoch 9: 135990 lines, loss 0.6060, 3482 lines/s, 39.1 s
+val epoch 9 step 2871: CER 17.75%, WER 52.62%, exact 11.4% | dastkhat CER 50.09% | mphd CER 14.10% | mr3z4_lines CER 14.70% (best)
+step 2900/4785 epoch 10: loss 0.7101, lr 3.68e-05, grad norm 0.74, 2917 lines/s
+step 3000/4785 epoch 10: loss 0.6037, lr 3.35e-05, grad norm 0.66, 3899 lines/s
+step 3100/4785 epoch 10: loss 0.5860, lr 3.02e-05, grad norm 0.65, 3270 lines/s
+epoch 10: 135990 lines, loss 0.5989, 3501 lines/s, 38.8 s
+val epoch 10 step 3190: CER 17.63%, WER 52.29%, exact 11.5% | dastkhat CER 49.70% | mphd CER 14.02% | mr3z4_lines CER 14.60% (best)
+step 3200/4785 epoch 11: loss 0.5519, lr 2.71e-05, grad norm 0.50, 1593 lines/s
+step 3300/4785 epoch 11: loss 0.5936, lr 2.41e-05, grad norm 0.76, 3884 lines/s
+step 3400/4785 epoch 11: loss 0.6008, lr 2.12e-05, grad norm 0.63, 3260 lines/s
+step 3500/4785 epoch 11: loss 0.5853, lr 1.85e-05, grad norm 0.64, 3701 lines/s
+epoch 11: 135990 lines, loss 0.5906, 3512 lines/s, 38.7 s
+val epoch 11 step 3509: CER 17.60%, WER 52.30%, exact 11.7% | dastkhat CER 50.09% | mphd CER 13.91% | mr3z4_lines CER 14.55% (best)
+step 3600/4785 epoch 12: loss 0.6064, lr 1.58e-05, grad norm 0.65, 3328 lines/s
+step 3700/4785 epoch 12: loss 0.5778, lr 1.34e-05, grad norm 0.68, 3766 lines/s
+step 3800/4785 epoch 12: loss 0.5574, lr 1.11e-05, grad norm 0.62, 3532 lines/s
+epoch 12: 135990 lines, loss 0.5834, 3647 lines/s, 37.3 s
+val epoch 12 step 3828: CER 17.64%, WER 52.22%, exact 11.6% | dastkhat CER 49.96% | mphd CER 14.10% | mr3z4_lines CER 14.54%
+step 3900/4785 epoch 13: loss 0.5759, lr 9.06e-06, grad norm 0.63, 3498 lines/s
+step 4000/4785 epoch 13: loss 0.5882, lr 7.18e-06, grad norm 0.65, 3383 lines/s
+step 4100/4785 epoch 13: loss 0.5873, lr 5.50e-06, grad norm 0.70, 3865 lines/s
+epoch 13: 135990 lines, loss 0.5801, 3679 lines/s, 37.0 s
+val epoch 13 step 4147: CER 17.44%, WER 51.78%, exact 11.8% | dastkhat CER 49.51% | mphd CER 13.73% | mr3z4_lines CER 14.46% (best)
+step 4200/4785 epoch 14: loss 0.6154, lr 4.03e-06, grad norm 0.68, 3596 lines/s
+step 4300/4785 epoch 14: loss 0.5785, lr 2.78e-06, grad norm 0.64, 3972 lines/s
+step 4400/4785 epoch 14: loss 0.5519, lr 1.76e-06, grad norm 0.61, 3374 lines/s
+epoch 14: 135990 lines, loss 0.5777, 3683 lines/s, 36.9 s
+val epoch 14 step 4466: CER 17.52%, WER 52.02%, exact 11.9% | dastkhat CER 49.64% | mphd CER 13.94% | mr3z4_lines CER 14.46%
+step 4500/4785 epoch 15: loss 0.5517, lr 9.67e-07, grad norm 0.61, 3285 lines/s
+step 4600/4785 epoch 15: loss 0.5677, lr 4.08e-07, grad norm 0.66, 3817 lines/s
+step 4700/4785 epoch 15: loss 0.6034, lr 8.62e-08, grad norm 0.67, 3851 lines/s
+epoch 15: 135990 lines, loss 0.5758, 3696 lines/s, 36.8 s
+val epoch 15 step 4785: CER 17.53%, WER 52.08%, exact 11.8% | dastkhat CER 49.68% | mphd CER 13.95% | mr3z4_lines CER 14.47%
+done: 4785 steps, 2039850 lines in 567 s of training (3600 lines/s, peak 2.42 GiB of GPU memory); best CER 17.44% -> runs/baseline_full/best.safetensors
+[torch.onnx] Obtain model graph for `Reader([...]` with `torch.export.export(..., strict=False)`...
+[torch.onnx] Obtain model graph for `Reader([...]` with `torch.export.export(..., strict=False)`... ✅
+[torch.onnx] Run decompositions...
+/usr/lib/python3.12/copyreg.py:99: FutureWarning: `isinstance(treespec, LeafSpec)` is deprecated, use `isinstance(treespec, TreeSpec) and treespec.is_leaf()` instead.
+  return cls.__new__(cls, *args)
+[torch.onnx] Run decompositions... ✅
+[torch.onnx] Translate the graph into ONNX...
+[torch.onnx] Translate the graph into ONNX... ✅
+[torch.onnx] Optimize the ONNX graph...
+[torch.onnx] Optimize the ONNX graph... ✅
+/home/sixpath/Codes/OCR/.venv/lib/python3.12/site-packages/torch/onnx/_internal/exporter/_onnx_program.py:487: UserWarning: # The axis name: batch will not be used, since it shares the same shape constraints with another axis: batch.
+  rename_mapping = _dynamic_shapes.create_rename_mapping(
+runs/baseline_full/best.onnx: torch.export exporter, ONNX Runtime within 1.9e-06 of PyTorch

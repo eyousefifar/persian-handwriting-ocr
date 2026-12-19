@@ -1,0 +1,266 @@
+{
+ "ArefRuqaa/ArefRuqaa-Regular.ttf": {
+  "url": "https://raw.githubusercontent.com/google/fonts/0971bed9ebd93c249db44ee5a31ec097da47fe24/ofl/arefruqaa/ArefRuqaa-Regular.ttf",
+  "repository": "google/fonts",
+  "commit": "0971bed9ebd93c249db44ee5a31ec097da47fe24",
+  "license": "OFL-1.1"
+ },
+ "ArefRuqaa/OFL.txt": {
+  "url": "https://raw.githubusercontent.com/google/fonts/0971bed9ebd93c249db44ee5a31ec097da47fe24/ofl/arefruqaa/OFL.txt",
+  "repository": "google/fonts",
+  "commit": "0971bed9ebd93c249db44ee5a31ec097da47fe24",
+  "license": "OFL-1.1"
+ },
+ "Lalezar/Lalezar-Regular.ttf": {
+  "url": "https://raw.githubusercontent.com/google/fonts/0971bed9ebd93c249db44ee5a31ec097da47fe24/ofl/lalezar/Lalezar-Regular.ttf",
+  "repository": "google/fonts",
+  "commit": "0971bed9ebd93c249db44ee5a31ec097da47fe24",
+  "license": "OFL-1.1"
+ },
+ "Lalezar/OFL.txt": {
+  "url": "https://raw.githubusercontent.com/google/fonts/0971bed9ebd93c249db44ee5a31ec097da47fe24/ofl/lalezar/OFL.txt",
+  "repository": "google/fonts",
+  "commit": "0971bed9ebd93c249db44ee5a31ec097da47fe24",
+  "license": "OFL-1.1"
+ },
+ "Estedad/Estedad-Thin.ttf": {
+  "url": "https://raw.githubusercontent.com/aminabedi68/Estedad/cec98500d306944a613b4622f2f8cc126be6c864/fonts/ttf/Estedad-Thin.ttf",
+  "repository": "aminabedi68/Estedad",
+  "commit": "cec98500d306944a613b4622f2f8cc126be6c864",
+  "license": "OFL-1.1"
+ },
+ "Estedad/Estedad-ExtraLight.ttf": {
+  "url": "https://raw.githubusercontent.com/aminabedi68/Estedad/cec98500d306944a613b4622f2f8cc126be6c864/fonts/ttf/Estedad-ExtraLight.ttf",
+  "repository": "aminabedi68/Estedad",
+  "commit": "cec98500d306944a613b4622f2f8cc126be6c864",
+  "license": "OFL-1.1"
+ },
+ "Estedad/Estedad-Light.ttf": {
+  "url": "https://raw.githubusercontent.com/aminabedi68/Estedad/cec98500d306944a613b4622f2f8cc126be6c864/fonts/ttf/Estedad-Light.ttf",
+  "repository": "aminabedi68/Estedad",
+  "commit": "cec98500d306944a613b4622f2f8cc126be6c864",
+  "license": "OFL-1.1"
+ },
+ "Estedad/Estedad-Regular.ttf": {
+  "url": "https://raw.githubusercontent.com/aminabedi68/Estedad/cec98500d306944a613b4622f2f8cc126be6c864/fonts/ttf/Estedad-Regular.ttf",
+  "repository": "aminabedi68/Estedad",
+  "commit": "cec98500d306944a613b4622f2f8cc126be6c864",
+  "license": "OFL-1.1"
+ },
+ "Estedad/Estedad-Medium.ttf": {
+  "url": "https://raw.githubusercontent.com/aminabedi68/Estedad/cec98500d306944a613b4622f2f8cc126be6c864/fonts/ttf/Estedad-Medium.ttf",
+  "repository": "aminabedi68/Estedad",
+  "commit": "cec98500d306944a613b4622f2f8cc126be6c864",
+  "license": "OFL-1.1"
+ },
+ "Estedad/Estedad-SemiBold.ttf": {
+  "url": "https://raw.githubusercontent.com/aminabedi68/Estedad/cec98500d306944a613b4622f2f8cc126be6c864/fonts/ttf/Estedad-SemiBold.ttf",
+  "repository": "aminabedi68/Estedad",
+  "commit": "cec98500d306944a613b4622f2f8cc126be6c864",
+  "license": "OFL-1.1"
+ },
+ "Estedad/Estedad-Bold.ttf": {
+  "url": "https://raw.githubusercontent.com/aminabedi68/Estedad/cec98500d306944a613b4622f2f8cc126be6c864/fonts/ttf/Estedad-Bold.ttf",
+  "repository": "aminabedi68/Estedad",
+  "commit": "cec98500d306944a613b4622f2f8cc126be6c864",
+  "license": "OFL-1.1"
+ },
+ "Estedad/Estedad-ExtraBold.ttf": {
+  "url": "https://raw.githubusercontent.com/aminabedi68/Estedad/cec98500d306944a613b4622f2f8cc126be6c864/fonts/ttf/Estedad-ExtraBold.ttf",
+  "repository": "aminabedi68/Estedad",
+  "commit": "cec98500d306944a613b4622f2f8cc126be6c864",
+  "license": "OFL-1.1"
+ },
+ "Estedad/Estedad-Black.ttf": {
+  "url": "https://raw.githubusercontent.com/aminabedi68/Estedad/cec98500d306944a613b4622f2f8cc126be6c864/fonts/ttf/Estedad-Black.ttf",
+  "repository": "aminabedi68/Estedad",
+  "commit": "cec98500d306944a613b4622f2f8cc126be6c864",
+  "license": "OFL-1.1"
+ },
+ "Estedad/OFL.txt": {
+  "url": "https://raw.githubusercontent.com/aminabedi68/Estedad/cec98500d306944a613b4622f2f8cc126be6c864/OFL.txt",
+  "repository": "aminabedi68/Estedad",
+  "commit": "cec98500d306944a613b4622f2f8cc126be6c864",
+  "license": "OFL-1.1"
+ },
+ "Gandom/Gandom.ttf": {
+  "url": "https://raw.githubusercontent.com/rastikerdar/gandom-font/71fefea52f5b90616d227ff5c084b34c0e8c5c65/dist/Gandom.ttf",
+  "repository": "rastikerdar/gandom-font",
+  "commit": "71fefea52f5b90616d227ff5c084b34c0e8c5c65",
+  "license": "OFL-1.1"
+ },
+ "Gandom/LICENSE": {
+  "url": "https://raw.githubusercontent.com/rastikerdar/gandom-font/71fefea52f5b90616d227ff5c084b34c0e8c5c65/LICENSE",
+  "repository": "rastikerdar/gandom-font",
+  "commit": "71fefea52f5b90616d227ff5c084b34c0e8c5c65",
+  "license": "OFL-1.1"
+ },
+ "Parastoo/Parastoo.ttf": {
+  "url": "https://raw.githubusercontent.com/rastikerdar/parastoo-font/ab17e3b12fe84456c93e2d66e3e28231ae40c2de/dist/Parastoo.ttf",
+  "repository": "rastikerdar/parastoo-font",
+  "commit": "ab17e3b12fe84456c93e2d66e3e28231ae40c2de",
+  "license": "OFL-1.1"
+ },
+ "Parastoo/Parastoo-Bold.ttf": {
+  "url": "https://raw.githubusercontent.com/rastikerdar/parastoo-font/ab17e3b12fe84456c93e2d66e3e28231ae40c2de/dist/Parastoo-Bold.ttf",
+  "repository": "rastikerdar/parastoo-font",
+  "commit": "ab17e3b12fe84456c93e2d66e3e28231ae40c2de",
+  "license": "OFL-1.1"
+ },
+ "Parastoo/LICENSE": {
+  "url": "https://raw.githubusercontent.com/rastikerdar/parastoo-font/ab17e3b12fe84456c93e2d66e3e28231ae40c2de/LICENSE",
+  "repository": "rastikerdar/parastoo-font",
+  "commit": "ab17e3b12fe84456c93e2d66e3e28231ae40c2de",
+  "license": "OFL-1.1"
+ },
+ "Dastkhat/Dastkhat-Thin.ttf": {
+  "url": "https://raw.githubusercontent.com/dastyar-io/dastkhat-font/19f4a12b56a89567b07e02500f0e4aed670e3644/fonts/Main/Dastkhat/TTF/Dastkhat-Thin.ttf",
+  "repository": "dastyar-io/dastkhat-font",
+  "commit": "19f4a12b56a89567b07e02500f0e4aed670e3644",
+  "license": "OFL-1.1"
+ },
+ "Dastkhat/Dastkhat-ExtraLight.ttf": {
+  "url": "https://raw.githubusercontent.com/dastyar-io/dastkhat-font/19f4a12b56a89567b07e02500f0e4aed670e3644/fonts/Main/Dastkhat/TTF/Dastkhat-ExtraLight.ttf",
+  "repository": "dastyar-io/dastkhat-font",
+  "commit": "19f4a12b56a89567b07e02500f0e4aed670e3644",
+  "license": "OFL-1.1"
+ },
+ "Dastkhat/Dastkhat-Light.ttf": {
+  "url": "https://raw.githubusercontent.com/dastyar-io/dastkhat-font/19f4a12b56a89567b07e02500f0e4aed670e3644/fonts/Main/Dastkhat/TTF/Dastkhat-Light.ttf",
+  "repository": "dastyar-io/dastkhat-font",
+  "commit": "19f4a12b56a89567b07e02500f0e4aed670e3644",
+  "license": "OFL-1.1"
+ },
+ "Dastkhat/Dastkhat-Regular.ttf": {
+  "url": "https://raw.githubusercontent.com/dastyar-io/dastkhat-font/19f4a12b56a89567b07e02500f0e4aed670e3644/fonts/Main/Dastkhat/TTF/Dastkhat-Regular.ttf",
+  "repository": "dastyar-io/dastkhat-font",
+  "commit": "19f4a12b56a89567b07e02500f0e4aed670e3644",
+  "license": "OFL-1.1"
+ },
+ "Dastkhat/Dastkhat-Medium.ttf": {
+  "url": "https://raw.githubusercontent.com/dastyar-io/dastkhat-font/19f4a12b56a89567b07e02500f0e4aed670e3644/fonts/Main/Dastkhat/TTF/Dastkhat-Medium.ttf",
+  "repository": "dastyar-io/dastkhat-font",
+  "commit": "19f4a12b56a89567b07e02500f0e4aed670e3644",
+  "license": "OFL-1.1"
+ },
+ "Dastkhat/Dastkhat-SemiBold.ttf": {
+  "url": "https://raw.githubusercontent.com/dastyar-io/dastkhat-font/19f4a12b56a89567b07e02500f0e4aed670e3644/fonts/Main/Dastkhat/TTF/Dastkhat-SemiBold.ttf",
+  "repository": "dastyar-io/dastkhat-font",
+  "commit": "19f4a12b56a89567b07e02500f0e4aed670e3644",
+  "license": "OFL-1.1"
+ },
+ "Dastkhat/Dastkhat-Bold.ttf": {
+  "url": "https://raw.githubusercontent.com/dastyar-io/dastkhat-font/19f4a12b56a89567b07e02500f0e4aed670e3644/fonts/Main/Dastkhat/TTF/Dastkhat-Bold.ttf",
+  "repository": "dastyar-io/dastkhat-font",
+  "commit": "19f4a12b56a89567b07e02500f0e4aed670e3644",
+  "license": "OFL-1.1"
+ },
+ "Dastkhat/Dastkhat-ExtraBold.ttf": {
+  "url": "https://raw.githubusercontent.com/dastyar-io/dastkhat-font/19f4a12b56a89567b07e02500f0e4aed670e3644/fonts/Main/Dastkhat/TTF/Dastkhat-ExtraBold.ttf",
+  "repository": "dastyar-io/dastkhat-font",
+  "commit": "19f4a12b56a89567b07e02500f0e4aed670e3644",
+  "license": "OFL-1.1"
+ },
+ "Dastkhat/Dastkhat-Black.ttf": {
+  "url": "https://raw.githubusercontent.com/dastyar-io/dastkhat-font/19f4a12b56a89567b07e02500f0e4aed670e3644/fonts/Main/Dastkhat/TTF/Dastkhat-Black.ttf",
+  "repository": "dastyar-io/dastkhat-font",
+  "commit": "19f4a12b56a89567b07e02500f0e4aed670e3644",
+  "license": "OFL-1.1"
+ },
+ "Dastkhat/DastkhatRound-Light.ttf": {
+  "url": "https://raw.githubusercontent.com/dastyar-io/dastkhat-font/19f4a12b56a89567b07e02500f0e4aed670e3644/fonts/Main/DastkhatRound/TTF/DastkhatRound-Light.ttf",
+  "repository": "dastyar-io/dastkhat-font",
+  "commit": "19f4a12b56a89567b07e02500f0e4aed670e3644",
+  "license": "OFL-1.1"
+ },
+ "Dastkhat/DastkhatRound-Regular.ttf": {
+  "url": "https://raw.githubusercontent.com/dastyar-io/dastkhat-font/19f4a12b56a89567b07e02500f0e4aed670e3644/fonts/Main/DastkhatRound/TTF/DastkhatRound-Regular.ttf",
+  "repository": "dastyar-io/dastkhat-font",
+  "commit": "19f4a12b56a89567b07e02500f0e4aed670e3644",
+  "license": "OFL-1.1"
+ },
+ "Dastkhat/DastkhatRound-Medium.ttf": {
+  "url": "https://raw.githubusercontent.com/dastyar-io/dastkhat-font/19f4a12b56a89567b07e02500f0e4aed670e3644/fonts/Main/DastkhatRound/TTF/DastkhatRound-Medium.ttf",
+  "repository": "dastyar-io/dastkhat-font",
+  "commit": "19f4a12b56a89567b07e02500f0e4aed670e3644",
+  "license": "OFL-1.1"
+ },
+ "Dastkhat/DastkhatRound-SemiBold.ttf": {
+  "url": "https://raw.githubusercontent.com/dastyar-io/dastkhat-font/19f4a12b56a89567b07e02500f0e4aed670e3644/fonts/Main/DastkhatRound/TTF/DastkhatRound-SemiBold.ttf",
+  "repository": "dastyar-io/dastkhat-font",
+  "commit": "19f4a12b56a89567b07e02500f0e4aed670e3644",
+  "license": "OFL-1.1"
+ },
+ "Dastkhat/DastkhatRound-Bold.ttf": {
+  "url": "https://raw.githubusercontent.com/dastyar-io/dastkhat-font/19f4a12b56a89567b07e02500f0e4aed670e3644/fonts/Main/DastkhatRound/TTF/DastkhatRound-Bold.ttf",
+  "repository": "dastyar-io/dastkhat-font",
+  "commit": "19f4a12b56a89567b07e02500f0e4aed670e3644",
+  "license": "OFL-1.1"
+ },
+ "Dastkhat/DastkhatDots-Light.ttf": {
+  "url": "https://raw.githubusercontent.com/dastyar-io/dastkhat-font/19f4a12b56a89567b07e02500f0e4aed670e3644/fonts/Main/DastkhatDots/TTF/DastkhatDots-Light.ttf",
+  "repository": "dastyar-io/dastkhat-font",
+  "commit": "19f4a12b56a89567b07e02500f0e4aed670e3644",
+  "license": "OFL-1.1"
+ },
+ "Dastkhat/DastkhatDots-Regular.ttf": {
+  "url": "https://raw.githubusercontent.com/dastyar-io/dastkhat-font/19f4a12b56a89567b07e02500f0e4aed670e3644/fonts/Main/DastkhatDots/TTF/DastkhatDots-Regular.ttf",
+  "repository": "dastyar-io/dastkhat-font",
+  "commit": "19f4a12b56a89567b07e02500f0e4aed670e3644",
+  "license": "OFL-1.1"
+ },
+ "Dastkhat/DastkhatDots-Medium.ttf": {
+  "url": "https://raw.githubusercontent.com/dastyar-io/dastkhat-font/19f4a12b56a89567b07e02500f0e4aed670e3644/fonts/Main/DastkhatDots/TTF/DastkhatDots-Medium.ttf",
+  "repository": "dastyar-io/dastkhat-font",
+  "commit": "19f4a12b56a89567b07e02500f0e4aed670e3644",
+  "license": "OFL-1.1"
+ },
+ "Dastkhat/DastkhatDots-SemiBold.ttf": {
+  "url": "https://raw.githubusercontent.com/dastyar-io/dastkhat-font/19f4a12b56a89567b07e02500f0e4aed670e3644/fonts/Main/DastkhatDots/TTF/DastkhatDots-SemiBold.ttf",
+  "repository": "dastyar-io/dastkhat-font",
+  "commit": "19f4a12b56a89567b07e02500f0e4aed670e3644",
+  "license": "OFL-1.1"
+ },
+ "Dastkhat/DastkhatDots-Bold.ttf": {
+  "url": "https://raw.githubusercontent.com/dastyar-io/dastkhat-font/19f4a12b56a89567b07e02500f0e4aed670e3644/fonts/Main/DastkhatDots/TTF/DastkhatDots-Bold.ttf",
+  "repository": "dastyar-io/dastkhat-font",
+  "commit": "19f4a12b56a89567b07e02500f0e4aed670e3644",
+  "license": "OFL-1.1"
+ },
+ "Dastkhat/DastkhatBar-Light.ttf": {
+  "url": "https://raw.githubusercontent.com/dastyar-io/dastkhat-font/19f4a12b56a89567b07e02500f0e4aed670e3644/fonts/Main/DastkhatBar/TTF/DastkhatBar-Light.ttf",
+  "repository": "dastyar-io/dastkhat-font",
+  "commit": "19f4a12b56a89567b07e02500f0e4aed670e3644",
+  "license": "OFL-1.1"
+ },
+ "Dastkhat/DastkhatBar-Regular.ttf": {
+  "url": "https://raw.githubusercontent.com/dastyar-io/dastkhat-font/19f4a12b56a89567b07e02500f0e4aed670e3644/fonts/Main/DastkhatBar/TTF/DastkhatBar-Regular.ttf",
+  "repository": "dastyar-io/dastkhat-font",
+  "commit": "19f4a12b56a89567b07e02500f0e4aed670e3644",
+  "license": "OFL-1.1"
+ },
+ "Dastkhat/DastkhatBar-Medium.ttf": {
+  "url": "https://raw.githubusercontent.com/dastyar-io/dastkhat-font/19f4a12b56a89567b07e02500f0e4aed670e3644/fonts/Main/DastkhatBar/TTF/DastkhatBar-Medium.ttf",
+  "repository": "dastyar-io/dastkhat-font",
+  "commit": "19f4a12b56a89567b07e02500f0e4aed670e3644",
+  "license": "OFL-1.1"
+ },
+ "Dastkhat/DastkhatBar-SemiBold.ttf": {
+  "url": "https://raw.githubusercontent.com/dastyar-io/dastkhat-font/19f4a12b56a89567b07e02500f0e4aed670e3644/fonts/Main/DastkhatBar/TTF/DastkhatBar-SemiBold.ttf",
+  "repository": "dastyar-io/dastkhat-font",
+  "commit": "19f4a12b56a89567b07e02500f0e4aed670e3644",
+  "license": "OFL-1.1"
+ },
+ "Dastkhat/DastkhatBar-Bold.ttf": {
+  "url": "https://raw.githubusercontent.com/dastyar-io/dastkhat-font/19f4a12b56a89567b07e02500f0e4aed670e3644/fonts/Main/DastkhatBar/TTF/DastkhatBar-Bold.ttf",
+  "repository": "dastyar-io/dastkhat-font",
+  "commit": "19f4a12b56a89567b07e02500f0e4aed670e3644",
+  "license": "OFL-1.1"
+ },
+ "Dastkhat/OFL.txt": {
+  "url": "https://raw.githubusercontent.com/dastyar-io/dastkhat-font/19f4a12b56a89567b07e02500f0e4aed670e3644/OFL.txt",
+  "repository": "dastyar-io/dastkhat-font",
+  "commit": "19f4a12b56a89567b07e02500f0e4aed670e3644",
+  "license": "OFL-1.1"
+ }
+}

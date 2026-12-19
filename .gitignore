@@ -1,11 +1,12 @@
-.DS_Store
-.venvs/
-.cache/
-logs/
+# Large data and run artifacts (rebuild with scripts/)
+data/
+runs/
+checkpoints/
+fonts/
+words/
+.venv/
 __pycache__/
 *.pyc
-.venv/
-node_modules/
-.env
-.env.*
-*.log
+# Extra synthetic fonts are fetched by synth/fetch_fonts.py
+synth/fonts_extra/*
+!synth/fonts_extra/SOURCES.json

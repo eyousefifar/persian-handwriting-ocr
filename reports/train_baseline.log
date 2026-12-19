@@ -1,0 +1,17 @@
+reader v9: 181 characters, 48 px lines, 5.6 M parameters on cuda; autocast torch.bfloat16
+CTC loss on cuda
+data mphd (data/prepared/mphd/train.tsv, weight 1.0): 3521 lines, 0 held out; nothing left out
+data mr3z4_words (data/prepared/mr3z4_words/train.tsv, weight 1.0): 116138 lines, 0 held out; left out 19 too narrow, 6 unknown character [ۀ 6]
+data mr3z4_lines (data/prepared/mr3z4_lines/train.tsv, weight 1.0): 14639 lines, 0 held out; left out 81 too narrow, 6 unknown character [ۀ 6]
+data dastkhat (data/prepared/dastkhat/train.tsv, weight 1.0): 1692 lines, 0 held out; left out 198 too narrow
+training: 135990 lines, 319 batches an epoch, 3190 optimizer steps of 1 batches, warmup 160
+held-out lines before training:
+val epoch 1 step 0: CER 45.06%, WER 92.34%, exact 0.5% | dastkhat CER 67.20% | mphd CER 40.20% | mr3z4_lines CER 44.22% (best)
+step 50/3190 epoch 1: loss nan, lr 9.56e-05, grad norm nan, 2958 lines/s, 3 too narrow for their text
+step 100/3190 epoch 1: loss nan, lr 1.89e-04, grad norm nan, 3820 lines/s
+step 150/3190 epoch 1: loss nan, lr 2.83e-04, grad norm nan, 3685 lines/s
+step 200/3190 epoch 1: loss nan, lr 3.00e-04, grad norm nan, 3509 lines/s
+step 250/3190 epoch 1: loss nan, lr 2.99e-04, grad norm nan, 3713 lines/s
+step 300/3190 epoch 1: loss nan, lr 2.98e-04, grad norm nan, 3228 lines/s
+epoch 1: 135990 lines, loss nan, 3522 lines/s, 38.6 s
+val epoch 1 step 319: CER 100.00%, WER 100.00%, exact 0.0% | dastkhat CER 100.00% | mphd CER 100.00% | mr3z4_lines CER 100.00%

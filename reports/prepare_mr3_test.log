@@ -1,0 +1,48 @@
+2026-12-11 03:30:42 [     0.0s] preparing mr3z4: data in /home/sixpath/Codes/OCR/data, limit 20, 8 workers
+2026-12-11 03:30:42 [     0.0s] == mr3z4
+2026-12-11 03:30:43 [     0.7s] mr3z4 page hashes: 2/20
+2026-12-11 03:30:43 [     0.7s] mr3z4 page hashes: 4/20
+2026-12-11 03:30:43 [     0.7s] mr3z4 page hashes: 6/20
+2026-12-11 03:30:43 [     0.7s] mr3z4 page hashes: 8/20
+2026-12-11 03:30:43 [     0.7s] mr3z4 page hashes: 10/20
+2026-12-11 03:30:43 [     0.7s] mr3z4 page hashes: 12/20
+2026-12-11 03:30:43 [     0.7s] mr3z4 page hashes: 14/20
+2026-12-11 03:30:43 [     0.7s] mr3z4 page hashes: 16/20
+2026-12-11 03:30:43 [     0.7s] mr3z4 page hashes: 18/20
+2026-12-11 03:30:43 [     0.7s] mr3z4 page hashes: 20/20
+2026-12-11 03:30:44 [     1.6s] mr3z4 pages: 2/20
+2026-12-11 03:30:44 [     1.6s] mr3z4 pages: 4/20
+2026-12-11 03:30:44 [     1.6s] mr3z4 pages: 6/20
+2026-12-11 03:30:44 [     1.6s] mr3z4 pages: 8/20
+2026-12-11 03:30:44 [     1.7s] mr3z4 pages: 10/20
+2026-12-11 03:30:44 [     1.9s] mr3z4 pages: 12/20
+2026-12-11 03:30:44 [     1.9s] mr3z4 pages: 14/20
+2026-12-11 03:30:45 [     2.4s] mr3z4 pages: 16/20
+2026-12-11 03:30:45 [     2.5s] mr3z4 pages: 18/20
+2026-12-11 03:30:45 [     2.5s] mr3z4 pages: 20/20
+2026-12-11 03:30:45 [     2.5s] mr3z4_words/train.tsv: 1432 rows, 2 columns, all images present
+2026-12-11 03:30:45 [     2.5s]     data/prepared/mr3z4_words/train/page_0001_w_00001.png	:
+2026-12-11 03:30:45 [     2.5s]     data/prepared/mr3z4_words/train/page_0001_w_00009.png	دل
+2026-12-11 03:30:45 [     2.5s]     data/prepared/mr3z4_words/train/page_0001_w_00010.png	ریاضی
+2026-12-11 03:30:45 [     2.5s] mr3z4_words/val.tsv: 388 rows, 2 columns, all images present
+2026-12-11 03:30:45 [     2.5s]     data/prepared/mr3z4_words/val/page_0002_w_00001.png	:
+2026-12-11 03:30:45 [     2.5s]     data/prepared/mr3z4_words/val/page_0002_w_00003.png	یعنی
+2026-12-11 03:30:45 [     2.5s]     data/prepared/mr3z4_words/val/page_0002_w_00004.png	مجموع
+2026-12-11 03:30:45 [     2.5s] mr3z4_words/test.tsv: 379 rows, 2 columns, all images present
+2026-12-11 03:30:45 [     2.5s]     data/prepared/mr3z4_words/test/page_0000_w_00001.png	:
+2026-12-11 03:30:45 [     2.5s]     data/prepared/mr3z4_words/test/page_0000_w_00003.png	مدل
+2026-12-11 03:30:45 [     2.5s]     data/prepared/mr3z4_words/test/page_0000_w_00004.png	حمل
+2026-12-11 03:30:45 [     2.5s] mr3z4_lines/train.tsv: 141 rows, 2 columns, all images present
+2026-12-11 03:30:45 [     2.5s]     data/prepared/mr3z4_lines/train/page_0001_l000.png	دل ریاضی حمل و نقل به صورت زیر است :
+2026-12-11 03:30:45 [     2.5s]     data/prepared/mr3z4_lines/train/page_0001_l001.png	مقدار کالا و هزینه هر یک واحد :
+2026-12-11 03:30:45 [     2.5s]     data/prepared/mr3z4_lines/train/page_0001_l002.png	تذکر یک : چون در مدل حمل و نقل به دنبال کمترین هزینه حمل و نقل می باشیم
+2026-12-11 03:30:45 [     2.5s] mr3z4_lines/val.tsv: 30 rows, 2 columns, all images present
+2026-12-11 03:30:45 [     2.5s]     data/prepared/mr3z4_lines/val/page_0002_l000.png	یعنی مجموع کالایی که به مقصد وارد می شود برابر است با مجموع کل تقاضای
+2026-12-11 03:30:45 [     2.5s]     data/prepared/mr3z4_lines/val/page_0002_l001.png	تذکر سوم : تعریف متغیرها تصمیم که برابر است با :
+2026-12-11 03:30:45 [     2.5s]     data/prepared/mr3z4_lines/val/page_0002_l002.png	تذکر چهارم : در مسئله حمل و نقل فرض مهم آن است که مجموع مقدار کل عوضه با
+2026-12-11 03:30:45 [     2.5s] mr3z4_lines/test.tsv: 41 rows, 2 columns, all images present
+2026-12-11 03:30:45 [     2.5s]     data/prepared/mr3z4_lines/test/page_0000_l000.png	مدل حمل و نقل : همان طور که قبلاً گفته شد الگوریسم سیمپلکس می تواند برای
+2026-12-11 03:30:45 [     2.5s]     data/prepared/mr3z4_lines/test/page_0000_l001.png	حل مسائل برنامه ریزی خطی به کار گرفته شود . اگر مسئله دارای ساختار خاص باشد .
+2026-12-11 03:30:45 [     2.5s]     data/prepared/mr3z4_lines/test/page_0000_l002.png	از سایر روشها استفاده میشود .
+2026-12-11 03:30:45 [     2.5s] mr3z4_words: train 1432, val 388, test 379; summary /home/sixpath/Codes/OCR/data/prepared/summary.json
+2026-12-11 03:30:45 [     2.5s] mr3z4_lines: train 141, val 30, test 41; summary /home/sixpath/Codes/OCR/data/prepared/summary.json

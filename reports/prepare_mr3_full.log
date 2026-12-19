@@ -1,0 +1,81 @@
+2026-12-11 03:32:47 [     0.0s] preparing mr3z4: data in /home/sixpath/Codes/OCR/data, limit none, 8 workers
+2026-12-11 03:32:47 [     0.0s] == mr3z4
+2026-12-11 03:32:48 [     1.0s] mr3z4 page hashes: 111/1115
+2026-12-11 03:32:48 [     1.0s] mr3z4 page hashes: 222/1115
+2026-12-11 03:32:48 [     1.0s] mr3z4 page hashes: 333/1115
+2026-12-11 03:32:48 [     1.0s] mr3z4 page hashes: 444/1115
+2026-12-11 03:32:48 [     1.0s] mr3z4 page hashes: 555/1115
+2026-12-11 03:32:48 [     1.0s] mr3z4 page hashes: 666/1115
+2026-12-11 03:32:48 [     1.0s] mr3z4 page hashes: 777/1115
+2026-12-11 03:32:48 [     1.0s] mr3z4 page hashes: 888/1115
+2026-12-11 03:32:48 [     1.1s] mr3z4 page hashes: 999/1115
+2026-12-11 03:32:48 [     1.1s] mr3z4 page hashes: 1110/1115
+2026-12-11 03:32:48 [     1.1s] mr3z4 page hashes: 1115/1115
+2026-12-11 03:32:48 [     1.1s] mr3z4: page_0073 repeat the scan of page_0049 and are skipped
+2026-12-11 03:32:48 [     1.1s] mr3z4: page_0074 repeat the scan of page_0050 and are skipped
+2026-12-11 03:32:48 [     1.1s] mr3z4: page_0075 repeat the scan of page_0051 and are skipped
+2026-12-11 03:32:48 [     1.1s] mr3z4: page_0076 repeat the scan of page_0052 and are skipped
+2026-12-11 03:32:48 [     1.1s] mr3z4: page_0077 repeat the scan of page_0053 and are skipped
+2026-12-11 03:32:48 [     1.1s] mr3z4: page_0078 repeat the scan of page_0054 and are skipped
+2026-12-11 03:32:48 [     1.1s] mr3z4: page_0079 repeat the scan of page_0055 and are skipped
+2026-12-11 03:32:48 [     1.1s] mr3z4: page_0080 repeat the scan of page_0056 and are skipped
+2026-12-11 03:32:48 [     1.1s] mr3z4: page_0081 repeat the scan of page_0057 and are skipped
+2026-12-11 03:32:48 [     1.1s] mr3z4: page_0082 repeat the scan of page_0058 and are skipped
+2026-12-11 03:32:48 [     1.1s] mr3z4: page_0083 repeat the scan of page_0059 and are skipped
+2026-12-11 03:32:48 [     1.1s] mr3z4: page_0084 repeat the scan of page_0060 and are skipped
+2026-12-11 03:32:48 [     1.1s] mr3z4: page_0085 repeat the scan of page_0061 and are skipped
+2026-12-11 03:32:48 [     1.1s] mr3z4: page_0086 repeat the scan of page_0062 and are skipped
+2026-12-11 03:32:48 [     1.1s] mr3z4: page_0087 repeat the scan of page_0063 and are skipped
+2026-12-11 03:32:48 [     1.1s] mr3z4: page_0088 repeat the scan of page_0064 and are skipped
+2026-12-11 03:32:48 [     1.1s] mr3z4: page_0089 repeat the scan of page_0065 and are skipped
+2026-12-11 03:32:48 [     1.1s] mr3z4: page_0090 repeat the scan of page_0066 and are skipped
+2026-12-11 03:32:48 [     1.1s] mr3z4: page_0091 repeat the scan of page_0067 and are skipped
+2026-12-11 03:32:48 [     1.1s] mr3z4: page_0092 repeat the scan of page_0068 and are skipped
+2026-12-11 03:32:48 [     1.1s] mr3z4: page_0093 repeat the scan of page_0069 and are skipped
+2026-12-11 03:32:48 [     1.1s] mr3z4: page_0094 repeat the scan of page_0070 and are skipped
+2026-12-11 03:32:48 [     1.1s] mr3z4: page_0095 repeat the scan of page_0071 and are skipped
+2026-12-11 03:32:48 [     1.1s] mr3z4: page_0096 repeat the scan of page_0072 and are skipped
+2026-12-11 03:32:48 [     1.1s] mr3z4: page_0146 repeat the scan of page_0139 and are skipped
+2026-12-11 03:32:48 [     1.1s] mr3z4: page_0147 repeat the scan of page_0140 and are skipped
+2026-12-11 03:32:48 [     1.1s] mr3z4: page_0148 repeat the scan of page_0141 and are skipped
+2026-12-11 03:32:48 [     1.1s] mr3z4: page_0149 repeat the scan of page_0142 and are skipped
+2026-12-11 03:32:48 [     1.1s] mr3z4: page_0150 repeat the scan of page_0143 and are skipped
+2026-12-11 03:32:48 [     1.1s] mr3z4: page_0151 repeat the scan of page_0144 and are skipped
+2026-12-11 03:32:48 [     1.1s] mr3z4: page_0152 repeat the scan of page_0145 and are skipped
+2026-12-11 03:33:03 [    15.8s] mr3z4 pages: 108/1084
+2026-12-11 03:33:03 [    15.8s] mr3z4 pages: 216/1084
+2026-12-11 03:33:03 [    15.8s] mr3z4 pages: 324/1084
+2026-12-11 03:33:04 [    17.0s] mr3z4 pages: 432/1084
+2026-12-11 03:33:09 [    21.4s] mr3z4 pages: 540/1084
+2026-12-11 03:33:11 [    23.6s] mr3z4 pages: 648/1084
+2026-12-11 03:33:12 [    25.0s] mr3z4 pages: 756/1084
+2026-12-11 03:33:18 [    30.4s] mr3z4 pages: 864/1084
+2026-12-11 03:33:47 [    59.4s] mr3z4 pages: 972/1084
+2026-12-11 03:33:47 [    59.6s] mr3z4 pages: 1080/1084
+2026-12-11 03:33:47 [    59.6s] mr3z4 pages: 1084/1084
+2026-12-11 03:33:49 [    61.4s] mr3z4_words/train.tsv: 116163 rows, 2 columns, all images present
+2026-12-11 03:33:49 [    61.4s]     data/prepared/mr3z4_words/train/page_0001_w_00009.png	دل
+2026-12-11 03:33:49 [    61.4s]     data/prepared/mr3z4_words/train/page_0001_w_00010.png	ریاضی
+2026-12-11 03:33:49 [    61.4s]     data/prepared/mr3z4_words/train/page_0001_w_00011.png	حمل
+2026-12-11 03:33:49 [    61.6s] mr3z4_words/val.tsv: 26454 rows, 2 columns, all images present
+2026-12-11 03:33:49 [    61.6s]     data/prepared/mr3z4_words/val/page_0002_w_00003.png	یعنی
+2026-12-11 03:33:49 [    61.6s]     data/prepared/mr3z4_words/val/page_0002_w_00004.png	مجموع
+2026-12-11 03:33:49 [    61.6s]     data/prepared/mr3z4_words/val/page_0002_w_00005.png	کالایی
+2026-12-11 03:33:49 [    61.8s] mr3z4_words/test.tsv: 26276 rows, 2 columns, all images present
+2026-12-11 03:33:49 [    61.8s]     data/prepared/mr3z4_words/test/page_0000_w_00003.png	مدل
+2026-12-11 03:33:49 [    61.8s]     data/prepared/mr3z4_words/test/page_0000_w_00004.png	حمل
+2026-12-11 03:33:49 [    61.8s]     data/prepared/mr3z4_words/test/page_0000_w_00005.png	و
+2026-12-11 03:33:49 [    62.0s] mr3z4_lines/train.tsv: 14726 rows, 2 columns, all images present
+2026-12-11 03:33:49 [    62.0s]     data/prepared/mr3z4_lines/train/page_0001_l000.png	دل ریاضی حمل و نقل به صورت زیر است
+2026-12-11 03:33:49 [    62.0s]     data/prepared/mr3z4_lines/train/page_0001_l001.png	مقدار کالا و هزینه هر یک واحد
+2026-12-11 03:33:49 [    62.0s]     data/prepared/mr3z4_lines/train/page_0001_l002.png	تذکر یک
+2026-12-11 03:33:49 [    62.1s] mr3z4_lines/val.tsv: 3331 rows, 2 columns, all images present
+2026-12-11 03:33:49 [    62.1s]     data/prepared/mr3z4_lines/val/page_0002_l000.png	یعنی مجموع کالایی که به مقصد وارد می شود برابر است با مجموع کل تقاضای
+2026-12-11 03:33:49 [    62.1s]     data/prepared/mr3z4_lines/val/page_0002_l001.png	تذکر سوم
+2026-12-11 03:33:49 [    62.1s]     data/prepared/mr3z4_lines/val/page_0002_l002.png	تعریف متغیرها تصمیم که برابر است با
+2026-12-11 03:33:49 [    62.1s] mr3z4_lines/test.tsv: 3297 rows, 2 columns, all images present
+2026-12-11 03:33:49 [    62.1s]     data/prepared/mr3z4_lines/test/page_0000_l000.png	مدل حمل و نقل
+2026-12-11 03:33:49 [    62.1s]     data/prepared/mr3z4_lines/test/page_0000_l001.png	همان طور که قبلاً گفته شد الگوریسم سیمپلکس می تواند برای
+2026-12-11 03:33:49 [    62.1s]     data/prepared/mr3z4_lines/test/page_0000_l002.png	حل مسائل برنامه ریزی خطی به کار گرفته شود
+2026-12-11 03:33:49 [    62.1s] mr3z4_words: train 116163, val 26454, test 26276; summary /home/sixpath/Codes/OCR/data/prepared/summary.json
+2026-12-11 03:33:49 [    62.1s] mr3z4_lines: train 14726, val 3331, test 3297; summary /home/sixpath/Codes/OCR/data/prepared/summary.json

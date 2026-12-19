@@ -1,0 +1,26 @@
+2026-12-11 03:30:34 [     0.0s] preparing dastkhat: data in /home/sixpath/Codes/OCR/data, limit none, 8 workers
+2026-12-11 03:30:34 [     0.0s] == dastkhat
+2026-12-11 03:30:34 [     0.1s] dastkhat sentences: 278/2786
+2026-12-11 03:30:34 [     0.1s] dastkhat sentences: 556/2786
+2026-12-11 03:30:34 [     0.2s] dastkhat sentences: 834/2786
+2026-12-11 03:30:34 [     0.2s] dastkhat sentences: 1112/2786
+2026-12-11 03:30:34 [     0.2s] dastkhat sentences: 1390/2786
+2026-12-11 03:30:34 [     0.3s] dastkhat sentences: 1668/2786
+2026-12-11 03:30:34 [     0.3s] dastkhat sentences: 1946/2786
+2026-12-11 03:30:34 [     0.3s] dastkhat sentences: 2224/2786
+2026-12-11 03:30:34 [     0.4s] dastkhat sentences: 2502/2786
+2026-12-11 03:30:34 [     0.4s] dastkhat sentences: 2780/2786
+2026-12-11 03:30:34 [     0.4s] dastkhat sentences: 2786/2786
+2026-12-11 03:30:34 [     0.4s] dastkhat/train.tsv: 1890 rows, 2 columns, all images present
+2026-12-11 03:30:34 [     0.4s]     data/prepared/dastkhat/train/000001.jpg	الگوریتم‌ها مسائل را حل می‌کنند.
+2026-12-11 03:30:34 [     0.4s]     data/prepared/dastkhat/train/000002.jpg	هنر می‌تواند احساسات را بیان کند.
+2026-12-11 03:30:34 [     0.4s]     data/prepared/dastkhat/train/000003.jpg	آزمایش دقیق اساس علم است.
+2026-12-11 03:30:34 [     0.4s] dastkhat/val.tsv: 476 rows, 2 columns, all images present
+2026-12-11 03:30:34 [     0.4s]     data/prepared/dastkhat/val/000099.jpg	فیزیک قوانین حرکت را توضیح می‌دهد.
+2026-12-11 03:30:34 [     0.4s]     data/prepared/dastkhat/val/000100.jpg	شعله شمع در باد می‌لرزد.
+2026-12-11 03:30:34 [     0.4s]     data/prepared/dastkhat/val/000101.jpg	آسمان صاف نوید روزی آرام است.
+2026-12-11 03:30:34 [     0.4s] dastkhat/test.tsv: 420 rows, 2 columns, all images present
+2026-12-11 03:30:34 [     0.4s]     data/prepared/dastkhat/test/000197.jpg	موزه‌ها حافظه جمعی ما هستند.
+2026-12-11 03:30:34 [     0.4s]     data/prepared/dastkhat/test/000198.jpg	هر انسان حق آموزش دارد.
+2026-12-11 03:30:34 [     0.4s]     data/prepared/dastkhat/test/000199.jpg	کتابخانه محل آرامش من است.
+2026-12-11 03:30:34 [     0.4s] dastkhat: train 1890, val 476, test 420; summary /home/sixpath/Codes/OCR/data/prepared/summary.json

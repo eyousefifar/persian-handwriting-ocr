@@ -1,0 +1,39 @@
+{
+ "lines": 30747,
+ "characters": 286404,
+ "cer": 0.1361922319520677,
+ "wer": 0.3896806948862246,
+ "sequence_accuracy": 0.5912771977753927,
+ "sources": {
+  "dastkhat_crop": {
+   "lines": 420,
+   "characters": 16329,
+   "cer": 0.2390225978320779,
+   "wer": 0.6951672862453532,
+   "sequence_accuracy": 0.011904761904761904
+  },
+  "mphd": {
+   "lines": 754,
+   "characters": 59769,
+   "cer": 0.09379444193478224,
+   "wer": 0.38193698532044396,
+   "sequence_accuracy": 0.08753315649867374
+  },
+  "mr3z4_lines": {
+   "lines": 3297,
+   "characters": 113753,
+   "cer": 0.13323604652184998,
+   "wer": 0.41206372078130005,
+   "sequence_accuracy": 0.17955717318774644
+  },
+  "mr3z4_words": {
+   "lines": 26276,
+   "characters": 96553,
+   "cer": 0.14852982299876752,
+   "wer": 0.33729116718042396,
+   "sequence_accuracy": 0.6666539808189983
+  }
+ },
+ "seconds": 6.76231072700466,
+ "lines_per_second": 4546.818571529804
+}

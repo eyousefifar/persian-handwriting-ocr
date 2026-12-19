@@ -1,0 +1,109 @@
+HTR trainerThe trainer is built in `trainer/` and passes the requested smoke test on `data/prepared/mphd/train.tsv`; the full log is in `reports/omp_trainer.log`. Three things are not finished, listed at the end.
+
+## What was built
+
+- **`trainer/model.py`**: `Reader` copied verbatim from `ketab-ocr/train/finetune.py`, loads and saves the v9 safetensors format with its metadata, vectorised greedy decode.
+- **`trainer/metrics.py`**: CER, WER and exact-line rate, overall and per source.
+- **`trainer/data.py`**: TSV sources (file or folder with `labels.tsv`, `PATH:WEIGHT`), ketab-ocr preprocessing to 48 px with ink = 1, right pad 16, width buckets, dynamic padding, optional light augmentation, `visual_label` targets, unknown-character filtering.
+- **`trainer/train.py`**: GPU CTC, AMP bf16/fp16/off, AdamW, cosine with warmup, grad clip, accumulation, validation CER/WER, best checkpoint, resume, TensorBoard, lines/s in every log line.
+- **`trainer/eval.py`** and **`trainer/export.py`**: evaluation CLI and ONNX export with dynamic batch and width, metadata and a check against PyTorch under ONNX Runtime.
+
+All three run as `python -m trainer.train|eval|export` or as plain scripts.
+
+## Results
+
+- **Required test** — `python -m trainer.train --data data/prepared/mphd/train.tsv --limit 100 --epochs 5 --max-steps 20 --batch-pixels 16384 --log-every 2 --workers 0`:
+  - 20 optimizer steps on the GPU in 17 s, no OOM.
+  - Every loss finite; epoch mean 1.4146 → 1.1296.
+  - Held-out CER 40.00% → 31.05%.
+  - Lines/s ranged 25–550 on these tiny batches, since the first epoch pays cuDNN plan building for each new shape.
+- **Eval on `data/prepared/mphd/val.tsv`** (746 lines): v9 zero-shot CER 40.49%, WER 94.79%; after the 20-step run, CER 33.25%, WER 87.66%.
+- **Export**: 22.1 MB, `onnx.checker` passes, batch and width dynamic, metadata present. ONNX Runtime agrees with PyTorch to 1.8e-06, and `KetabOCR` loads the file and reads the upstream test line correctly.
+- **Throughput with defaults** (bf16, 64k px, 4 workers, 2000 synthetic lines): 530 lines/s in the cold first epoch, about 870–1050 after; peak 3.14 GiB. The synthetic set was made under `/tmp` because `data/prepared` only appeared at 03:30.
+- **Against upstream**: forward, decode, CTC targets and collate are identical to `finetune.py` on the released weights.
+- **CTC**: GPU and CPU agree (loss diff 0.0, grad diff 4.6e-5); 0.81 ms on GPU versus 10.5–11 ms on CPU for a 124-line batch.
+
+## Bugs found
+
+- **Hang with loader workers (fixed)**: with `--workers` above 0, which the default 4 is, the first epoch never started. OpenCV's worker threads do not survive the fork of a loader process; `cv2.setNumThreads(1)` at import fixes it. `reports/train_baseline.log`, not started by me, ends at "held-out lines before training" the same way, so that run likely needs starting again.
+- **TorchScript ONNX export was not dynamic (fixed)**: it failed in ONNX Runtime on any batch or width other than the traced one. That path now exports a wrapper and matches PyTorch to about 2e-06.
+- **Legacy exporter left the model in train mode (fixed)**: the parity check then reported 0.82.
+- **Sampler dropped whole sources (fixed)**: a source was presented nothing when its presentation count was an exact multiple of its size.
+- **Double validation (fixed)**: validation ran twice at the same step when `--max-steps` landed on a `--val-steps` multiple.
+- **`onnxscript`**: it was missing from `.venv` at first, so upstream's `finetune.save` would fail. It appeared at 03:32, not installed by me. Both export paths are verified.
+- **Path conventions differ**: `data/prepared/*.tsv` image paths are relative to the project root, upstream's to the TSV folder.
+
+## Not finished
+
+- fp16 + `--accumulate` + `PATH:WEIGHT` + `--unknown strip` were only seen starting, before they hit the hang; they were not re-run to completion. `--amp off` was also not repeated after the fix.
+- Several lines over 120 columns remain in `train.py`, `eval.py` and `export.py`.
+- Someone else edited `trainer/data.py` at 03:31 to add the project-root path fallback. I kept it; a missing image still surfaces as PIL's error on the project-root path only.
+- `/tmp/probe` and `/tmp/htr_smoke` still hold the throwaway scripts and run folders.
+ /tmp/htr_smoke/run_mphd/best.safetensors --data data/prepared/mphd/val.tsv
+    mphd  746 lines  60462 chars  CER 33.25%  WER 87.66%  exact 0.1%   (581 lines/s)  <- after only 20 steps on 90 lines
+  .venv/bin/python -m trainer.eval --weights models/pytorch/v9.safetensors --data /tmp/htr_smoke/val/train.tsv \
+      --data /tmp/htr_smoke/labels_folder --dump preds.tsv --json preds.json
+    labels_folder 100 lines CER 1.42% WER 7.80% exact 78.0% | val 50 lines CER 1.08% WER 7.45% exact 80.0%
+    all 150 lines CER 1.32% WER 7.70% exact 78.7%
+  .venv/bin/python -m trainer.export --weights /tmp/htr_smoke/run_mphd/best.safetensors --out /tmp/probe/mphd_best.onnx
+    22.1 MB, torch.export exporter, ONNX Runtime within 1.8e-06 of PyTorch
+    onnx.checker.check_model(full_check=True): ok | IR 10, opset 18 | image [batch,1,48,4*columns], widths [batch]
+    -> logprobs [batch,time,182], lengths [batch] | metadata alphabet/config/line_height/version
+    ketab_ocr.KetabOCR loads it (version v9-run_mphd) and reads ketab-ocr/tests/data/line.png as
+    'کتاب خواندن بهترین راه برای یادگیری است.'; ONNX Runtime runs batch 1 x 64 px.
+
+OTHER RUNS (after the last code change unless stated)
+  Defaults, 2000 synthetic lines, 4 workers:
+  .venv/bin/python -m trainer.train --data /tmp/htr_smoke/big/train.tsv --epochs 3 --val-share 0 --log-every 10 --out ...
+    78 steps; epoch means 0.1319 -> 0.0646 -> 0.0309; 530 lines/s in the first epoch (cold), 871-899 after, up to 1045;
+    peak 3.14 GiB of GPU memory; best.onnx within 1.4e-06 of PyTorch.
+  --workers 2 --augment --val-steps 2 --max-steps 8 (300 lines): validations at steps 2, 4, 6 and once at 8; val CER
+    3.52% -> 3.11%; exit 0.
+  --amp off (fp32) at 32768 px: started (autocast off, zero-shot val printed); that run hung on bug 7 and was not repeated.
+  --device cpu --preload-mb 0 (old code, workers 0): "CTC loss on cpu", 2 steps, losses 0.0012 and 0.0001.
+  Resume (old code, workers 0): run A (--max-steps 12 --val-steps 4) stopped at step 12; run B with --resume last.pt went on
+    in epoch 2 at steps 13-20, validated and checkpointed; val CER 0.00% as in an uninterrupted run.
+  Synthetic 100-line TSV (old code, workers 0): left out 5 unknown character [ي 4, ك 3]; val CER 1.46% -> 0.36%;
+    epoch mean loss 0.1632 -> 0.0535.
+  TorchScript export path (onnxscript hidden for the process): 1.5e-06 on 4 shapes, 2.1e-06 on 8 shapes (batch 1-33,
+    width 8-1600), IR 8, opset 18; KetabOCR reads 50 val lines identically from both exports.
+
+MEASUREMENTS
+  nn.CTCLoss on CUDA vs CPU (8 lines, mixed lengths): loss diff 0.0, grad diff 4.6e-5; 0.81 ms on GPU vs 10.5-11 ms on CPU
+  per 124-line batch (upstream copies every batch to the CPU). CUDA CTC takes float32 only: bf16/fp16 log-probs are cast on the GPU.
+  Train step, random inputs: fp32 1255 lines/s at 256 px wide, 596 at 512, 286 at 1024, 164 at 1600 (32k px);
+  bf16 2508 / 1234 / 587 / 349 (64k px); fp16 = bf16. Peak memory: bf16 2.1-2.2 GiB at 64k px, 4.1-4.3 GiB at 128k px;
+  fp32 6.1 GiB at 32k px and out of memory at 64k px -> use --batch-pixels 32768 for --amp off on 8 GB.
+  cudnn.benchmark = True: 13-49 lines/s (it tunes every new shape) -> left off. Padding to the bucket edge instead of the
+  batch widest line: no gain -> dynamic padding kept.
+  Preprocess: 15.3 ms/line with the ketab-ocr line crop, 1.4 ms/line with --no-crop (MPHD line 1137x74); header read 44 us/line.
+  torch.compile: +7% at 512 px, InductorError as soon as a second width appears -> not offered.
+
+BUGS FOUND
+  7. trainer (critical, fixed): with --workers > 0 (the default is 4) the first epoch never started - the run stopped after
+     the zero-shot validation and sat idle (E2, E3, E4 at 03:42-03:46). OpenCV's worker threads, started by preprocessing
+     in the main process, do not survive the fork of a loader process. Fix: cv2.setNumThreads(1) when trainer.data is
+     imported. Verified by the 4-worker runs above. reports/train_baseline.log (not started by this agent) ends at
+     "held-out lines before training" the same way and no baseline process was alive at 03:46: if it ran with workers > 0
+     it hit this and has to be started again.
+  1. trainer (fixed): WidthBatches presented no line of a source whose presentation count was an exact multiple of its size.
+  2. trainer (fixed): ONNX via the TorchScript exporter with dynamic_axes is not dynamic for this reader - every Reshape
+     carries the traced batch and width, and ONNX Runtime fails on any other shape. The TorchScript path now exports
+     DynamicReader (shapes from the input, attention written out).
+  3. trainer (fixed): the TorchScript exporter puts the module back into its own mode after tracing, which left the
+     PyTorch model in train mode (dropout) and made the parity check report 0.82.
+  4. Environment: onnxscript was not in .venv (03:05), so upstream finetune.save() (torch.onnx.export dynamo=True)
+     raises ModuleNotFoundError. At 03:32 onnxscript 0.7.2 appeared in .venv (not installed by this agent).
+  5. Data: data/prepared/*.tsv image paths are relative to the project root, upstream labels.tsv paths to the TSV folder.
+     At 03:31 someone else changed trainer/data.py read_tsv() to look next to the TSV, then in the project root; that change
+     was kept (only its docstring was completed) and is what made the mphd run work. A missing image still surfaces as
+     PIL's FileNotFoundError on the project-root path.
+  6. Upstream finetune.py: CTC on CPU, all images in RAM, no augmentation, schedule or mixed precision; lines with unknown
+     characters are dropped without a count; cuDNN CTC zeroes unreachable lines silently (the trainer counts and reports them).
+  8. trainer (fixed): a validation twice at the same step when --max-steps landed on a --val-steps multiple.
+
+NOT DONE
+  fp16 + --accumulate + PATH:WEIGHT + --unknown strip together were only seen starting (old code, then hung on bug 7);
+  each is plain code but the combination was not re-run to completion. --amp off at 32768 px was not repeated after the fix.
+  trainer/data.py was edited by another agent at 03:31. Lines over 120 columns remain in train.py, eval.py and export.py.
+  /tmp/probe and /tmp/htr_smoke hold the throwaway scripts and run folders.

@@ -1,0 +1,13 @@
+Persian Handwriting OCR
+Copyright (c) 2026 Erfan Yousefifar
+
+This project fine-tunes the Ketab OCR reader v9 from Ketab OCR
+(https://github.com/iw4p/ketab-ocr), Copyright iw4p and contributors,
+licensed under the Apache License, Version 2.0.
+
+The fine-tuned model weights in models/handwriting/ are a derivative of the
+Ketab OCR reader v9 and are distributed under the Apache License, Version 2.0.
+
+Research datasets (MPHD, MR3z4, DastKhat, POH-Db) and the open-licensed Persian
+fonts used by the synthetic handwriting engine keep their own licenses. None of
+those datasets or fonts are redistributed in this repository.

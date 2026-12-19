@@ -1,0 +1,2 @@
+ground-truth writepads: 168416
+rendered {'train': 31017, 'val': 7172, 'test': 9235} skipped {'empty': 154, 'partition': 2, 'alphabet': 52}

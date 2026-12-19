@@ -1,0 +1,35 @@
+reader v9: 181 characters, 48 px lines, 5.6 M parameters on cuda; autocast torch.bfloat16
+CTC loss on cuda
+data mphd (data/prepared/mphd/train.tsv, weight 1.0): 3521 lines, 0 held out; nothing left out
+data mr3z4_words (data/prepared/mr3z4_words/train.tsv, weight 1.0): 116138 lines, 0 held out; left out 19 too narrow, 6 unknown character [ۀ 6]
+data mr3z4_lines (data/prepared/mr3z4_lines/train.tsv, weight 1.0): 14639 lines, 0 held out; left out 81 too narrow, 6 unknown character [ۀ 6]
+data dastkhat (data/prepared/dastkhat/train.tsv, weight 1.0): 1692 lines, 0 held out; left out 198 too narrow
+training: 135990 lines, 634 batches an epoch, 200 optimizer steps of 1 batches, warmup 10
+held-out lines before training:
+val epoch 1 step 0: CER 40.20%, WER 95.00%, exact 0.4% | mphd CER 40.20% (best)
+step 20/200 epoch 1: loss 2.1262, lr 9.93e-05, grad norm 2.41, 2891 lines/s
+step 40/200 epoch 1: loss 1.5867, lr 9.40e-05, grad norm 1.28, 3113 lines/s
+step 60/200 epoch 1: loss 1.4389, lr 8.39e-05, grad norm 1.17, 3723 lines/s
+step 80/200 epoch 1: loss 1.4423, lr 7.01e-05, grad norm 1.19, 3850 lines/s
+step 100/200 epoch 1: loss 1.2773, lr 5.41e-05, grad norm 0.98, 3655 lines/s
+step 120/200 epoch 1: loss 1.2728, lr 3.77e-05, grad norm 1.09, 4811 lines/s
+step 140/200 epoch 1: loss 1.1985, lr 2.27e-05, grad norm 1.04, 3168 lines/s
+step 160/200 epoch 1: loss 1.2424, lr 1.05e-05, grad norm 1.57, 2774 lines/s
+step 180/200 epoch 1: loss 1.0449, lr 2.71e-06, grad norm 0.91, 2851 lines/s
+step 200/200 epoch 1: loss 1.3051, lr 0.00e+00, grad norm 1.19, 4301 lines/s
+epoch 1: 46538 lines, loss 1.3935, 3454 lines/s, 13.5 s
+val epoch 1 step 200: CER 28.28%, WER 84.93%, exact 0.7% | mphd CER 28.28% (best)
+done: 200 steps, 46538 lines in 13 s of training (3454 lines/s, peak 1.27 GiB of GPU memory); best CER 28.28% -> runs/debug2/best.safetensors
+[torch.onnx] Obtain model graph for `Reader([...]` with `torch.export.export(..., strict=False)`...
+[torch.onnx] Obtain model graph for `Reader([...]` with `torch.export.export(..., strict=False)`... ✅
+[torch.onnx] Run decompositions...
+/usr/lib/python3.12/copyreg.py:99: FutureWarning: `isinstance(treespec, LeafSpec)` is deprecated, use `isinstance(treespec, TreeSpec) and treespec.is_leaf()` instead.
+  return cls.__new__(cls, *args)
+[torch.onnx] Run decompositions... ✅
+[torch.onnx] Translate the graph into ONNX...
+[torch.onnx] Translate the graph into ONNX... ✅
+[torch.onnx] Optimize the ONNX graph...
+[torch.onnx] Optimize the ONNX graph... ✅
+/home/sixpath/Codes/OCR/.venv/lib/python3.12/site-packages/torch/onnx/_internal/exporter/_onnx_program.py:487: UserWarning: # The axis name: batch will not be used, since it shares the same shape constraints with another axis: batch.
+  rename_mapping = _dynamic_shapes.create_rename_mapping(
+runs/debug2/best.onnx: torch.export exporter, ONNX Runtime within 1.0e-06 of PyTorch

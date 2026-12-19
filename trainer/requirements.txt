@@ -1,0 +1,7 @@
+torch>=2.5
+safetensors
+onnx
+onnxruntime
+tensorboard
+editdistance
+onnxscript  # optional: torch.export-based ONNX export (what ketab-ocr ships with); the TorchScript exporter is used without it
