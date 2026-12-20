@@ -1,0 +1,54 @@
+epoch 1 step 200/1430 loss 3.762 lr 1.41e-04 6s
+epoch 1 step 400/1430 loss 3.322 lr 2.80e-04 13s
+epoch 1 step 600/1430 loss 3.137 lr 3.00e-04 21s
+epoch 1 step 800/1430 loss 3.027 lr 2.98e-04 29s
+epoch 1 step 1000/1430 loss 2.953 lr 2.96e-04 36s
+epoch 1 step 1200/1430 loss 2.894 lr 2.93e-04 44s
+epoch 1 step 1400/1430 loss 2.847 lr 2.90e-04 51s
+epoch 1: train 2.840 val 2.476 ppl 11.89 52s
+saved models/handwriting/charlm.pt
+epoch 2 step 200/1430 loss 2.476 lr 2.84e-04 7s
+epoch 2 step 400/1430 loss 2.447 lr 2.79e-04 14s
+epoch 2 step 600/1430 loss 2.424 lr 2.72e-04 22s
+epoch 2 step 800/1430 loss 2.402 lr 2.65e-04 29s
+epoch 2 step 1000/1430 loss 2.380 lr 2.58e-04 36s
+epoch 2 step 1200/1430 loss 2.363 lr 2.49e-04 44s
+epoch 2 step 1400/1430 loss 2.346 lr 2.40e-04 51s
+epoch 2: train 2.344 val 2.170 ppl 8.76 52s
+saved models/handwriting/charlm.pt
+epoch 3 step 200/1430 loss 2.183 lr 2.29e-04 8s
+epoch 3 step 400/1430 loss 2.201 lr 2.19e-04 14s
+epoch 3 step 600/1430 loss 2.191 lr 2.09e-04 21s
+epoch 3 step 800/1430 loss 2.183 lr 1.98e-04 29s
+epoch 3 step 1000/1430 loss 2.171 lr 1.87e-04 37s
+epoch 3 step 1200/1430 loss 2.166 lr 1.76e-04 45s
+epoch 3 step 1400/1430 loss 2.153 lr 1.64e-04 52s
+epoch 3: train 2.153 val 2.057 ppl 7.82 54s
+saved models/handwriting/charlm.pt
+epoch 4 step 200/1430 loss 2.098 lr 1.51e-04 9s
+epoch 4 step 400/1430 loss 2.099 lr 1.39e-04 16s
+epoch 4 step 600/1430 loss 2.098 lr 1.28e-04 23s
+epoch 4 step 800/1430 loss 2.082 lr 1.16e-04 32s
+epoch 4 step 1000/1430 loss 2.082 lr 1.05e-04 39s
+epoch 4 step 1200/1430 loss 2.073 lr 9.44e-05 48s
+epoch 4 step 1400/1430 loss 2.068 lr 8.39e-05 57s
+epoch 4: train 2.067 val 1.999 ppl 7.38 59s
+saved models/handwriting/charlm.pt
+epoch 5 step 200/1430 loss 2.031 lr 7.22e-05 8s
+epoch 5 step 400/1430 loss 2.020 lr 6.25e-05 16s
+epoch 5 step 600/1430 loss 2.019 lr 5.34e-05 23s
+epoch 5 step 800/1430 loss 2.028 lr 4.49e-05 29s
+epoch 5 step 1000/1430 loss 2.022 lr 3.69e-05 37s
+epoch 5 step 1200/1430 loss 2.019 lr 2.97e-05 44s
+epoch 5 step 1400/1430 loss 2.017 lr 2.32e-05 52s
+epoch 5: train 2.019 val 1.978 ppl 7.23 54s
+saved models/handwriting/charlm.pt
+epoch 6 step 200/1430 loss 2.000 lr 1.65e-05 8s
+epoch 6 step 400/1430 loss 1.996 lr 1.17e-05 15s
+epoch 6 step 600/1430 loss 2.004 lr 7.62e-06 24s
+epoch 6 step 800/1430 loss 2.002 lr 4.41e-06 33s
+epoch 6 step 1000/1430 loss 1.996 lr 2.06e-06 41s
+epoch 6 step 1200/1430 loss 2.000 lr 5.93e-07 51s
+epoch 6 step 1400/1430 loss 2.001 lr 1.07e-08 62s
+epoch 6: train 2.001 val 1.974 ppl 7.20 64s
+saved models/handwriting/charlm.pt

@@ -1,0 +1,136 @@
+{"id": "D0136", "match": true, "confidence": 0.72, "brief": "Line reads نتیجه‌گویی علمی به تجربه‌های تازه منجر / می‌شود; faint print but word sequence agrees."}
+{"id": "D0137", "match": true, "confidence": 0.7, "brief": "آسمان صاف برای بسیاری از موجودات اهمیت دارد fits; low-contrast scan, letter detail not fully legible."}
+{"id": "D0138", "match": true, "confidence": 0.88, "brief": "فناوری جدید با روش‌های جدید دائماً / پیشرفت می‌کند matches words, spacing and line break."}
+{"id": "D0139", "match": true, "confidence": 0.93, "brief": "Clear print: کارآفرینی فرصت‌های تازه‌ای برای رشد / ایجاد می‌کند; ZWNJ consistent."}
+{"id": "D0140", "match": true, "confidence": 0.68, "brief": "دانش تاریخی از تجربه نسل‌های گذشته / تأثیر می‌گیرد agrees; last word of line 1 is stylised/overlapped, read as گذشته."}
+{"id": "D0141", "match": true, "confidence": 0.9, "brief": "پروژه گروهی با داده‌های مناسب عملکرد / بهتری خواهد داشت matches."}
+{"id": "D0142", "match": false, "confidence": 0.45, "brief": "Image reads roughly رنگ‌ها روشن با انتخاب‌ها ... هنرمند / می‌گیرد; second line is short and no شکل is visible, and انتخاب looks without هنرمند-shaped suffix. Most likely the altered candidate; low-res limits certainty."}
+{"id": "D0143", "match": true, "confidence": 0.92, "brief": "سینمای ایرانی می‌تواند داستانی / انسانی را روایت کند matches exactly."}
+{"id": "D0144", "match": true, "confidence": 0.85, "brief": "Line reads پردازنده جدید با روش‌های جدید دائماً پیشرفت می‌کند; words, spacing and ZWNJ agree."}
+{"id": "D0145", "match": true, "confidence": 0.6, "brief": "Consistent with روش یادگیری می‌تواند دید انسان را گسترده‌تر کند; image is small/blurry so گسترده‌تر and final کند are low-certainty."}
+{"id": "D0146", "match": true, "confidence": 0.85, "brief": "گرم کردن بدن می‌تواند کیفیت زندگی را افزایش دهد matches word for word."}
+{"id": "D0147", "match": true, "confidence": 0.85, "brief": "زبان فارسی نقش مهمی در پیشرفت جامعه ایفا می‌کند matches; second line جامعه ایفا می‌کند."}
+{"id": "D0148", "match": true, "confidence": 0.7, "brief": "تلسکوپ بزرگ به فهم بهتر جهان کمک می‌کند fits the line, but a stamp/overlap covers part of it."}
+{"id": "D0149", "match": false, "confidence": 0.55, "brief": "Image is large script with about five segments and a dash-like connector; it does not look like the six-word گل سرخ زیبایی طبیعت را نشان می‌داد. Illegible in places, so not certain."}
+{"id": "D0150", "match": true, "confidence": 0.7, "brief": "کتاب ادبی در طول زمان ارزش خود را حفظ می‌کند fits; ادبی is slightly uncertain at this resolution."}
+{"id": "D0151", "match": true, "confidence": 0.6, "brief": "Fits نقاشی دیواری می‌تواند داستان‌/داستانی انسانی را روایت کند; image may read داستان‌های انسانی rather than داستانی انسانی."}
+{"id": "D0152", "match": true, "confidence": 0.9, "brief": "Image reads سطح زمین با روش‌های مختلف / مطالعه می‌شود. — matches."}
+{"id": "D0153", "match": true, "confidence": 0.85, "brief": "کتابخانه عمومی به درک بهتر مفاهیم کمک / می‌کند — matches; line break only."}
+{"id": "D0154", "match": true, "confidence": 0.8, "brief": "مغز انسان هر روز اطلاعات تازه‌ای درباره / آن به / می‌آید — matches."}
+{"id": "D0155", "match": true, "confidence": 0.85, "brief": "داستان انسانی می‌تواند احساسات / عمیقی ایجاد کند — matches."}
+{"id": "D0156", "match": true, "confidence": 0.85, "brief": "مطالعه عمیق فرصت تازه‌ای برای رشد / ایجاد می‌کند — matches."}
+{"id": "D0157", "match": true, "confidence": 0.9, "brief": "موزه‌های تاریخی برای نسل‌های آینده / ارزشمند است — matches."}
+{"id": "D0158", "match": false, "confidence": 0.6, "brief": "First word in image is a single book-word, کتاب‌های-like (کتاب‌های), not موزه‌های; otherwise identical to D0157."}
+{"id": "D0159", "match": true, "confidence": 0.9, "brief": "کتاب‌های تاریخی برای نسل‌های آینده / ارزشمند است — matches."}
+{"id": "D0160", "match": true, "confidence": 0.8, "brief": "Faint but word order and count match: نسیم عصرگاهی بخشی از چرخه طبیعی زندگی است."}
+{"id": "D0161", "match": true, "confidence": 0.75, "brief": "Faint; matches مهارت نوشتن به درک بهتر مفاهیم / کمک می‌کند."}
+{"id": "D0162", "match": true, "confidence": 0.75, "brief": "Clear print; matches, ZWNJ in نسل‌های consistent with image spacing."}
+{"id": "D0163", "match": true, "confidence": 0.9, "brief": "Clear print; exact match."}
+{"id": "D0164", "match": true, "confidence": 0.75, "brief": "Faint; matches بازی حرکتی با انتخاب‌های روزانه ارتباط دارد."}
+{"id": "D0165", "match": true, "confidence": 0.8, "brief": "Faint; matches شهرهای قدیمی به شناخت گذشته / کمک می‌کند."}
+{"id": "D0166", "match": true, "confidence": 0.85, "brief": "Clear print; matches نوآوری تازه فرصت‌های تازه‌ای برای / رشد ایجاد می‌کند."}
+{"id": "D0167", "match": true, "confidence": 0.7, "brief": "Faint; matches مدیریت زمان فرصت‌های تازه‌ای برای / رشد ایجاد می‌کند; first word read as مدیریت at low resolution."}
+{"id": "D0168", "match": true, "confidence": 0.88, "brief": "Image reads ادبیات معاصر می‌تواند احساسات عمیقی ایجاد کند; wording and spacing agree."}
+{"id": "D0169", "match": true, "confidence": 0.85, "brief": "Image reads رنگ‌های روشن با انتخاب‌های هنرمند شکل می‌گیرد; ZWNJ forms consistent with joined handwriting."}
+{"id": "D0170", "match": false, "confidence": 0.8, "brief": "Image line includes خود: 'چالش‌های خاصی خود را دارد'; candidate omits خود."}
+{"id": "D0171", "match": true, "confidence": 0.8, "brief": "Image reads نسل‌های آینده داستان‌های زیادی برای گفتن دارد; faint pencil but letters fit."}
+{"id": "D0172", "match": true, "confidence": 0.9, "brief": "Clear ink line matches ورودی غیرمنتظره با داده‌های مناسب عملکرد بهتری خواهد داشت."}
+{"id": "D0173", "match": true, "confidence": 0.8, "brief": "Image reads یادگیری واقعی با تمرین مداوم بهتر می‌شود; word order and letters fit."}
+{"id": "D0174", "match": true, "confidence": 0.88, "brief": "Image reads آگاهی از گذشته به ساختن آینده کمک می‌کند; matches."}
+{"id": "D0175", "match": true, "confidence": 0.85, "brief": "Image reads مادربزرگ خاطرات شیرین گذشته را تعریف کرد; مادربزرگ written closed, matches."}
+{"id": "D0176", "match": true, "confidence": 0.85, "brief": "Lines read 'گرم کردن بدن می‌تواند کیفیت زندگی را / افزایش دهد.'; consistent."}
+{"id": "D0177", "match": true, "confidence": 0.9, "brief": "Both lines agree word for word."}
+{"id": "D0178", "match": true, "confidence": 0.8, "brief": "Agrees; small grey print, but words align."}
+{"id": "D0179", "match": false, "confidence": 0.6, "brief": "Image reads 'صدای پرندگان صدای دلنشین در فضا'; candidate has 'صدایی' (extra ی)."}
+{"id": "D0180", "match": true, "confidence": 0.85, "brief": "Both lines agree, including 'بهتر پیش می‌رود'."}
+{"id": "D0181", "match": true, "confidence": 0.85, "brief": "Agrees; 'نمونه‌های پژوهش ... تغییر می‌کند'."}
+{"id": "D0182", "match": true, "confidence": 0.85, "brief": "Single line agrees."}
+{"id": "D0183", "match": true, "confidence": 0.8, "brief": "Agrees; faint small print but words align."}
+{"id": "D0184", "match": true, "confidence": 0.8, "brief": "Line reads دانش‌آموز خلاق فرصت تازه‌ای برای رشد ایجاد می‌کند; word count and shapes fit (image faint)."}
+{"id": "D0185", "match": true, "confidence": 0.75, "brief": "فعالیت بدنی با انتخاب‌های روزانه ارتباط دارد fits visible shapes; two-line layout."}
+{"id": "D0186", "match": true, "confidence": 0.9, "brief": "Clear image; اثر ماندگار برای هر مخاطب معنای متفاوتی دارد matches word for word."}
+{"id": "D0187", "match": true, "confidence": 0.75, "brief": "صدای بلند نقش مهمی در طبیعت دارد consistent with visible words (صدای بلند ... طبیعت ... دارد)."}
+{"id": "D0188", "match": true, "confidence": 0.85, "brief": "هنرمند با دقت جزئیات تصویر را طراحی کرد matches visible line."}
+{"id": "D0189", "match": true, "confidence": 0.6, "brief": "Image very faint; word count and legible fragments (قدیمی، داستانی، روایت کند) are consistent."}
+{"id": "D0190", "match": false, "confidence": 0.85, "brief": "Image shows برنامه‌ریزی دقیق م ریز/به‌锤 ... سنجیده (تدبیر/تجزیه) نیاز دارد — no repeated برنامه‌ریزی دقیق phrase; candidate differs in middle words."}
+{"id": "D0191", "match": true, "confidence": 0.7, "brief": "بازی کودکان از بسیاری از مشکلات جلوگیری می‌کند fits visible shapes; top of line slightly cropped."}
+{"id": "D0192", "match": true, "confidence": 0.7, "brief": "Line reads پایگاه داده رابطه‌ای برای حل مسائل پیچیده / به کار می‌رود; low-res scan but consistent."}
+{"id": "D0193", "match": true, "confidence": 0.75, "brief": "تمدن‌های بزرگ از تجربه نسل‌های گذشته تأثیر / می‌گیرد matches visible words."}
+{"id": "D0194", "match": true, "confidence": 0.85, "brief": "پژوهش علمی با پرسشگری و کنجکاوی آغاز / می‌شود matches line breaks and words."}
+{"id": "D0195", "match": true, "confidence": 0.85, "brief": "همکاری گروهی برای نسل‌های آینده / ارزشمند است matches."}
+{"id": "D0196", "match": true, "confidence": 0.8, "brief": "Same sentence as D0194; image reads پژوهش علمی با پرسشگری و کنجکاوی / آغاز می‌شود."}
+{"id": "D0197", "match": false, "confidence": 0.85, "brief": "Handwritten line is different: contains آزمون، نیمه‌های، پرسشگری و کنجکاوی in a different order; not پژوهش علمی ... آغاز می‌شود."}
+{"id": "D0198", "match": true, "confidence": 0.8, "brief": "آزمون آموزشی با پرسشگری و کنجکاوی / آغاز می‌شود matches visible words."}
+{"id": "D0199", "match": true, "confidence": 0.75, "brief": "الگوریتم سریع می‌تواند سرعت کار را / افزایش دهد matches two-line layout."}
+{"id": "D0200", "match": true, "confidence": 0.85, "brief": "Two lines; words and شگفت‌زده spacing consistent with image."}
+{"id": "D0201", "match": true, "confidence": 0.8, "brief": "Faint grey scan, but word sequence appears to match."}
+{"id": "D0202", "match": true, "confidence": 0.85, "brief": "Line matches; image ends with a comma-like mark before second line."}
+{"id": "D0203", "match": true, "confidence": 0.8, "brief": "Words and برگ‌ها ZWNJ plausible; second line ایجاد کرد."}
+{"id": "D0204", "match": true, "confidence": 0.85, "brief": "Matches; می‌کند on second line."}
+{"id": "D0205", "match": true, "confidence": 0.55, "brief": "Low-res: roughly consistent, middle words hard to verify."}
+{"id": "D0206", "match": false, "confidence": 0.55, "brief": "Image first word looks like رابطه (not رابط) and word before line break looks like بیشتر/کمتر, not absent; candidate likely altered."}
+{"id": "D0207", "match": true, "confidence": 0.8, "brief": "Matches; ساده‌تر کند on second line."}
+{"id": "D0208", "match": true, "confidence": 0.75, "brief": "Line reads شهر تاریخی بخشی از هویت مردم را شکل می‌دهد; words and order agree."}
+{"id": "D0209", "match": true, "confidence": 0.9, "brief": "Clear print: غذای تازه باید با شرایط هر فرد هماهنگ باشد; exact match."}
+{"id": "D0210", "match": false, "confidence": 0.6, "brief": "Image first word appears برنامه‌ای (with ی after ه), candidate has برنامه; rest (کاربردی باید به‌طور منظم آزمایش شود) agrees. Low-res image, so moderate confidence."}
+{"id": "D0211", "match": true, "confidence": 0.7, "brief": "یک ایده خوب می‌تواند آغاز یک پروژه بزرگ باشد; word count and shape agree, faint image."}
+{"id": "D0212", "match": true, "confidence": 0.75, "brief": "سلامت جسم از بسیاری از مشکلات جلوگیری می‌کند; line breaks after مشکلات, text agrees."}
+{"id": "D0213", "match": true, "confidence": 0.9, "brief": "Clear print: آموزش عمومی با پرسشگری و کنجکاوی آغاز می‌شود; exact match."}
+{"id": "D0214", "match": true, "confidence": 0.75, "brief": "کتاب ادبی در طول زمان ارزش خود را حفظ می‌کند; words and order agree."}
+{"id": "D0215", "match": true, "confidence": 0.75, "brief": "فکر کردن پیش از تصمیم‌گیری از اشتباهات جلوگیری می‌کند; words and order agree, تصمیم‌گیری written joined as in candidate."}
+{"id": "D0216", "match": false, "confidence": 0.6, "brief": "Image line 2 begins with 'نده' before 'می‌کند' (پیشرفت‌نده می‌کند); candidate omits it and reads only 'پیشرفت می‌کند'."}
+{"id": "D0217", "match": true, "confidence": 0.9, "brief": "Words and spacing agree; 'کتاب‌های' with ZWNJ fits."}
+{"id": "D0218", "match": true, "confidence": 0.85, "brief": "Matches; 'فرصت‌های تازه‌ای' spacing consistent with image."}
+{"id": "D0219", "match": true, "confidence": 0.8, "brief": "Matches; 'تجربه نسل‌های' as two words as written."}
+{"id": "D0220", "match": true, "confidence": 0.9, "brief": "Matches word for word."}
+{"id": "D0221", "match": true, "confidence": 0.85, "brief": "Matches word for word."}
+{"id": "D0222", "match": true, "confidence": 0.85, "brief": "Matches; 'میراث' as in image (not 'سرا')."}
+{"id": "D0223", "match": true, "confidence": 0.85, "brief": "Matches word for word."}
+{"id": "D0224", "match": true, "confidence": 0.85, "brief": "Matches: اندازه‌گیری دقیق می‌تواند اطلاعات ارزشمندی ارائه دهد."}
+{"id": "D0225", "match": true, "confidence": 0.85, "brief": "Matches: تاریخ شفاهی داستان‌های زیادی برای گفتن دارد."}
+{"id": "D0226", "match": true, "confidence": 0.8, "brief": "Matches: برنامه مطالعه به درک بهتر مفاهیم کمک می‌کند."}
+{"id": "D0227", "match": true, "confidence": 0.8, "brief": "Matches: رنگ‌های پاییزی زیبایی خاصی به طبیعت می‌دهند."}
+{"id": "D0228", "match": true, "confidence": 0.8, "brief": "Matches: تغذیه مناسب به انرژی و تمرکز بیشتر کمک می‌کند."}
+{"id": "D0229", "match": true, "confidence": 0.85, "brief": "Matches: کشاورزان زمین‌ها را برای فصل جدید آماده کردند."}
+{"id": "D0230", "match": false, "confidence": 0.9, "brief": "Image reads something like بین‌المللی ... کشورهای در حال توسعه ... همکاری; text differs entirely from D0229 copy."}
+{"id": "D0231", "match": true, "confidence": 0.8, "brief": "Matches: زبان فارسی نقش مهمی در پیشرفت جامعه ایفا می‌کند."}
+{"id": "D0232", "match": false, "confidence": 0.85, "brief": "Extra word: candidate inserts 'فارسی' after 'زبان'; image reads 'زبان نقش مهمی در پیشرفت جامعه ایفا می‌کند.'"}
+{"id": "D0233", "match": true, "confidence": 0.9, "brief": "Matches: رویدادهای تاریخی برای نسل‌های آینده ارزشمند است."}
+{"id": "D0234", "match": false, "confidence": 0.8, "brief": "Image reads 'تخیل' (به خلاقیت و تخیل نیاز دارد), candidate has 'تمرین'."}
+{"id": "D0235", "match": true, "confidence": 0.85, "brief": "Matches: پایگاه داده رابطه‌ای برای حل مسائل پیچیده به کار می‌رود."}
+{"id": "D0236", "match": true, "confidence": 0.7, "brief": "Matches: دانشگاه بزرگ به تجربه‌های تازه منجر می‌شود; heavy overlap/strike-through strokes but letters consistent."}
+{"id": "D0237", "match": true, "confidence": 0.9, "brief": "Matches: موسیقی سنتی به شناخت بهتر انسان کمک می‌کند."}
+{"id": "D0238", "match": true, "confidence": 0.9, "brief": "Matches: ورودی غیرمنتظره با داده‌های مناسب عملکرد بهتری خواهد داشت."}
+{"id": "D0239", "match": true, "confidence": 0.9, "brief": "Matches: کتابخانه عمومی به درک بهتر مفاهیم کمک می‌کند."}
+{"id": "D0240", "match": true, "confidence": 0.9, "brief": "موج‌های دریا تغییرات جالبی در محیط ایجاد کرد. matches."}
+{"id": "D0241", "match": true, "confidence": 0.9, "brief": "ساختار داده برای پردازش اطلاعات استفاده می‌شود. matches."}
+{"id": "D0242", "match": true, "confidence": 0.9, "brief": "موزه‌های تاریخی برای نسل‌های آینده ارزشمند است. matches."}
+{"id": "D0243", "match": false, "confidence": 0.6, "brief": "Image writes 'با کیفیت' as two words; candidate joins it as 'باکیفیت'. Otherwise identical."}
+{"id": "D0244", "match": true, "confidence": 0.85, "brief": "بازخورد سازنده می‌تواند دید انسان را گسترده‌تر کند. matches."}
+{"id": "D0245", "match": true, "confidence": 0.55, "brief": "Image reads صدای تلفن(ی) در جا(ی)ی مناسبی قرار داشت; candidate's wording fits, final ی of تلفن/جای uncertain."}
+{"id": "D0246", "match": true, "confidence": 0.5, "brief": "Visible part '... پیشرفت جامعه ایفا می‌کند' agrees; line start is cropped/faint so 'رسم‌های قدیمی نقش مهمی در' is unverifiable."}
+{"id": "D0247", "match": false, "confidence": 0.65, "brief": "Image reads 'تغییرات اقلیمی می‌تواند اصلاحات ...' (cropped); candidate has 'اطلاعات ارزشمندی ارائه دهد', which does not fit."}
+{"id": "D0248", "match": true, "confidence": 0.7, "brief": "Line reads هنر ایرانی بخشی از فرهنگ یک جامعه است with است wrapping to second line; low-res so moderate confidence."}
+{"id": "D0249", "match": true, "confidence": 0.75, "brief": "هدف ورزشی به سلامت جسم و ذهن کمک می‌کند with می‌کند wrapping; word order and letters consistent with image."}
+{"id": "D0250", "match": false, "confidence": 0.5, "brief": "Image appears to read طبیعت بکر صدای دلنشینی در فضا ایجاد کرد (صدای دلنشینی rather than صدایی دلنشین); کرد wraps to second line. Low-res, uncertain."}
+{"id": "D0251", "match": false, "confidence": 0.55, "brief": "Image line begins with سنگ‌های ساحل زیبایی کم‌نظیر ... (not شن‌های ... طبیعت); candidate seems copied from a different line. Low-res, uncertain."}
+{"id": "D0252", "match": false, "confidence": 0.5, "brief": "Image appears to include extra words (تلسکوپ بزرگ آن به فهم بهتر جهان ما کمک می‌کند) not present in candidate; می‌کند wraps. Low-res, uncertain."}
+{"id": "D0253", "match": false, "confidence": 0.55, "brief": "Image reads سنگ‌های ساحل زیبایی کم‌نظیر ... را نشان می‌دهد/می‌داد; candidate has شن‌های and طبیعت instead. Low-res, uncertain."}
+{"id": "D0254", "match": true, "confidence": 0.7, "brief": "هوش مصنوعی نقش مهمی در دنیای امروز دارد matches the visible word sequence, with دارد in parentheses/wrapping."}
+{"id": "D0255", "match": true, "confidence": 0.55, "brief": "کتاب ارزشمند خاطرات بسیاری را زنده می‌کند plausible, with می‌کند wrapping to second line; middle words hard to resolve at this resolution."}
+{"id": "D0256", "match": true, "confidence": 0.78, "brief": "Low-res scan, but word count and visible shapes fit the candidate."}
+{"id": "D0257", "match": true, "confidence": 0.82, "brief": "Two-line layout and word shapes agree with the candidate."}
+{"id": "D0258", "match": false, "confidence": 0.85, "brief": "Image has only about five words (معماری قدیمی ... در پیشرفت); candidate adds نقش مهمی، جامعه ایفا می‌کند and the large middle word looks unlike نقش/مهمی."}
+{"id": "D0259", "match": true, "confidence": 0.7, "brief": "Two-line faint pencil line; word sequence and second-line tail (آن به دست می‌آید) fit."}
+{"id": "D0260", "match": true, "confidence": 0.8, "brief": "Short line with final verb on a separate baseline; consistent with the candidate."}
+{"id": "D0261", "match": true, "confidence": 0.72, "brief": "Faint pencil; word count and shapes fit, low legibility."}
+{"id": "D0262", "match": true, "confidence": 0.82, "brief": "Word sequence and second-line شد agree."}
+{"id": "D0263", "match": true, "confidence": 0.8, "brief": "Word shapes and final است fit."}
+{"id": "D0264", "match": true, "confidence": 0.95, "brief": "یک سؤال خوب نیازمند زمان و تلاش کافی است — matches line 1."}
+{"id": "D0265", "match": true, "confidence": 0.93, "brief": "شاعر جوان با انتخاب‌های هنرمند شکل می‌گیرد — matches line 2."}
+{"id": "D0266", "match": true, "confidence": 0.9, "brief": "دانش‌آموزان با دقت به سخنان معلم گوش دادند — matches line 3; ZWNJ in دانش‌آموز not resolvable in handwriting."}
+{"id": "D0267", "match": true, "confidence": 0.93, "brief": "صدای پرندگان صدایی دلنشین در فضا ایجاد کرد — matches line 4."}
+{"id": "D0268", "match": true, "confidence": 0.93, "brief": "یادگیری موفق مهارتی ارزشمند برای آینده است — matches line 5."}
+{"id": "D0269", "match": true, "confidence": 0.9, "brief": "لایه‌های زمین با عوامل گوناگون ارتباط دارد — matches line 6."}
+{"id": "D0270", "match": true, "confidence": 0.9, "brief": "آثار باستانی داستان‌های زیادی برای گفتن دارد — matches line 7."}
+{"id": "D0271", "match": false, "confidence": 0.9, "brief": "Line 8 is a different sentence (reads something like 'حواس ... روزنامه ...') and does not contain آثار باستانی / داستان‌های / گفتن دارد."}

@@ -1,0 +1,19 @@
+{
+ "decode": {
+  "beam_width": 50,
+  "beam_prune_logp": -6.0,
+  "token_min_logp": -5.0,
+  "alpha": 0.5,
+  "beta": 4.0,
+  "unk_score_offset": -1.0
+ },
+ "measured": {
+  "lines_per_second": 9896,
+  "cer_all": 0.10379969573107026,
+  "cer_mphd": 0.04783416152185916,
+  "cer_poh_text": 0.20829315332690454,
+  "cer_mr3z4_lines": 0.08853477915895266,
+  "same_as_reference": 0.9594433399602386
+ },
+ "rule": "fastest native setting with overall CER within 0.001 of pyctcdecode beam 50 (10.32%)"
+}

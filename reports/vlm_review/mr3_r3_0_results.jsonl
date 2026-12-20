@@ -1,0 +1,136 @@
+{"id": "Y0000", "match": false, "confidence": 0.85, "brief": "Line is multi-word (several connected strokes, looks like 'سپاس' or longer); candidate 'که' is far too short."}
+{"id": "Y0001", "match": true, "confidence": 0.8, "brief": "Single heh/ye-shaped stroke with final tail; 'ی' is plausible for the isolated letter."}
+{"id": "Y0002", "match": false, "confidence": 0.6, "brief": "Image shows a long flat baseline stroke with a hook at the left end; reads more like 'ا' or an underline than 'به'."}
+{"id": "Y0003", "match": true, "confidence": 0.6, "brief": "Two strokes: a curve and a vertical with an upper mark; consistent with 'دو'."}
+{"id": "Y0004", "match": true, "confidence": 0.75, "brief": "Short word with dal + lam joined, consistent with 'دل'."}
+{"id": "Y0005", "match": false, "confidence": 0.6, "brief": "Looks like joined letters with a final swash (e.g. 'به'/'پر' style); not a standalone 'در'."}
+{"id": "Y0006", "match": false, "confidence": 0.8, "brief": "Dense multi-stroke vertical cluster, several letters; not a two-letter 'در'."}
+{"id": "Y0007", "match": true, "confidence": 0.6, "brief": "Short baseline word with a dot below; consistent with 'پر'."}
+{"id": "Y0008", "match": true, "confidence": 0.55, "brief": "Two joined strokes ending in a loop on the baseline; consistent with سو, crop is small and blurred."}
+{"id": "Y0009", "match": false, "confidence": 0.6, "brief": "Line shows several letter clusters (هر followed by more connected letters, roughly هرکه/هرند); candidate هر covers only the first part."}
+{"id": "Y0010", "match": true, "confidence": 0.4, "brief": "Two short strokes, a slanted one and a vertical one with a small top mark; could be را in print-like handwriting, but could also be digits."}
+{"id": "Y0011", "match": true, "confidence": 0.45, "brief": "Tiny crop with a small curved hook; plausible و but largely unreadable."}
+{"id": "Y0012", "match": true, "confidence": 0.6, "brief": "Single large isolated form with a wide bowl and a dot above; consistent with ج (ح with a dot)."}
+{"id": "Y0013", "match": true, "confidence": 0.5, "brief": "Narrow crop with a vertical stroke and a small mark at top left; could be ۳ but unclear."}
+{"id": "Y0014", "match": true, "confidence": 0.45, "brief": "Single slanted stroke with a short baseline bar; plausible ر+ا written as one stroke, low certainty."}
+{"id": "Y0015", "match": true, "confidence": 0.4, "brief": "Tiny crop with a small curved stroke; plausible ی but mostly unreadable."}
+{"id": "Y0016", "match": false, "confidence": 0.55, "brief": "Crop shows a digit-like '۲' with a trailing dot, not a clear 'و'"}
+{"id": "Y0017", "match": false, "confidence": 0.5, "brief": "Single small hook (ر/د-like); no visible second letter for 'رد'"}
+{"id": "Y0018", "match": true, "confidence": 0.4, "brief": "Two-letter shape with a final ه-like hook; top line cut off, plausible 'به'"}
+{"id": "Y0019", "match": true, "confidence": 0.6, "brief": "Single rounded و-like letter with preceding dot stroke; plausible 'و'"}
+{"id": "Y0020", "match": true, "confidence": 0.45, "brief": "Single slanted stroke; could be 'ا' or a digit; weak match"}
+{"id": "Y0021", "match": false, "confidence": 0.5, "brief": "Boxed single loop shape (۰/ه-like), no ی before it for 'یه'"}
+{"id": "Y0022", "match": true, "confidence": 0.6, "brief": "Single V-shaped stroke consistent with '۷'"}
+{"id": "Y0023", "match": true, "confidence": 0.55, "brief": "Short scribbled word with م-ا-like shape; plausible 'ما'"}
+{"id": "Y0024", "match": false, "confidence": 0.85, "brief": "Image shows a single long stroke with a left-pointing head (arrow-like); no three-letter س-م word with joins. Candidate too long for the glyph."}
+{"id": "Y0025", "match": false, "confidence": 0.6, "brief": "Only one closed '6'-like loop with a dot; no two-letter بی (no separate ی tail). Possibly a single digit/letter fragment."}
+{"id": "Y0026", "match": true, "confidence": 0.7, "brief": "Single 'b'-shaped glyph matches Persian ۹ (9); could also read as a lone ب, but digit reading is plausible."}
+{"id": "Y0027", "match": true, "confidence": 0.8, "brief": "Faint short vertical stroke consistent with ا."}
+{"id": "Y0028", "match": true, "confidence": 0.6, "brief": "Loop-with-tail glyph consistent with isolated ج; somewhat ambiguous with ه."}
+{"id": "Y0029", "match": false, "confidence": 0.55, "brief": "Crop shows one hooked stroke with a dot and a cut-off mark; no clear two-letter با form. Possibly cropped, but not confirmable."}
+{"id": "Y0030", "match": true, "confidence": 0.5, "brief": "Very faint partial scribble; could be the tail of ی, unverifiable."}
+{"id": "Y0031", "match": false, "confidence": 0.7, "brief": "Two separate slanted strokes, not a single vertical ۱."}
+{"id": "Y0032", "match": false, "confidence": 0.8, "brief": "Several vertical strokes crossed on a baseline with dots (hatch-like); not the two-letter 'به'"}
+{"id": "Y0033", "match": true, "confidence": 0.4, "brief": "Tall stroke with a small curved head; readable as 'یک' (could be a digit '1'); too small to confirm dots"}
+{"id": "Y0034", "match": true, "confidence": 0.5, "brief": "Grey fragment with a single short vertical mark, consistent with 'ا'"}
+{"id": "Y0035", "match": true, "confidence": 0.3, "brief": "Faint broken curves and dots; plausible for 'می' but unresolvable at this size"}
+{"id": "Y0036", "match": true, "confidence": 0.4, "brief": "Curve over joined teeth on a baseline, consistent with 'سر'; final r not clearly visible"}
+{"id": "Y0037", "match": false, "confidence": 0.4, "brief": "Short flat strokes with a dot, no long final stroke of 'جا'; looks unlike 'جا'"}
+{"id": "Y0038", "match": true, "confidence": 0.5, "brief": "Angular stroke resembling '۴' (could also be 'ک'); plausible"}
+{"id": "Y0039", "match": true, "confidence": 0.35, "brief": "Curved stroke with a dot below, plausible for 'بی' (could be '۳')"}
+{"id": "Y0040", "match": false, "confidence": 0.8, "brief": "Image shows a longer word with ascenders (several connected letters); does not look like سه"}
+{"id": "Y0041", "match": true, "confidence": 0.45, "brief": "Short mark consistent with و, though image has extra small strokes/dots"}
+{"id": "Y0042", "match": true, "confidence": 0.55, "brief": "Scribble consistent with پس; too small to verify dots"}
+{"id": "Y0043", "match": true, "confidence": 0.5, "brief": "Tiny fragment plausible for ما"}
+{"id": "Y0044", "match": true, "confidence": 0.5, "brief": "Single letter shape with tail; ج plausible, dot not verifiable"}
+{"id": "Y0045", "match": true, "confidence": 0.5, "brief": "Small curved stroke consistent with ۲"}
+{"id": "Y0046", "match": true, "confidence": 0.4, "brief": "Vertical bar plus ۲-like curve; maybe ۱۲ or ۲"}
+{"id": "Y0047", "match": true, "confidence": 0.4, "brief": "Vertical stroke with baseline marks; could be ا or اب"}
+{"id": "Y0048", "match": false, "confidence": 0.8, "brief": "Image shows a vertical stroke with a small curve/dot, resembling 'بل'/'لی' or 'ن'; not a standalone 'م'."}
+{"id": "Y0049", "match": false, "confidence": 0.7, "brief": "Image shows a single connected letter with a long descending tail (e.g. 'ع'/'ج'-like), not the two-letter word 'پس'."}
+{"id": "Y0050", "match": true, "confidence": 0.8, "brief": "Two small humps consistent with Persian digit ۳."}
+{"id": "Y0051", "match": true, "confidence": 0.6, "brief": "Bowl with tail and a looped stroke at left; consistent with a 'ج' written with flourish; resolution too low to be sure."}
+{"id": "Y0052", "match": true, "confidence": 0.7, "brief": "Short hook shape consistent with 'حد'."}
+{"id": "Y0053", "match": true, "confidence": 0.5, "brief": "Loop-like letter, could be 'ج' or 'ه'/'ق'; low-resolution, uncertain."}
+{"id": "Y0054", "match": true, "confidence": 0.6, "brief": "Angular 'ک'-like stroke consistent with 'که'."}
+{"id": "Y0055", "match": true, "confidence": 0.6, "brief": "Vertical stroke with a curve, consistent with 'را'."}
+{"id": "Y0056", "match": true, "confidence": 0.6, "brief": "Final ف/ق loop with dot above, plausible نق"}
+{"id": "Y0057", "match": false, "confidence": 0.5, "brief": "Final stroke carries two dots on the left (ت/ی-like); bare ر would be dotless"}
+{"id": "Y0058", "match": false, "confidence": 0.5, "brief": "Diagonal stroke plus small loop (تا/ن fragment); no ک shape"}
+{"id": "Y0059", "match": false, "confidence": 0.45, "brief": "Tiny scrawl with dots at baseline; no clear ر or ا"}
+{"id": "Y0060", "match": false, "confidence": 0.5, "brief": "Two stacked strokes, upper like a hamza/heh initial, lower small loop; no final ر"}
+{"id": "Y0061", "match": false, "confidence": 0.55, "brief": "Crossed +/- like mark; not و"}
+{"id": "Y0062", "match": true, "confidence": 0.7, "brief": "Digit 3 with a long baseline stroke"}
+{"id": "Y0063", "match": false, "confidence": 0.4, "brief": "Small loop/curve at bottom of grey patch; not a clear final ی"}
+{"id": "Y0064", "match": true, "confidence": 0.7, "brief": "Two glyphs: an alef-like stroke plus a z-like form; consistent with 'از'."}
+{"id": "Y0065", "match": true, "confidence": 0.4, "brief": "Only a single flat stroke with a small tick; too little ink to confirm 'ه', nothing contradicts it."}
+{"id": "Y0066", "match": true, "confidence": 0.4, "brief": "Small dash above a hook-shaped stroke; could be a flattened 'س' + 'ه', not clearly 'سه'."}
+{"id": "Y0067", "match": true, "confidence": 0.5, "brief": "Small closed oval on grey patch; fits '۰' (indistinguishable from an isolated 'ه')."}
+{"id": "Y0068", "match": true, "confidence": 0.5, "brief": "A bowl/hook form; compatible with 'دو' joined, no dots that would suggest another letter."}
+{"id": "Y0069", "match": true, "confidence": 0.6, "brief": "Tall alef stroke with a small separate mark below, consistent with 'یا'."}
+{"id": "Y0070", "match": false, "confidence": 0.6, "brief": "Grey patch shows several ascenders with a loop (looks like 'الله'/'لله'), not the two-letter shape expected for 'در'."}
+{"id": "Y0071", "match": true, "confidence": 0.35, "brief": "Short baseline-connected form with trailing dots; only weakly consistent with 'در', image too degraded to be sure."}
+{"id": "Y0072", "match": true, "confidence": 0.6, "brief": "Small isolated he-like loop at top of crop; consistent with ه."}
+{"id": "Y0073", "match": false, "confidence": 0.6, "brief": "Crop shows a single closed loop with a tail (و/ق-like), no ز + ن ligature; likely wrong."}
+{"id": "Y0074", "match": true, "confidence": 0.6, "brief": "Open bowl with a flat stroke across the top, reads as ج/چ; ج acceptable."}
+{"id": "Y0075", "match": true, "confidence": 0.55, "brief": "Tiny two-stroke mark: short alef-like tick plus a joined tail; fits ما."}
+{"id": "Y0076", "match": true, "confidence": 0.6, "brief": "Connected multi-letter word with a dot above the final letter; fits خن."}
+{"id": "Y0077", "match": true, "confidence": 0.5, "brief": "Two short strokes (ر then ا/ی-like tail); fits را."}
+{"id": "Y0078", "match": true, "confidence": 0.3, "brief": "Crop almost blank apart from a dark band at the bottom edge; text not legible, cannot contradict جهت."}
+{"id": "Y0079", "match": true, "confidence": 0.5, "brief": "Small word with a dot above the final letter; fits نه."}
+{"id": "Y0080", "match": false, "confidence": 0.6, "brief": "Tiny fragment: short stroke plus an e-shaped loop (ه-like) on grey background; no visible ن/م/ی ligature for 'نمی'"}
+{"id": "Y0081", "match": true, "confidence": 0.5, "brief": "Single curved downward stroke, consistent with 'ر' (could equally be 'د')"}
+{"id": "Y0082", "match": true, "confidence": 0.7, "brief": "Two short connected strokes with three dots below and a final upward tail; consistent with 'شد'"}
+{"id": "Y0083", "match": false, "confidence": 0.5, "brief": "Horizontal baseline stroke with a small dash above, reads as a connected/fragment stroke rather than a standalone 'ا'"}
+{"id": "Y0084", "match": false, "confidence": 0.95, "brief": "Crop shows a star/asterisk sketch on grey background, not the letter 'ه'"}
+{"id": "Y0085", "match": false, "confidence": 0.55, "brief": "Shows an asterisk-like mark followed by a long left-pointing arrow; not a clear '۲'"}
+{"id": "Y0086", "match": false, "confidence": 0.8, "brief": "Nearly blank grey crop with only faint diagonal line and a small 'o' mark; no 'کا' visible"}
+{"id": "Y0087", "match": false, "confidence": 0.7, "brief": "Nearly blank grey crop with a single faint vertical stroke; no digit '3' visible"}
+{"id": "Y0088", "match": false, "confidence": 0.9, "brief": "Image shows a single small round shape with a tail (like د/ذ), not the three-letter word جه."}
+{"id": "Y0089", "match": true, "confidence": 0.7, "brief": "Single tall curved stroke consistent with ۴."}
+{"id": "Y0090", "match": false, "confidence": 0.6, "brief": "Image shows one looped letter with a long descender (ق/ف-like), no ب + ه ligature."}
+{"id": "Y0091", "match": true, "confidence": 0.7, "brief": "Single vertical stroke on a baseline, consistent with ا (could be ل, but ا is plausible)."}
+{"id": "Y0092", "match": true, "confidence": 0.5, "brief": "Small rounded single-letter shape, could be و; low resolution."}
+{"id": "Y0093", "match": true, "confidence": 0.4, "brief": "Faint short connected scribble, compatible with ما but hard to read."}
+{"id": "Y0094", "match": true, "confidence": 0.5, "brief": "Two-part connected scribble with a descender, compatible with در."}
+{"id": "Y0095", "match": true, "confidence": 0.75, "brief": "Small closed dot/oval, consistent with ۰."}
+{"id": "Y0096", "match": true, "confidence": 0.6, "brief": "Cursive م with tail resembling می; no contradicting marks."}
+{"id": "Y0097", "match": true, "confidence": 0.55, "brief": "Short stroke cluster consistent with ما; low resolution."}
+{"id": "Y0098", "match": true, "confidence": 0.5, "brief": "Faint small marks with a tail; plausible بر, very low ink."}
+{"id": "Y0099", "match": false, "confidence": 0.5, "brief": "Crop shows a long diagonal slash-like stroke, not two digit glyphs '۱۰'; candidate is Latin digits."}
+{"id": "Y0100", "match": true, "confidence": 0.5, "brief": "Tiny single hook mark, consistent with و."}
+{"id": "Y0101", "match": false, "confidence": 0.45, "brief": "Crop shows small faint marks at top and a dark blob at bottom right; no clear کی ligature."}
+{"id": "Y0102", "match": true, "confidence": 0.4, "brief": "Scattered small strokes (dots/dashes) could be یا; very fragmentary."}
+{"id": "Y0103", "match": false, "confidence": 0.5, "brief": "Crop shows a single closed letter form (ه-like) with no alef; not clearly ها."}
+{"id": "Y0104", "match": true, "confidence": 0.45, "brief": "Dark box fragment; shows a two-part form with a final yā-like tail; consistent with 'یا' but crop is tiny and faint."}
+{"id": "Y0105", "match": true, "confidence": 0.5, "brief": "Small L-shaped stroke on grey patch; consistent with a digit '1'; very little ink to judge."}
+{"id": "Y0106", "match": true, "confidence": 0.6, "brief": "Single tall curved vertical stroke; consistent with 'ا' (could equally be an isolated 'ل')."}
+{"id": "Y0107", "match": false, "confidence": 0.55, "brief": "Two crossing straight strokes (X-like, resembling 'لا' or a crossed-out 'ل'); no loop/curl of a 'ه'."}
+{"id": "Y0108", "match": true, "confidence": 0.35, "brief": "Tiny tick plus small hook; could be '۲' or a small 'ه'; too small to be sure."}
+{"id": "Y0109", "match": true, "confidence": 0.5, "brief": "Short connected word with a he-like start, a tooth and a final r-like tail with a dot; fits 'هر', though ink is blobby and overlapped by a line."}
+{"id": "Y0110", "match": true, "confidence": 0.4, "brief": "Small low form with a dot below and a curve; could be 'به' but could be 'ن'/'پ'-like fragment; under a thin rule line."}
+{"id": "Y0111", "match": true, "confidence": 0.6, "brief": "Single straight vertical stroke on grey patch; consistent with 'ا'."}
+{"id": "Y0112", "match": true, "confidence": 0.7, "brief": "Small low-contrast stroke consistent with هم"}
+{"id": "Y0113", "match": true, "confidence": 0.75, "brief": "Connected ح-م-ل shape with dots below; consistent with حمل"}
+{"id": "Y0114", "match": true, "confidence": 0.65, "brief": "Faint crop; diagonal stroke with dot pattern consistent with گر"}
+{"id": "Y0115", "match": true, "confidence": 0.8, "brief": "Loop with dot below, clear به"}
+{"id": "Y0116", "match": false, "confidence": 0.6, "brief": "Crop shows an initial curved ر-like stroke before the و, reads as رو/دو rather than bare و"}
+{"id": "Y0117", "match": false, "confidence": 0.55, "brief": "Crop shows two separate vertical strokes (۱۱), candidate has only ۱"}
+{"id": "Y0118", "match": true, "confidence": 0.85, "brief": "Clearly را"}
+{"id": "Y0119", "match": true, "confidence": 0.75, "brief": "Blurry but consistent with در"}
+{"id": "Y0120", "match": false, "confidence": 0.3, "brief": "Very thin crop sliver: a tall vertical line and a curved tail; not clearly a 'و' (could be 'د'/'ر' or a crop edge). Unreadable at this size."}
+{"id": "Y0121", "match": true, "confidence": 0.35, "brief": "Tiny grey crop with a single short connected stroke; consistent with 'به' but too small to confirm."}
+{"id": "Y0122", "match": true, "confidence": 0.4, "brief": "Short isolated vertical stroke with a small mark; plausibly 'ا' (or '۱')."}
+{"id": "Y0123", "match": false, "confidence": 0.7, "brief": "Shows two joined letter forms ending in a 'ک'-like shape (e.g. 'نک'/'یک'), not a lone 'ا'."}
+{"id": "Y0124", "match": false, "confidence": 0.45, "brief": "Faint word appears to have three joined letters ending in a final ر/د ('سور'/'شود'), longer than 'سو'."}
+{"id": "Y0125", "match": true, "confidence": 0.45, "brief": "Single numeral-like glyph resembling '۲'; plausible."}
+{"id": "Y0126", "match": true, "confidence": 0.35, "brief": "Short heavy word fragment with a tooth and final form; consistent with 'ها' but not confirmable."}
+{"id": "Y0127", "match": false, "confidence": 0.4, "brief": "Two separate fragments: top a dotted 'ه'-like form with an underline/box, bottom a loop; not clearly 'وا'."}
+{"id": "Y0128", "match": true, "confidence": 0.6, "brief": "Looped stroke with tail consistent with isolated ج; slightly wide for a single ج but no extra letters visible."}
+{"id": "Y0129", "match": true, "confidence": 0.6, "brief": "Horizontal base with two dots above and a right-hand stroke; readable as isolated ت, though shape also resembles ال."}
+{"id": "Y0130", "match": true, "confidence": 0.5, "brief": "Very small faint glyph cluster; consistent with هم but too small to confirm both letters."}
+{"id": "Y0131", "match": false, "confidence": 0.55, "brief": "Clear و below, but additional toothed strokes with dots above it; looks like a longer word fragment (e.g. ...و) rather than a lone و."}
+{"id": "Y0132", "match": true, "confidence": 0.45, "brief": "Tiny faint marks compatible with را; crop too small to verify."}
+{"id": "Y0133", "match": true, "confidence": 0.7, "brief": "Toothed letter with three dots followed by د-like shape; consistent with شد."}
+{"id": "Y0134", "match": true, "confidence": 0.75, "brief": "Single bold ل-ا ligature stroke; consistent with لا."}
+{"id": "Y0135", "match": true, "confidence": 0.65, "brief": "Dotted toothed letter, ر hook and final ش-like shape; consistent with روش."}

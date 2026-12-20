@@ -1,0 +1,24 @@
+{
+  "model": "ketab-htr-v7.onnx",
+  "weights": "ketab-htr-v7.safetensors",
+  "decoder": "ctc_beam_lm+charlm_rerank",
+  "lm": "word3u.arpa",
+  "charlm": "charlm2.pt",
+  "charlm_gamma": 0.45,
+  "alpha": 0.5,
+  "beta": 4.0,
+  "beam_width": 50,
+  "beam_prune_logp": -10.0,
+  "token_min_logp": -5.0,
+  "unk_score_offset": -1.0,
+  "top_beams": 10,
+  "decode_workers": 8,
+  "fastdecode": {
+    "config": "../../fastdecode/best_config.json",
+    "beam_width": 50,
+    "beam_prune_logp": -6.0,
+    "token_min_logp": -5.0,
+    "note": "C++ native CTC beam+LM decoder: 35x faster than pyctcdecode at default settings (7,604 lines/s decode-only); 9,896 lines/s with prune -6 (+0.06 CER); end-to-end 1,241 lines/s bf16 on the 2,515-line benchmark (reader-bound)."
+  },
+  "note": "Best quality pipeline: ketab-htr-v7 + word3u beam search (10-best) reranked with the 14.4M-param neural character LM charlm2 (gamma 0.45). A larger wiki-augmented word LM (word3_large.arpa) improved word-LM-only validation but not the final reranked score; expanded POH Text v8 did not beat v7 on test."
+}

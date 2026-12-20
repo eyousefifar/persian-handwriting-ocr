@@ -1,0 +1,6 @@
+5.19M parameters; 4500 training lines (205 writers, 55 characters, 18.8 points per character), 400 validation lines (43 writers); cuda
+step     1  loss 9.7713  lr 1.67e-06  grad 26.57  2,338 points/s
+step    50  loss 7.1354  lr 8.33e-05  grad 7.74  143,756 points/s
+step   100  loss 3.7643  lr 1.67e-04  grad 47.68  151,011 points/s
+step   150  loss 3.4811  lr 2.50e-04  grad 43.22  136,324 points/s
+step   200  loss 3.3745  lr 3.33e-04  grad 38.57  118,919 points/s

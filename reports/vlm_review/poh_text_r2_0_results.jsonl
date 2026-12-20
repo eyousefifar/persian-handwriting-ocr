@@ -1,0 +1,136 @@
+{"id": "P0000", "match": false, "confidence": 0.95, "brief": "Line is a full sentence (واقعاً ناراحتم), not the single word و"}
+{"id": "P0001", "match": false, "confidence": 0.9, "brief": "Line reads roughly 'تاریح و جغرافیا بود شصت'; candidate is only 'شصت.'"}
+{"id": "P0002", "match": false, "confidence": 0.9, "brief": "Line has several words (تارق الله / او کمر قول چد ...), not just طارق"}
+{"id": "P0003", "match": false, "confidence": 0.9, "brief": "Line reads 'ساری بر او استفراغ بود', not 'بود.' alone"}
+{"id": "P0004", "match": false, "confidence": 0.9, "brief": "Line reads 'آسوده کمر کیفت بعد از ناهار', not 'حادثه'"}
+{"id": "P0005", "match": false, "confidence": 0.95, "brief": "Line reads 'معالج باش', not 'من'"}
+{"id": "P0006", "match": false, "confidence": 0.9, "brief": "Line reads 'با پذیرایش آن است', not 'شد.'"}
+{"id": "P0007", "match": false, "confidence": 0.9, "brief": "Line reads 'یک مردی و غیره انتظامی', not 'فتحعلی'"}
+{"id": "P0008", "match": false, "confidence": 0.95, "brief": "Line reads 'ازاده می‌کند' (two words); candidate is only 'کند،' with a stray comma."}
+{"id": "P0009", "match": false, "confidence": 0.9, "brief": "Line reads something like 'عزیز(؟) ...' with several letters; candidate 'شد.' does not correspond."}
+{"id": "P0010", "match": false, "confidence": 0.9, "brief": "Line reads 'در کتب و متن/متر' (three words); candidate has only the first word 'در'."}
+{"id": "P0011", "match": false, "confidence": 0.9, "brief": "Line reads 'دخل ... مورد/مردم ...' (three words); candidate has only the first word 'دخل'."}
+{"id": "P0012", "match": false, "confidence": 0.85, "brief": "Line reads 'عقاب ... سهم/شهر ... رسائل' (three words); candidate has only the first word 'عقاب'."}
+{"id": "P0013", "match": false, "confidence": 0.9, "brief": "Line reads 'صرف ... شش ... monetary/مثال' (three words); candidate has only the middle word 'شش'."}
+{"id": "P0014", "match": false, "confidence": 0.85, "brief": "Line reads 'رسید ... حالی/مالی' (two words); candidate 'به' does not appear as a standalone word."}
+{"id": "P0015", "match": false, "confidence": 0.9, "brief": "Line reads 'موفق ... سلامت/شلامت ... ترازی/نوازی' (three words); candidate has only the first word 'موفق'."}
+{"id": "P0016", "match": true, "confidence": 0.9, "brief": "Line opens with «اولین»; candidate covers the first word only."}
+{"id": "P0017", "match": true, "confidence": 0.85, "brief": "Line ends with «مانده»; candidate is the last word only."}
+{"id": "P0018", "match": false, "confidence": 0.85, "brief": "Mirrored line reads roughly «تمدن تمدن ندر...»; no «شهر» visible."}
+{"id": "P0019", "match": true, "confidence": 0.8, "brief": "Mirrored line; «اگر» is the first word at the right edge."}
+{"id": "P0020", "match": true, "confidence": 0.85, "brief": "First word is «تظاهر» (dots of ظ/ز ambiguous in handwriting)."}
+{"id": "P0021", "match": true, "confidence": 0.9, "brief": "Line starts with «امیر»; rest of line omitted by candidate."}
+{"id": "P0022", "match": true, "confidence": 0.85, "brief": "Line ends with «هلیوم» at the left edge."}
+{"id": "P0023", "match": true, "confidence": 0.9, "brief": "Line ends with «کفاره» at the left edge."}
+{"id": "P0024", "match": false, "confidence": 0.95, "brief": "Image line has two words (roughly 'دکتر ...عوی'); candidate 'فوتبال' does not appear."}
+{"id": "P0025", "match": false, "confidence": 0.9, "brief": "Image reads a single longer word (approx. 'پرندگان'); 'نور' is not it."}
+{"id": "P0026", "match": false, "confidence": 0.95, "brief": "Image line has several words (approx. 'دمای رعشای بست'); candidate 'رحمانی' is not present."}
+{"id": "P0027", "match": false, "confidence": 0.9, "brief": "Image reads approx. 'الپینسیام' (long word starting with alef-lam); not 'اموی'."}
+{"id": "P0028", "match": false, "confidence": 0.85, "brief": "Image reads approx. 'دکتر زناقی' — two words; candidate 'دکتر' covers only part of the line."}
+{"id": "P0029", "match": false, "confidence": 0.9, "brief": "Image reads approx. 'گوجوانی' / 'گوجه‌ای' ending in a final ی; candidate 'گوجه' lacks it."}
+{"id": "P0030", "match": false, "confidence": 0.95, "brief": "Image has two words (approx. 'ترافیک تلفن'); candidate 'تلفن' covers only part."}
+{"id": "P0031", "match": false, "confidence": 0.95, "brief": "Image has two words (approx. 'پارت ریزی'); candidate 'پارک' is a different word and misses the rest."}
+{"id": "P0032", "match": false, "confidence": 0.97, "brief": "Image reads 'ای هامجم ازدارد' (several words); candidate 'دارد.' covers only the last word and adds a period not visible."}
+{"id": "P0033", "match": false, "confidence": 0.9, "brief": "Image is a full line ('شش مشترک بزرگ روسی و چک در این راه'), candidate 'نشست مشترک' is a fragment with wrong first word."}
+{"id": "P0034", "match": false, "confidence": 0.95, "brief": "Image reads 'مابودی دایناسورها ،'; candidate omits 'دایناسورها' and the comma."}
+{"id": "P0035", "match": false, "confidence": 0.96, "brief": "Image reads 'اتریش ، رکبارهای متحد'; candidate omits 'رکبارهای متحد'."}
+{"id": "P0036", "match": false, "confidence": 0.96, "brief": "Image reads 'طا کابان را مسدود کردند .'; candidate keeps only the final verb."}
+{"id": "P0037", "match": false, "confidence": 0.85, "brief": "Image reads 'تنگه دربند'; candidate 'انگلیس' is a different word entirely."}
+{"id": "P0038", "match": false, "confidence": 0.95, "brief": "Image reads 'اریپ من ترک باران'; candidate 'باران' is only the last word."}
+{"id": "P0039", "match": false, "confidence": 0.9, "brief": "Image reads 'می دهد به روشن والایزم' (several words after می‌دهد); candidate is a fragment."}
+{"id": "P0040", "match": false, "confidence": 0.9, "brief": "Image has two words: 'هرچه بینما' (هرچه + بینما); candidate only has 'هرچه'."}
+{"id": "P0041", "match": false, "confidence": 0.6, "brief": "Image reads 'و در محل ...ی' with a third word after 'و در' (محل + short word); candidate truncated."}
+{"id": "P0042", "match": false, "confidence": 0.85, "brief": "Image: 'بیت سلام‌لی' (or similar); candidate only 'پیت' with wrong first letter."}
+{"id": "P0043", "match": false, "confidence": 0.85, "brief": "Image has two words: 'حاشیه' + 'کudad/کتاب'-like word; candidate only 'حاشیه'."}
+{"id": "P0044", "match": false, "confidence": 0.8, "brief": "Image: 'باید ...' with two words; candidate 'پادشاه' does not fit."}
+{"id": "P0045", "match": false, "confidence": 0.6, "brief": "Image looks like 'کتاب ...' with two words; 'مطابق' does not fit."}
+{"id": "P0046", "match": false, "confidence": 0.75, "brief": "Image: 'عزیز س...' two words; candidate 'سپاسی' alone is not a match."}
+{"id": "P0047", "match": false, "confidence": 0.8, "brief": "Image: 'توتون کشیدن' two words; candidate only 'توتون'."}
+{"id": "P0048", "match": true, "confidence": 0.9, "brief": "Image reads بودجه; candidate matches."}
+{"id": "P0049", "match": true, "confidence": 0.9, "brief": "Image reads مرادها شدند; candidate شدند. covers the last word with period."}
+{"id": "P0050", "match": true, "confidence": 0.9, "brief": "Image ends with زمینه; candidate matches."}
+{"id": "P0051", "match": true, "confidence": 0.85, "brief": "Image reads تبعیض کند; candidate کند. matches final word."}
+{"id": "P0052", "match": false, "confidence": 0.9, "brief": "Image reads الزامات; candidate رئیس is unrelated (deliberate wrong)."}
+{"id": "P0053", "match": true, "confidence": 0.8, "brief": "Small line consistent with با پلید; low resolution reduces certainty."}
+{"id": "P0054", "match": true, "confidence": 0.85, "brief": "Image contains رجال; candidate از رجال plausible (image shows با رجال)."}
+{"id": "P0055", "match": true, "confidence": 0.85, "brief": "Small line consistent with مطبوعات; low resolution reduces certainty."}
+{"id": "P0056", "match": false, "confidence": 0.6, "brief": "Faint line is longer (~4-5 words); candidate covers only part, cannot verify exact letters"}
+{"id": "P0057", "match": false, "confidence": 0.85, "brief": "Image reads roughly 'عمر مازندی' — second word missing from candidate"}
+{"id": "P0058", "match": false, "confidence": 0.85, "brief": "Image reads 'سفر به ری' (or similar) — only first word present"}
+{"id": "P0059", "match": false, "confidence": 0.8, "brief": "Line reads 'خود گفتنی ی، بstaqi رو، عزت اله' style; candidate only partial and not letter-exact"}
+{"id": "P0060", "match": false, "confidence": 0.8, "brief": "Image reads 'حکیم کرانی ساکن' — candidate 'فلسفه' is a different word"}
+{"id": "P0061", "match": false, "confidence": 0.8, "brief": "Image has two words ('معلومین دیروز'); candidate gives only one"}
+{"id": "P0062", "match": false, "confidence": 0.85, "brief": "Large writing reads 'مردل داشته' — candidate 'مبذول' wrong"}
+{"id": "P0063", "match": false, "confidence": 0.75, "brief": "Faint line longer; reads something like 'مستورخا مرحومی' — not 'به صورت'"}
+{"id": "P0064", "match": false, "confidence": 0.8, "brief": "Line has two words: خانم شریفی; candidate drops the surname"}
+{"id": "P0065", "match": false, "confidence": 0.45, "brief": "Scribble shows a longer word (پو...شتی-like) with extra letters; کشتی not convincing"}
+{"id": "P0066", "match": false, "confidence": 0.5, "brief": "Two words visible (خرس + second word ending in ل); candidate has only one"}
+{"id": "P0067", "match": false, "confidence": 0.5, "brief": "A word precedes ذخیره on the line (به‌کارت-like); candidate omits it"}
+{"id": "P0068", "match": false, "confidence": 0.9, "brief": "Line reads بشقاب و قاشق-like with two words joined by و; پیشی is unrelated"}
+{"id": "P0069", "match": false, "confidence": 0.45, "brief": "واحد followed by a second word (…دار-like); candidate truncated"}
+{"id": "P0070", "match": true, "confidence": 0.6, "brief": "Reads as مستقیم; possible small superscript mark but core word agrees"}
+{"id": "P0071", "match": false, "confidence": 0.5, "brief": "Line continues with a third word (بخش-like) after در این; candidate truncated"}
+{"id": "P0072", "match": false, "confidence": 0.85, "brief": "Image reads 'سخن گفتم عمو رسول' (four+ words); candidate 'پنج کشور' unrelated."}
+{"id": "P0073", "match": false, "confidence": 0.8, "brief": "Image reads 'ولیعصر(خیابان)' with a parenthesized word after ولیعصر; candidate drops it."}
+{"id": "P0074", "match": false, "confidence": 0.75, "brief": "Image 'همچنین رودربایان' or similar multi-word line ending '...ربایان'; candidate only 'همچنین'."}
+{"id": "P0075", "match": false, "confidence": 0.8, "brief": "Image reads 'رات را [ا]مریکا زدیم'-like text; candidate 'در کارون' does not match."}
+{"id": "P0076", "match": false, "confidence": 0.7, "brief": "Image reads 'و چهار را [دستگاهی]' with extra word(s); candidate truncated."}
+{"id": "P0077", "match": false, "confidence": 0.85, "brief": "Image reads 'اینجا ي می‌رسد' (three tokens); candidate 'انتخابات' unrelated."}
+{"id": "P0078", "match": false, "confidence": 0.9, "brief": "Image reads 'اشکال ندارد چون' ; candidate 'گفت: اینک' unrelated."}
+{"id": "P0079", "match": false, "confidence": 0.8, "brief": "Image reads 'چون فدای عزیزت باشم'-like text; candidate 'به تعادلی' does not match."}
+{"id": "P0080", "match": false, "confidence": 0.9, "brief": "Image reads 'اما توان داشت'; candidate 'هیچ گاه' shares nothing with it."}
+{"id": "P0081", "match": false, "confidence": 0.75, "brief": "First word 'یهودیان' fits, but a second word (آسایی/آسابی) is present in the image and missing from the candidate."}
+{"id": "P0082", "match": false, "confidence": 0.8, "brief": "Image line is long and dense (~5-6 words, starts like 'خود را ...'); candidate 'حاضرم در تسلیم' does not fit its shape or word count."}
+{"id": "P0083", "match": true, "confidence": 0.6, "brief": "Faint small line; legible as 'نمود.' with final period; low resolution limits certainty."}
+{"id": "P0084", "match": false, "confidence": 0.75, "brief": "Image reads 'کبود ر...' (with following letters/word); candidate 'کمبود' has an extra میم and drops the rest."}
+{"id": "P0085", "match": false, "confidence": 0.65, "brief": "First word resembles 'آژانس', but a second word follows in the image and is absent from the candidate."}
+{"id": "P0086", "match": false, "confidence": 0.8, "brief": "Image reads 'کشورش' followed by a second word (تبعیضان/تبعکان); candidate has only the first word."}
+{"id": "P0087", "match": false, "confidence": 0.7, "brief": "Image has a second phrase after the first word ('... بی مثال'-like); candidate 'قاعده' covers only part and first word is not clearly قاعده."}
+{"id": "P0088", "match": false, "confidence": 0.9, "brief": "Image line has four words (roughly 'جامتحالی سایتی' / 'جا ... سایدی'); candidate 'جاشوا' is a single word and misses most of the line"}
+{"id": "P0089", "match": false, "confidence": 0.85, "brief": "Image line has three words ('سی ... رعایتنامه'-like); candidate 'سپس راهی' has only two and wrong words"}
+{"id": "P0090", "match": false, "confidence": 0.85, "brief": "Image line: two words, second with 'هیئت' / 'مستقل'-like letters; candidate 'و به جای' is three words, wrong"}
+{"id": "P0091", "match": true, "confidence": 0.75, "brief": "Two short words; 'یکی' plausible for second word, first word faint; partial match"}
+{"id": "P0092", "match": false, "confidence": 0.8, "brief": "Faint small line looks like two words ('است ... گفته'); candidate 'است' covers only part"}
+{"id": "P0093", "match": false, "confidence": 0.85, "brief": "Image line has ~3 words ('هیئت ... government/روز ... گرت'); candidate 'همچنین' is one word"}
+{"id": "P0094", "match": false, "confidence": 0.85, "brief": "Image line: two words ('مجرم ... سایتی'); candidate 'مجرمین' only one word"}
+{"id": "P0095", "match": false, "confidence": 0.85, "brief": "Image line: two words ('مرال ... داری'); candidate 'خواهیم' is a single different word"}
+{"id": "P0096", "match": false, "confidence": 0.95, "brief": "Image reads roughly 'شش هشت آلت' with a leading dot; candidate '۸۸،' is unrelated."}
+{"id": "P0097", "match": false, "confidence": 0.9, "brief": "Image is a longer line (~'مکانیکال هوایی'); candidate 'محاسبه شد،' is unrelated."}
+{"id": "P0098", "match": false, "confidence": 0.9, "brief": "Image reads roughly 'مجلس رسمی'; candidate 'مهاجران' is unrelated."}
+{"id": "P0099", "match": false, "confidence": 0.9, "brief": "Image is a longer line (~'حتی روی نیمکت لیسانسیا'); candidate 'مدرک لیسانس' is unrelated."}
+{"id": "P0100", "match": false, "confidence": 0.85, "brief": "Image is a long multi-word name (~'هاشکاری مارکوید یا لئوناردو داوینچی'); candidate 'جاشوا لی هالووی' is a different name."}
+{"id": "P0101", "match": false, "confidence": 0.9, "brief": "Image reads roughly 'کردن وزیر'; candidate 'سوئد' is unrelated."}
+{"id": "P0102", "match": false, "confidence": 0.9, "brief": "Image reads roughly 'کتاب هام چوس'; candidate 'کتابخانه' shares only 'کتاب'."}
+{"id": "P0103", "match": false, "confidence": 0.85, "brief": "Image reads 'بند است.' (extra word before); candidate 'است.' is missing the first word."}
+{"id": "P0104", "match": false, "confidence": 0.55, "brief": "Line has several words (looks like 'خلا ... فلا...'); candidate 'خلاف' covers only a fragment"}
+{"id": "P0105", "match": false, "confidence": 0.5, "brief": "Long multi-word line ('...سیرکل...' visible near the end); candidate only two words, possibly garbled 'مدیرکل'"}
+{"id": "P0106", "match": false, "confidence": 0.4, "brief": "'...خجسته' present but line continues ('...میر...'); candidate truncated"}
+{"id": "P0107", "match": false, "confidence": 0.45, "brief": "Line reads like 'استیل گلی/گلس'; candidate has only the first word"}
+{"id": "P0108", "match": false, "confidence": 0.6, "brief": "Line looks like 'دچاری ستر...'; 'مشترک' does not fit"}
+{"id": "P0109", "match": false, "confidence": 0.5, "brief": "Line looks like 'نهر، هده'; 'شنبه،' does not fit"}
+{"id": "P0110", "match": false, "confidence": 0.4, "brief": "Line looks like 'تگر داتهای مار...'; 'استان' not seen"}
+{"id": "P0111", "match": false, "confidence": 0.45, "brief": "Starts with 'دچار عارضه' but line continues with another word ('قلبی'?); candidate truncated"}
+{"id": "P0112", "match": false, "confidence": 0.8, "brief": "Image reads 'ارته‌ات، در بازاویلی' (three words); candidate 'بروز رسوایی' has different letters and word count."}
+{"id": "P0113", "match": false, "confidence": 0.75, "brief": "Line continues after 'ساده و' with 'یابت با'; candidate is truncated and drops the leading faded word."}
+{"id": "P0114", "match": false, "confidence": 0.75, "brief": "'حافظه،' matches but the line continues with 'ارتباط' which is missing."}
+{"id": "P0115", "match": false, "confidence": 0.75, "brief": "'به شدت' matches but 'محو' at the end of the line is missing."}
+{"id": "P0116", "match": false, "confidence": 0.6, "brief": "'نخستین' matches, but a preceding word ('حمو/حو') on the line is missing."}
+{"id": "P0117", "match": false, "confidence": 0.6, "brief": "'آثار برگزیده' matches the first two words, but the rest of the line ('...نشوار راولی...') is missing."}
+{"id": "P0118", "match": false, "confidence": 0.6, "brief": "'شعرهای' matches but the line continues with 'سهراب ،ی' which is missing."}
+{"id": "P0119", "match": false, "confidence": 0.7, "brief": "Line begins with an extra word ('بسر داریم') before 'شاه هخامنشی', and the candidate adds a trailing period not visible in the image."}
+{"id": "P0120", "match": false, "confidence": 0.8, "brief": "Image reads «با کاشت بذرهای»; candidate drops the trailing word"}
+{"id": "P0121", "match": false, "confidence": 0.85, "brief": "Image reads «سای طعم کیر»-like script; shares nothing with «حلبی که»"}
+{"id": "P0122", "match": false, "confidence": 0.85, "brief": "Image reads «دیگر حمالاتی»; not «حساب‌های»"}
+{"id": "P0123", "match": true, "confidence": 0.8, "brief": "«سیزدهمین» consistent with image"}
+{"id": "P0124", "match": false, "confidence": 0.75, "brief": "Image has a second word after «متقاضیان» (like «الستی»); candidate truncated"}
+{"id": "P0125", "match": false, "confidence": 0.75, "brief": "Image has extra trailing word after «اهورامزدا»"}
+{"id": "P0126", "match": false, "confidence": 0.7, "brief": "Image reads «با خشک عثمانی‌ها»; candidate has only the last word"}
+{"id": "P0127", "match": false, "confidence": 0.8, "brief": "Image reads something like «دموکراتیک وطن‌دار»; candidate truncated/different"}
+{"id": "P0128", "match": false, "confidence": 0.75, "brief": "Image reads «الی یازده ساله»; candidate drops the final word «ساله»."}
+{"id": "P0129", "match": false, "confidence": 0.4, "brief": "Faint line appears to have ~4 words (…معضلات پایتختی، عرصه‌را…); «بحث» not visible. Low-confidence read."}
+{"id": "P0130", "match": false, "confidence": 0.6, "brief": "Image has «خطر متوجه سران/سر…» — a further word after «متوجه» is missing from candidate."}
+{"id": "P0131", "match": true, "confidence": 0.4, "brief": "Very faint; word count and shape roughly fit «…، سخن‌گوی …»; cannot confirm «الطاف» / «وزارت» letters."}
+{"id": "P0132", "match": false, "confidence": 0.7, "brief": "Image reads «می‌توانیم شکل وضوح/وضع…»; candidate «نشان دهیم.» does not match."}
+{"id": "P0133", "match": true, "confidence": 0.5, "brief": "Reads «قبل‌از میلاد…» (possibly with trailing «ی»); ZWNJ in «قبل‌از» plausible for joined script. Moderate confidence."}
+{"id": "P0134", "match": false, "confidence": 0.4, "brief": "Faint line seems to start «…رکورد یک هزار و سیصد و…»; «آذرماه» not confirmed. Low-confidence read."}
+{"id": "P0135", "match": false, "confidence": 0.8, "brief": "Line is essentially blank (tiny mark only); «زده شد.» is not visible."}

@@ -1,7 +1,7 @@
 # Ketab HTR — final run report
 
-**Date:** 2026-12-11  
-**Model:** `models/handwriting/ketab-htr-v2.{safetensors,onnx}`  
+**Date:** 2026-12-20  
+**Model:** `models/handwriting/ketab-htr-v7.{safetensors,onnx}` + `word3u.arpa` + `charlm2.pt`  
 **Base:** Ketab OCR v9 reader (5.6 M parameters, CNN + 6-layer Transformer, CTC, 48 px lines)  
 **GPU:** RTX 3080 Laptop, 8 GB  
 **Task:** Persian handwritten line recognition, plus a synthetic handwriting data engine.
@@ -14,18 +14,38 @@ The reader was fine-tuned from v9 on real Persian handwriting and a large proced
 
 Character error rate (CER, %, lower is better), measured on held-out **test** data:
 
-| Test set | v9 zero-shot | Real-only fine-tune | + synthetic (final) | v9 → final |
-|---|---:|---:|---:|---:|
-| MPHD (writer-disjoint, 754 lines) | 37.11 | 12.77 | **9.22** | **−75.2%** |
-| MR3z4 lines (3,297 lines) | 42.54 | 14.97 | **13.41** | **−68.5%** |
-| MR3z4 words (26,276 crops) | 55.53 | 16.08 | **14.87** | **−73.2%** |
-| DastKhat cropped (420 sentences) | 45.93 | 46.54 (uncropped) | **23.70** | **−48.4%** |
-| POH-Db rendered (9,235 real online lines) | 48.54 | 26.51 (pre-POH) | **20.08** | **−58.6%** |
-| Weighted, no DastKhat/POH (270,075 chars) | 45.98 | 14.88 | **13.01** | **−71.7%** |
+| Test set | v9 zero-shot | Greedy v7 | Word LM v7 | **+ char-LM rerank** | v9 → final |
+|---|---:|---:|---:|---:|---:|
+| MPHD (writer-disjoint, 754 lines) | 37.11 | 8.65 | 4.68 | **4.60** | **−87.6%** |
+| MR3z4 lines (3,297 lines) | 42.54 | 12.91 | 10.76 | **10.49** | **−75.3%** |
+| MR3z4 words (26,276 crops) | 55.53 | 14.50 | 13.21 | **12.96** | **−76.7%** |
+| DastKhat cropped (420 sentences) | 45.93 | 22.67 | 16.85 | **16.59** | **−63.9%** |
+| POH WordGroup rendered (9,235 lines) | 48.54 | 16.88 | 12.46 | **11.85** | **−75.6%** |
+| POH Text rendered (1,261 lines) | 49.24 | 25.06 | 20.78 | **20.35** | **−58.7%** |
+| All 41,243 lines | — | 14.77 | 11.85 | **11.55** | — |
+| 5 sets excluding POH Text | — | — | 10.97 | **10.68** | — |
+| New larger POH Text test (1,333 lines) | — | 23.83 | 19.30 | **18.92** | — |
 
-The synthetic data adds a further **12.6% relative** CER reduction over the real-only fine-tune (13.01 vs 14.88, weighted on MPHD + MR3z4 lines + words). MPHD improves the most: 12.77 → 9.22.
+The synthetic data adds a further **12.6% relative** CER reduction over the real-only fine-tune. POH-Db real online strokes, four rounds of OMP/GLM-5.4 VLM review, POH Text sentence lines, a POH-Text-aware word LM and a 14.4M-parameter neural character LM reranker then improved every domain. The final quality pipeline (`ketab-htr-v7` + `word3u.arpa` beam 50 + `charlm2.pt` rerank, gamma 0.45) gets **4.60% CER on MPHD**, **11.55% CER / 26.83% WER / 69.0% exact lines** over all 41,243 test lines; the 5 non-Text sets are 10.68% CER. The expanded POH Text benchmark (2,883 writepads / 11,481 lines) gives **18.92% CER / 39.07% WER / 34.7% exact**, and the expanded-POH v8 model did not beat v7 on test. See `reports/LOOP_V8.md`, `reports/STROKE_PROTOTYPE.md`, `fastdecode/README.md`, and the earlier loops `reports/LOOP_V7.md`, `reports/LOOP_V5.md`, `reports/VLM_REVIEW_LOOP.md`, `reports/POH_TEXT_LOOP.md`, `reports/APPLIED_EXPERIMENTS.md`.
 
-WER also falls, but remains higher than CER because Persian handwriting spacing and ZWNJ are hard: final WER is 37.81% on MPHD, 41.46% on MR3z4 lines, 33.85% on MR3z4 words, and 56.08% on POH-Db rendered lines.
+WER also falls, but remains higher than CER because Persian handwriting spacing and ZWNJ are hard. With the final reranker, WER is 15.53% on MPHD, 27.89% on MR3z4 lines, 26.50% on MR3z4 words, 34.07% on DastKhat, 26.48% on POH WordGroup and 40.43% on POH Text.
+
+**Fast decoding and generation additions:** the native C++ `fastdecode/` decoder reproduces pyctcdecode beam search at ~35× decode speed (7,604 lines/s at beam 50; 9,896 lines/s at prune −6 with +0.06 CER; 1,241 lines/s end-to-end bf16, reader-bound). The `stroke/` prototype learns a conditional POH InkML stroke generator and renders arbitrary words, but free-running samples are still noisy (94.7% reader CER vs 11.7% for real held-out lines).
+
+### Word-level LM beam search
+
+The model is unchanged, but decoding with a visual-order word trigram (`models/handwriting/word3.arpa`, built from train-only text) and `pyctcdecode` beam search changes the result substantially. `alpha=0.5`, `beta=4.0`, `beam_width=50`, tuned on MPHD val only.
+
+| Test set | Greedy CER | Beam+LM CER | Greedy WER | Beam+LM WER | Exact greedy → LM |
+|---|---:|---:|---:|---:|---:|
+| MPHD | 9.22 | **4.98** | 37.81 | **16.37** | 10.1% → **38.2%** |
+| MR3z4 lines | 13.41 | **11.13** | 41.46 | **30.52** | 18.0% → **29.2%** |
+| MR3z4 words | 14.87 | **13.68** | 33.85 | **28.56** | 66.5% → **72.7%** |
+| DastKhat cropped | 23.70 | **17.66** | 68.23 | **37.21** | 2.4% → **33.3%** |
+| POH-Db rendered | 20.08 | **15.24** | 56.08 | **36.07** | 48.8% → **67.8%** |
+| All 39,982 lines | 14.71 | **11.78** | 41.70 | **28.96** | 56.7% → **66.9%** |
+
+The LM mainly fixes word spacing, ZWNJ and common-word spelling. It is slower than greedy (~974 lines/s vs ~4,500 lines/s with 8 decode workers) but practical for offline conversion. Details and caveats: `reports/APPLIED_EXPERIMENTS.md`.
 
 ---
 
@@ -74,6 +94,8 @@ This is **real human stroke data**, not a font. Fine-tuning on it improved the m
 
 The remaining limit is **arbitrary text**: POH-Db only gives the text that was actually written. The next step is a text-to-stroke model (see `reports/POH_AND_GENERALIZATION.md`) or a POH word-collage line generator.
 
+POH **Text** writepads were also rendered into 9,767 sentence-level line images; exact line labels were recovered by joint word alignment to the known paragraph, and the text-aware LM `word3t.arpa` was built from POH Text train labels. Details: `reports/POH_TEXT_LOOP.md`.
+
 ---
 
 ## 4. Training pipeline and optimizations
@@ -95,6 +117,10 @@ The remaining limit is **arbitrary text**: POH-Db only gives the text that was a
 3. **Mixed v2:** mixed_v1 + synth_v2 (120k), real weighted 3/1/2; 8 epochs; MPHD test 10.09, MR3z4 lines 13.71, words 15.23.
 4. **Final:** mixed_v2 + DastKhat crop + synth_v3 (150k), real weighted 6/2/4/2, synth 1; 5 epochs (+3 resume); 445,533 effective lines/epoch; 1,785 lines/s; best val CER 13.23; final test MPHD 9.38 (v1).
 5. **POH fine-tune (v2):** final v1 + POH-Db rendered (31k train, weight 2); 3 epochs; 476,496 effective lines/epoch; 1,758 lines/s; POH test 26.51 → 20.08; MPHD 9.22; DastKhat 23.70; MR3z4 13.41/14.87.
+6. **VLM review loop (v3):** mined top-CER POH/MR3z4 train lines; GLM-5.4 VLM verified image vs candidate in batches; dropped flagged + CER>0.5 lines; two retrain rounds (clean1/2/3). Final `final_clean3`: greedy all 14.11, LM all 11.34; MPHD 4.88; POH 13.65; detailed table in `reports/VLM_REVIEW_LOOP.md`.
+7. **POH Text loop (v4):** rendered 2,937 POH Text writepads into 9,767 sentence lines; joint DP aligned HTR candidates to the known paragraph to recover exact line labels; VLM-audited a sample; trained `final_text` 2 epochs; added POH Text train labels to the word LM (`word3t.arpa`). Final v4: MPHD 4.82, all 41,243 lines 12.31 CER / 29.23 WER / 67.0% exact; details in `reports/POH_TEXT_LOOP.md`.
+8. **VLM loop 2 (v5):** reviewed 1,088 more top-CER POH Text, DastKhat and MR3z4 lines; dropped VLM-false + CER>0.5; trained v5; added POH Text train+val labels to `word3u.arpa`. Final v5: MPHD 4.70, all 41,243 lines 11.98 CER / 28.76 WER / 67.2% exact; details in `reports/LOOP_V5.md`.
+9. **VLM loop 3 (v7):** reviewed 1,087 top-CER lines in POH Text, POH WordGroup, MR3z4 and DastKhat; dropped VLM-false; 2-epoch retrain from v5. Final v7: MPHD 4.68, all 41,243 lines 11.85 CER / 28.48 WER / 67.6% exact; details in `reports/LOOP_V7.md`.
 
 ---
 
@@ -115,13 +141,29 @@ The remaining limit is **arbitrary text**: POH-Db only gives the text that was a
 
 ```
 models/handwriting/
-  ketab-htr-v2.safetensors     # final reader (v9 + real + synthetic + POH-Db)
-  ketab-htr-v2.onnx            # final ONNX, dynamic batch/width, metadata
+  ketab-htr-v7.safetensors     # final reader (v9 + real + synthetic + POH + POH Text + VLM-cleaned data)
+  ketab-htr-v7.onnx            # final ONNX, dynamic batch/width, metadata
+  word3u.arpa                   # word LM incl. POH Text train+val labels (26 MB)
+  word3t.arpa                   # previous word LM (26 MB)
+  word3.arpa                    # previous word LM (24 MB)
+  decoder.json                  # beam/LM settings (alpha 0.5, beta 4.0)
+
+runs/final_v7/
+  best.safetensors / best.onnx # v7 final weights / export
+  test_lm_metrics.json
+  test_lm_preds.tsv
+
+runs/final_v5/
+  best.safetensors / best.onnx # v5 weights
+
+runs/final_text/
+  best.safetensors / best.onnx # v4 weights
+
+runs/final_clean3/
+  best.safetensors / best.onnx # v3 weights
 
 runs/final_poh/
-  best.safetensors / best.onnx # v2 final weights / export
-  test_metrics.json
-  test_preds.tsv
+  best.safetensors / best.onnx # v2 (pre-VLM-clean) weights
 
 runs/final_v1/
   best.safetensors / best.onnx # v1 (pre-POH) weights / export
@@ -138,6 +180,9 @@ data/synth_v1, synth_v2, synth_v3/
 
 scripts/prepare_data.py
 scripts/crop_dastkhat.py
+scripts/render_poh.py
+scripts/build_word_lm.py
+trainer/eval_lm.py
 trainer/        # model, data, train, eval, export
 synth/          # fonts, render, style, augment, generate
 reports/        # training logs and this report
@@ -177,7 +222,7 @@ python -m trainer.train \
   --epochs 5 --batch-pixels 65536 --lr 3e-5 --augment --no-crop --workers 8
 
 # 4. Evaluate
-python -m trainer.eval --weights models/handwriting/ketab-htr-v2.safetensors \
+python -m trainer.eval_lm --weights models/handwriting/ketab-htr-v7.safetensors --lm models/handwriting/word3u.arpa --alpha 0.5 --beta 4.0 \
   --data data/prepared/mphd/test.tsv \
   --data data/prepared/mr3z4_lines/test.tsv \
   --data data/prepared/mr3z4_words/test.tsv \
@@ -192,7 +237,7 @@ python -m trainer.eval --weights models/handwriting/ketab-htr-v2.safetensors \
 - **Font-derived synthetic data is not human handwriting.** It helps, but the next realism jump is POH-Db online strokes (already downloaded) rendered to offline lines, and/or a style-conditioned GAN/diffusion model.
 - **MR3z4 labels are noisy.** `text_raw` + filtering helped; human review of a subset would raise the ceiling.
 - **DastKhat is still hard (23.9% CER).** The crop removes the prompt, but the form layout and writer style remain; more sentence-level real data would help.
-- **One model, not print+handwriting merged.** The print v9 model is untouched; ship `ketab-htr-v2` as a separate handwriting reader.
-- **Architecture was kept at v9.** The gains came from data, training, and preprocessing. Next experiments: EMA weights, layer-wise LR/frozen stem, a small BiLSTM/adapter, and CTC beam search with a Persian character LM.
-- **ONNX CUDA performance:** ~1,480 lines/s at batch 64 × 512 px on this laptop with CUDA EP; TensorRT/FP16 and CUDA graphs are the next performance step.
-- **POH-Db is rendered and used** (47k real online lines). The next realism step is a text-to-stroke model for arbitrary content, plus POH Text pages.
+- **One model, not print+handwriting merged.** The print v9 model is untouched; ship `ketab-htr-v7` as a separate handwriting reader.
+- **Architecture was kept at v9.** The gains came from data, training, preprocessing, POH-Db and the word-level LM decoder. Next experiments: larger 4-gram/binary LM, EMA weights, layer-wise LR/frozen stem, a small BiLSTM/adapter, POH word collage and a text-to-stroke prototype.
+- **ONNX CUDA performance:** ~1,480 lines/s at batch 64 × 512 px on this laptop with CUDA EP; beam+LM decode is ~974 lines/s with 8 CPU workers. TensorRT/FP16 and CUDA graphs are the next performance step.
+- **POH-Db is rendered and used** (47k real online lines). VLM review of hard cases cleaned POH/MR3z4; the next step is a text-to-stroke model for arbitrary content, plus POH Text pages.

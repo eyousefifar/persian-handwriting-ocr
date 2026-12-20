@@ -1,0 +1,150 @@
+# fastdecodDone. The report is in `reports/omp_fastdecode.log`, and everything new is under `fastdecode/`.
+
+## What I built
+
+- **`fastdecode/ctc_beam.cpp` + `native.py`**: a C++ rewrite of pyctcdecode's beam search with the word LM read straight from the ARPA file (no KenLM needed at run time), running on an in-process thread pool. It compiles on first use.
+- **`fastdecode/eval_fast.py`**: end-to-end evaluation CLI (images → reader → decoder → CER, lines/s), with `native`, `pyctcdecode`, `greedy` and `hybrid` decoders and an optional half-precision reader.
+- **`fastdecode/sweep.py`**: the decode-only benchmark grid; it writes `best_config.json`.
+- **`fastdecode/validate.py`**, `baseline.sh`, `run_all.sh`: equivalence checks and reproduction scripts.
+
+## Findings
+
+| | lines/s | CER (MPHD / POH / MR3) |
+|---|---:|---|
+| pyctcdecode, beam 50, 8 workers, decode only | 219 | 10.32% (4.68 / 20.78 / 8.95) |
+| native, beam 50, default prunes, decode only | 7,604 | 10.32% (4.69 / 20.79 / 8.88) |
+| **native, beam 50, prune -6 (saved best config), decode only** | **9,896** | **10.38%** (+0.06) |
+| native, beam 20, prune -6, decode only | 16,153 | 10.77% (+0.45) |
+| pyctcdecode, beam 50, 8 workers, end to end | 184 | 10.32% |
+| **native, best config, end to end, bf16 reader** | **1,241** | **10.38%** |
+
+- **Decoding is solved**: the native decoder gives the same text as pyctcdecode on 98.3% of lines and matches its CER at every setting tested. The LM scorer agrees with KenLM to 1.9e-5 log10.
+- **Decode-only 10k lines/s is essentially reached at +0.06 CER** (9.9k), and comfortably above it from beam 20 down. `token_min_logp` should stay at -5: raising it to -3 costs +0.70 CER.
+- **End-to-end 10k is not reachable on this machine, and the decoder is no longer what blocks it.** With no search at all (greedy) the loop runs 0.9k lines/s (1.2k with a bf16 reader), so the reader inference and image loading are the ceiling. The gap is about 8x and would need a faster reader and overlapping inference with decoding.
+- **The greedy + beam-on-uncertain hybrid did not help**: at confidence 0.9 it costs CER 12.34%, at 0.95 it is slower than plain native beam (545 vs 683 lines/s). I left it in the CLI only for reproducibility.
+
+Two other agents were building and training on this machine during the runs, so absolute numbers are noisy (repeats vary up to about 30%); each comparison was measured back to back under the same load. Model files were not touched.
+
+Checks after the last code edit: `fastdecode.validate --lines 40` (LM and search match pyctcdecode on 117–120 of 120 lines per setting), `--help` for all three CLIs, and an end-to-end run of `best_config.json` in fp32 and bf16.
+= word end, log-sum-exp merge of equal prefixes, LM score of finished words with alpha/beta, unknown-word offset, partial-word prefix penalty, `beam_prune_logp` window, top-`beam_width`, history pruning by last two words + partial word + last class, `</s>` bonus, empty last word scored as `<unk>` exactly as pyctcdecode does).  Open-addressing LM tables, code-point prefix trie for the vocabulary, per-line arena, work-stealing threads. |
+| `native.py` | ctypes binding; compiles on first use into `_build/ctc_beam.so` (c++ -O3 -march=native). |
+| `eval_fast.py` | end-to-end CLI: `--decoder native\|pyctcdecode\|greedy\|hybrid`, `--half bfloat16\|float16` (reader autocast), `--config best_config.json`, `--limit SOURCE=N`, `--dump`, `--json`. |
+| `sweep.py` | decode-only grid: beam {3,5,8,10,20,50} x prune {-10,-6,-4} x min_logp {-5,-3,-2}, thread scaling 1-16, pyctcdecode with 8 and 16 workers; writes `_cache/sweep.md` and `best_config.json`. |
+| `validate.py` | LM vs KenLM, search vs pyctcdecode. |
+| `bench.py` | benchmark subsets, posterior cache, CER. |
+| `baseline.sh`, `run_all.sh` | the pyctcdecode reference texts; the whole benchmark in one go. |
+
+## Validation
+
+- LM: native ARPA scorer = `kenlm.Model.score` on 14,720 sequences (benchmark lines in visual order, random
+  vocabulary words, words with typos): largest |diff| 1.9e-5 log10, no sequence off.  Load time 0.57 s (kenlm 0.21 s
+  for the .arpa, plus pyctcdecode's unigram set and trie on top).
+- Search: 120 lines per subset against pyctcdecode — beam 50: 118/120, 118/120, 115/120 texts identical; beams
+  20/8/5: 117-120/120.  Over the full benchmark, native beam 50 gives the same text as pyctcdecode on 98.3% of the
+  lines and the same CER (10.32% vs 10.32%); the few differing lines are float near-ties (pyctcdecode accumulates
+  the CTC score in float32, the native decoder in double).  Every setting's CER matches pyctcdecode's to 0.01%
+  (table below).
+
+## Decode-only benchmark (2,515 lines, posteriors cached)
+
+"same" = share of lines whose text equals pyctcdecode beam 50's.  Full grid incl. all prune/min_logp combinations:
+`fastdecode/_cache/sweep.md`.
+
+| decoder | beam | prune | min_logp | thr/wk | lines/s | CER all | MPHD | POH | MR3 | dCER | same |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| pyctcdecode | 3 | -10 | -5 | 8 | 1073 | 12.66% | 6.59% | 24.44% | 9.99% | +2.34 | 42.1% |
+| pyctcdecode | 5 | -10 | -5 | 8 | 968 | 11.90% | 5.99% | 23.28% | 9.51% | +1.58 | 54.4% |
+| pyctcdecode | 10 | -10 | -5 | 8 | 518 | 11.18% | 5.35% | 22.26% | 9.16% | +0.86 | 68.7% |
+| pyctcdecode | 20 | -10 | -5 | 8 | 266 | 10.74% | 5.02% | 21.55% | 8.92% | +0.42 | 81.4% |
+| **pyctcdecode** | **50** | **-10** | **-5** | **8** | **219** | **10.32%** | 4.68% | 20.78% | 8.95% | ref | 100% |
+| pyctcdecode | 50 | -10 | -5 | 16 | 255 | 10.32% | 4.68% | 20.78% | 8.95% | +0.00 | 100% |
+| pyctcdecode | 50 | -6 | -5 | 8 | 289 | 10.38% | 4.78% | 20.82% | 8.93% | +0.06 | 97.1% |
+| pyctcdecode | 50 | -10 | -3 | 8 | 487 | 11.03% | 5.52% | 21.55% | 8.96% | +0.71 | 70.7% |
+| native | 3 | -10 | -5 | 16 | 24502 | 12.66% | 6.59% | 24.44% | 9.99% | +2.34 | 42.1% |
+| native | 5 | -10 | -5 | 16 | 13127 | 11.90% | 5.99% | 23.28% | 9.49% | +1.58 | 54.4% |
+| native | 5 | -4 | -5 | 16 | 24431 | 11.94% | 6.05% | 23.32% | 9.51% | +1.62 | 53.2% |
+| native | 8 | -10 | -5 | 16 | 21347 | 11.41% | 5.51% | 22.65% | 9.25% | +1.09 | 64.3% |
+| native | 10 | -10 | -5 | 16 | 18750 | 11.19% | 5.36% | 22.28% | 9.13% | +0.87 | 68.7% |
+| native | 10 | -6 | -5 | 16 | 20007 | 11.19% | 5.37% | 22.28% | 9.14% | +0.87 | 68.4% |
+| native | 20 | -10 | -5 | 16 | 13461 | 10.74% | 5.02% | 21.56% | 8.88% | +0.42 | 81.1% |
+| native | 20 | -6 | -5 | 16 | 16153 | 10.77% | 5.06% | 21.58% | 8.87% | +0.45 | 80.3% |
+| native | 20 | -4 | -5 | 16 | 19323 | 11.00% | 5.34% | 21.77% | 8.96% | +0.68 | 73.6% |
+| **native** | **50** | **-10** | **-5** | **16** | **7604** | **10.32%** | 4.69% | 20.79% | 8.88% | +0.00 | 98.3% |
+| native | 50 | -6 | -5 | 16 | **9896** | **10.38%** | 4.78% | 20.83% | 8.85% | **+0.06** | 95.9% |
+| native | 50 | -4 | -5 | 16 | 13160 | 10.71% | 5.22% | 21.10% | 8.91% | +0.39 | 84.4% |
+| native | 50 | -10 | -3 | 16 | 14673 | 11.02% | 5.52% | 21.55% | 8.92% | +0.70 | 70.5% |
+| native | 50 | -10 | -2 | 16 | 22311 | 12.02% | 6.62% | 22.61% | 9.37% | +1.70 | 46.0% |
+
+Thread scaling of the native decoder at the default search (beam 50, -10, -5): 1 thread 1,613 lines/s, 2: 3,055,
+4: 5,276, 8: 6,871, 12: 7,763, 16: 7,604 — it saturates on the 8 physical cores (single line = 0.62 ms of CPU);
+hyper-threads add ~12%.  pyctcdecode's pool does not scale past 8 workers either (255 lines/s at 16).
+
+## End-to-end (`fastdecode.eval_fast`, 2,515 lines, best of 3)
+
+| decoder | beam | reader | extra | lines/s | repeats | CER all | MPHD | POH | MR3 |
+|---|---:|---|---|---:|---|---:|---:|---:|---:|
+| greedy CTC | - | fp32 | | 901 | 746, 884, 901 | 14.17% | 8.64% | 25.06% | 11.35% |
+| greedy CTC | - | bf16 | | 1202 | 741, 957, 1202 | 14.18% | 8.66% | 25.06% | 11.36% |
+| pyctcdecode | 50 | fp32 | 8 workers | **184** | 118, 149, 184 | 10.32% | 4.69% | 20.78% | 8.95% |
+| native | 50 | fp32 | | 683 | 558, 674, 683 | 10.32% | 4.69% | 20.79% | 8.88% |
+| native | 50 | bf16 | | **1025** | 728, 1025, 1009 | 10.32% | 4.69% | 20.79% | 8.91% |
+| native | 50 | bf16 | best config (prune -6) | **1241** | 851, 1233, 1241 | 10.38% | 4.78% | 20.83% | 8.85% |
+| native | 20 | fp32 | | 730 | 574, 730, 705 | 10.74% | 5.02% | 21.56% | 8.88% |
+| native | 20 | bf16 | | 1128 | 751, 1128, 1029 | 10.76% | 5.00% | 21.62% | 8.97% |
+| native | 10 | fp32 | | 829 | 567, 741, 829 | 11.19% | 5.36% | 22.28% | 9.13% |
+| native | 5 | fp32 | | 882 | 755, 882, 862 | 11.90% | 5.99% | 23.28% | 9.49% |
+| hybrid | 50 | fp32 | confidence >= 0.9 | 587 | 507, 582, 587 | 12.34% | 7.54% | 21.75% | 9.98% |
+| hybrid | 50 | fp32 | confidence >= 0.95 | 545 | 436, 540, 545 | 10.44% | 4.83% | 20.87% | 9.03% |
+
+Reading the table: with the search removed entirely the loop does 0.9-1.2k lines/s, so that is what the reader
+(GPU forward of a ~10 GFLOP/line CNN-Transformer plus image loading) delivers here; native beam 50 adds 0.4-0.9 s
+(bf16 / fp32) per 2,515 lines on top of it, beam 5 nothing measurable.  bf16/fp16 autocast keeps the CER
+identical (10.32%) and speeds the reader up ~1.3x.
+
+## Findings
+
+1. **Same quality, 35x the decode speed.** The native decoder reproduces pyctcdecode's per-setting CER to 0.01% and
+   its texts on 98.3% of the lines; where they differ, the beams were float near-ties.  pyctcdecode's cost is its
+   Python-level beam bookkeeping (tuples, dicts, heapq per frame) plus pickling every line's posteriors into a forked
+   pool; the native search is 0.62 ms CPU per line at beam 50, so one core of it out-runs 8 pyctcdecode workers.
+2. **Knobs.** `beam_prune_logp -6` is free in practice (+30% speed, +0.06 CER, 96% identical text); `-4` costs
+   +0.39 CER.  `token_min_logp` -3 nearly doubles the speed but costs +0.70 CER, mostly MPHD (4.69 -> 5.52%): keep
+   -5.  Beam 20 halves the search again for +0.42 CER (MPHD +0.33, POH +0.77); beam 10 is +0.87; beam 5 is +1.58.
+   Going from beam 20 up to 50 doubles the search time again (13.5k -> 7.6k lines/s) for -0.42 CER: the cheapest
+   accuracy is in the beam width, the cheapest speed in the prune window; min_logp buys speed at the highest cost.
+3. **Best config (`fastdecode/best_config.json`):** beam 50, beam_prune_logp -6, token_min_logp -5, alpha 0.5,
+   beta 4.0 — 9,896 lines/s decode-only (just under 10k), CER 10.38% vs 10.32% (+0.06 abs, +0.6% rel); end to end
+   815 lines/s fp32 / 1,241 lines/s bf16 against 184 for the current path.  Chosen as the fastest native setting
+   with overall CER within 0.1 point of the default.  If "minimal loss" allows +0.45 CER, beam 20 + prune -6 gives
+   16k lines/s decode-only and 1,128 lines/s end to end (bf16).
+4. **Greedy + beam-on-uncertain hybrid does not pay.** With confidence = mean best-class probability per frame,
+   threshold 0.9 keeps 12.34% CER (the LM changes many "confident" lines), threshold 0.95 gets 10.44% — and both are
+   slower than running the native beam on every line (545-587 vs 683 lines/s), because the Python-side split and the
+   GPU row gathering cost more than the search they save.  Dropped from the recommendation; `--decoder hybrid`
+   stays for reproducibility.
+5. **Where 10k lines/s stands.** Decode-only: reached at +0.06 CER (9.9k) and comfortably above 10k from beam 20
+   down (16-33k).  End to end: 1.0-1.2k lines/s, i.e. an 8-10x gap that decoding cannot close — the loop is
+   reader-bound.  Closing it needs the reader, not the search: tensor cores (fp16/bf16 gave only 1.3x here, so the
+   stem is not yet TensorCore-bound: channels_last + torch.compile/ONNX-Runtime-GPU are the next steps), fewer
+   GFLOP in the stem (the 3x3 convs at full resolution are ~80% of the 10 GFLOP), overlapping GPU inference of one
+   batch with the CPU decoding/scoring of the previous one (today they alternate), and image loading at >10k lines/s
+   (0.5-0.7 ms CPU per line, needs all cores, which the decoder then shares).  [INFERENCE] Even then, 16 threads
+   at ~1 ms CPU per line for loading + decoding cap this laptop around 5-6k lines/s end to end.
+6. **Things measured that did not matter:** decode workers 16 vs 8 for pyctcdecode (255 vs 219 lines/s; it is
+   per-line Python cost that binds, not core count); batch/chunk size for the native decoder (64 vs 2515 lines per
+   call: same lines/s within noise); pool reuse is irrelevant for the native path (no pool).
+
+## Reproduce
+
+```bash
+cd /home/sixpath/Codes/OCR
+fastdecode/baseline.sh                                   # pyctcdecode reference texts -> _cache/ref_*.tsv
+.venv/bin/python -m fastdecode.validate --lines 120      # LM vs KenLM, search vs pyctcdecode
+.venv/bin/python -m fastdecode.sweep --repeats 2 --pyctcdecode-workers 8 16   # decode-only grid, best_config.json
+SKIP_SWEEP=1 fastdecode/run_all.sh                       # end-to-end runs -> _cache/e2e_*.json
+.venv/bin/python -m fastdecode.eval_fast --data data/prepared/mphd/test.tsv --data data/poh_text/test.tsv \
+    --data data/prepared/mr3z4_lines/test.tsv --limit mr3z4_lines=500 --config fastdecode/best_config.json --half bfloat16
+```
+
+Model files were not touched.  Everything new is under `fastdecode/` (sources, `_build/ctc_beam.so`,
+`_cache/` with the posterior caches, reference texts, sweep and end-to-end results) plus this file.

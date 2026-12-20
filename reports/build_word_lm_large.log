@@ -1,0 +1,9 @@
+local lines 101302 chars 2458085
+wiki train-00000-of-00004.parquet: lines 283960 chars 28684908
+wiki kept lines 148533
+vocab 100000 (local 94151, wiki 187014 types)
+counting local + wiki ...
+1 grams 100003
+2 grams 1116777
+3 grams 2159672
+wrote models/handwriting/word3_large.arpa 42.9 MB

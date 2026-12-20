@@ -1,0 +1,88 @@
+{"id": "h0096", "match": false, "confidence": 0.6, "brief": "Image reads «نشرنویسی» مطلوب نمی‌باشد; candidate has نسخه‌نویسی (no خ seen). Rest matches."}
+{"id": "h0097", "match": false, "confidence": 0.55, "brief": "Image appears to read «واخید شدن وضع»; candidate has وخیم. Last word ending (وضع/وضح) is also uncertain."}
+{"id": "h0098", "match": false, "confidence": 0.95, "brief": "Image reads «گسترش روش‌ها»; candidate is unrelated text."}
+{"id": "h0099", "match": false, "confidence": 0.9, "brief": "Image reads something like «کتاب سیره ...»; candidate is unrelated text."}
+{"id": "h0100", "match": false, "confidence": 0.9, "brief": "Image reads «رغم‌الدین مصری...»; candidate is unrelated text."}
+{"id": "h0101", "match": false, "confidence": 0.6, "brief": "Same line as h0096: image reads «نشرنویسی»; candidate has نسخه‌نویسی."}
+{"id": "h0102", "match": false, "confidence": 0.55, "brief": "Digits match (-۳۷۶ ۴۰۴۴ + -۱۴۱ ۱۳۵۱) but the image separator is a slash «/», not «٫»."}
+{"id": "h0103", "match": false, "confidence": 0.9, "brief": "Image reads «استلای عملیت»-like words; candidate is unrelated text."}
+{"id": "h0104", "match": false, "confidence": 0.4, "brief": "Two faint lines; visible second line reads like 'مردم کار کردن' (no question mark, 'کردن' vs 'کرد'); top line not captured."}
+{"id": "h0105", "match": false, "confidence": 0.4, "brief": "Image shows several short lines of tiny scrawl; candidate covers only part / does not correspond line-by-line."}
+{"id": "h0106", "match": false, "confidence": 0.75, "brief": "Single large cursive word (~4 letters), candidate has three words with many more letters."}
+{"id": "h0107", "match": false, "confidence": 0.9, "brief": "Image shows only 'ا' plus a separate dash stroke; candidate has three words."}
+{"id": "h0108", "match": true, "confidence": 0.7, "brief": "Three-word cursive line consistent with 'برپایی نمایشگاه عرضه'."}
+{"id": "h0109", "match": false, "confidence": 0.85, "brief": "Single short word ending in 'ل' (looks like 'وصل' or 'اصل'); candidate 'لحظه‌به‌لحظه' is much longer — likely the deliberate error."}
+{"id": "h0110", "match": true, "confidence": 0.6, "brief": "Two lines; top reads like 'قاطع و شدت' / 'به شدت قاطع و', bottom 'شدت'; candidate roughly matches the content."}
+{"id": "h0111", "match": false, "confidence": 0.9, "brief": "Image is just a short dash and a long diagonal stroke (underline/mark); candidate has three words."}
+{"id": "h0112", "match": true, "confidence": 0.7, "brief": "Image reads 'به‌نظر می‌رسد علت'; word order and letters agree, spacing plausible."}
+{"id": "h0113", "match": true, "confidence": 0.55, "brief": "Faint line; consistent with 'تئاتر خیابانی شهروند', but strokes are too light to confirm every letter."}
+{"id": "h0114", "match": false, "confidence": 0.5, "brief": "Letters roughly fit '... طرف باعث افزایش', but 'ازیک' runs together and the ZWNJ before 'طرف' is not supported by the image (expected 'از یک طرف')."}
+{"id": "h0115", "match": false, "confidence": 0.85, "brief": "Image shows a two-part phrase like 'عدم‌التنبؤ/عدم الت...', not the single word 'تسلیم'."}
+{"id": "h0116", "match": false, "confidence": 0.8, "brief": "Second word in image is 'صهیونیست', not 'علیه'."}
+{"id": "h0117", "match": false, "confidence": 0.85, "brief": "Image shows a short form ('لد'/'لتر'-like), nowhere near 'صلی‌الله‌علیه'."}
+{"id": "h0118", "match": false, "confidence": 0.75, "brief": "Only 'روحانی ر...' visible; 'ییس جمهوری' is not present in the line."}
+{"id": "h0119", "match": true, "confidence": 0.6, "brief": "Consistent with 'گمانه‌زنی‌های منتقدان'; ZWNJ placement unverifiable from handwriting but plausible."}
+{"id": "h0120", "match": true, "confidence": 0.7, "brief": "Word count and shapes fit حسینی خواستار اطلاع‌رسانی; ZWNJ not verifiable at this resolution."}
+{"id": "h0121", "match": false, "confidence": 0.9, "brief": "Image reads roughly «پس به او یکی» (three short words + یکی), not «روز پنجشنبه به»."}
+{"id": "h0122", "match": false, "confidence": 0.55, "brief": "Four words, first looks like «قرار/قراردادن» and last like «الاعمار»; «فرآیند آموزش» does not fit."}
+{"id": "h0123", "match": false, "confidence": 0.95, "brief": "Image shows digits ~«۵۸۶» followed by «در»; unrelated to «کنترل جنایت‌ها»."}
+{"id": "h0124", "match": false, "confidence": 0.5, "brief": "Faint line; first word could be کشاورز/کشاورزی but second looks like «کند/کوت», not شهرستان."}
+{"id": "h0125", "match": true, "confidence": 0.55, "brief": "Word count and letter shapes consistent with موفقیت‌آمیز دریافت می‌کنیم; faint, low resolution."}
+{"id": "h0126", "match": true, "confidence": 0.75, "brief": "Fits تعیین ساختار پروتئین (three words, similar shapes)."}
+{"id": "h0127", "match": true, "confidence": 0.55, "brief": "Consistent with حجت‌الاسلام‌والمسلمین دکتر حسن; dense ligatures, ZWNJ unverifiable."}
+{"id": "h0128", "match": true, "confidence": 0.7, "brief": "Three words برای / رفتن / به in that RTL order; letters and spacing fit."}
+{"id": "h0129", "match": false, "confidence": 0.5, "brief": "Image reads like «در سالن ...»; last word on the right is short (ر/ل + د), not هم‌اکنون; word order also differs. Low-res, uncertain."}
+{"id": "h0130", "match": false, "confidence": 0.6, "brief": "Line appears to end with «دارد» (no ید) and no full stop; candidate has دارید."}
+{"id": "h0131", "match": true, "confidence": 0.6, "brief": "و / نزاع / بین‌المللی legible; بین written cursively, ZWNJ in بین‌المللی plausible."}
+{"id": "h0132", "match": false, "confidence": 0.85, "brief": "Image reads «تغییرات ایجاد مشوره»-like, three long words; not «در روابط خانوادگی»."}
+{"id": "h0133", "match": false, "confidence": 0.85, "brief": "Image reads «در روابط خانوادگی», not «در مقایسه با» (appears shifted from h0132)."}
+{"id": "h0134", "match": false, "confidence": 0.7, "brief": "Image reads «قانون بالای بری»-like; no تعیین ساختار پروتئین."}
+{"id": "h0135", "match": false, "confidence": 0.7, "brief": "Image reads «و اما ... مطر»-like; no سودان، اردن and no comma."}
+{"id": "h0136", "match": false, "confidence": 0.95, "brief": "Image reads roughly 'پسر مرتب -' (two words + dash); candidate is unrelated text."}
+{"id": "h0137", "match": true, "confidence": 0.6, "brief": "Digits and layout plausibly agree (-۴۴۶/۰۶۸۳ - -۲۰۰/۹۳۴۱); image shows slash-like separators where candidate has ٫; low-res."}
+{"id": "h0138", "match": false, "confidence": 0.5, "brief": "First word looks like 'بعد' (dot below) rather than 'قبل'; rest 'بازی تمریناتی' agrees."}
+{"id": "h0139", "match": true, "confidence": 0.55, "brief": "Roughly 'بابت جدایی دارم،' fits word count and shapes; first letter ambiguous (د/ب)."}
+{"id": "h0140", "match": false, "confidence": 0.9, "brief": "Image has two number groups joined by '+' (≈۱۳۷۸/۰۶/۱۳۳۷ + ۸۶۶۵۸/۰); candidate only '۵۲۶٫۰۱۳۳'."}
+{"id": "h0141", "match": false, "confidence": 0.3, "brief": "Line is redacted by black bars; text not verifiable."}
+{"id": "h0142", "match": false, "confidence": 0.9, "brief": "Image shows a single small letter (ر/و), not 'پایان‌ناپذیر'."}
+{"id": "h0143", "match": false, "confidence": 0.9, "brief": "Image is essentially blank (faint stroke), not 'تجمل‌گرایی،'."}
+{"id": "h0144", "match": false, "confidence": 0.3, "brief": "Image is a single bold stroke fragment, no visible multi-letter word; candidate not supported at this resolution"}
+{"id": "h0145", "match": false, "confidence": 0.3, "brief": "Only one short bold stroke visible; nothing resembling 'رد گم کردن،'"}
+{"id": "h0146", "match": false, "confidence": 0.3, "brief": "Two thin curved strokes only; no visible 'سیمین‌ترازو»'"}
+{"id": "h0147", "match": true, "confidence": 0.5, "brief": "Single word with an elongated baseline stroke and a dash-like connector; roughly consistent with 'ایرانی-نروژی' but too small to confirm letters"}
+{"id": "h0148", "match": true, "confidence": 0.5, "brief": "Two short lines with a '...' beneath; plausibly 'در حال رقابت' but letters not resolvable"}
+{"id": "h0149", "match": false, "confidence": 0.4, "brief": "Image shows a longer line with several words, not a single short word 'به'"}
+{"id": "h0150", "match": true, "confidence": 0.5, "brief": "Multi-word line with visible 'یکی' at the end; plausibly 'می‌بوسیدند؛ یکی از'"}
+{"id": "h0151", "match": false, "confidence": 0.9, "brief": "Image reads 'صلی الله علیه و سلم' (honorific after the Prophet's name), not 'محمد'"}
+{"id": "h0152", "match": false, "confidence": 0.7, "brief": "Image has two lines; candidate gives only line 1 ('لازم به ذکر'), second faint line ('است که ...') is missing."}
+{"id": "h0153", "match": false, "confidence": 0.6, "brief": "Faint two-line image; first word looks like 'تربیت ...' not 'درک', and second line ('کنم ...') is missing from the candidate."}
+{"id": "h0154", "match": true, "confidence": 0.85, "brief": "Reads 'چوب‌های آتش‌گیر و' as in the image."}
+{"id": "h0155", "match": false, "confidence": 0.9, "brief": "Image reads 'درمقابله با' (two words), not 'گذشته به ظهور'."}
+{"id": "h0156", "match": false, "confidence": 0.85, "brief": "Image reads 'تیر‌ها' / 'تیر ما', not 'نگاهش را مشتاق'."}
+{"id": "h0157", "match": true, "confidence": 0.85, "brief": "Reads 'شکستن کفش بلورین' as in the image."}
+{"id": "h0158", "match": false, "confidence": 0.85, "brief": "Image reads 'وفجوال برخورداری' / 'خاطره و'; candidate 'شناسایی متهمان برخوردی' does not fit."}
+{"id": "h0159", "match": false, "confidence": 0.8, "brief": "Image is a single word looking like 'صحیفه', not 'نهج‌البلاغه'."}
+{"id": "h0160", "match": true, "confidence": 0.85, "brief": "Two lines: سرسوزنی / بدون سرسوزنی; reads as 'سرسوزنی' joined, candidate splits it. Minor spacing difference."}
+{"id": "h0161", "match": true, "confidence": 0.9, "brief": "بخش تفنگ بادی matches, with stray 'ار' stroke at left (likely stray mark)."}
+{"id": "h0162", "match": true, "confidence": 0.8, "brief": "Two lines: برای یک گزارشگر / ... ; candidate matches first line, second line partly legible."}
+{"id": "h0163", "match": false, "confidence": 0.75, "brief": "Image reads 'اخلاقی اورا' (اسلامی not visible); candidate has 'با اصول اخلاقی' — wrong words."}
+{"id": "h0164", "match": true, "confidence": 0.85, "brief": "زیاد از دستمون matches; dotted ی visible."}
+{"id": "h0165", "match": false, "confidence": 0.8, "brief": "Image reads 'ضدی عملیات' or 'صهیونیستی عملیات'; 'اسلامی' not plausible — first word starts with ص/ض."}
+{"id": "h0166", "match": true, "confidence": 0.9, "brief": "عملیات برداری/برداشت matches; 'برداشت' plausible."}
+{"id": "h0167", "match": false, "confidence": 0.7, "brief": "Image reads 'تعیین ساختار پروتئین' with a ZWNJ/extra diacritics; candidate acceptable but last word partly obscured. Low certainty."}
+{"id": "h0168", "match": true, "confidence": 0.55, "brief": "Main line reads مراکز تخصصی ژنومیک; crop also holds an upper neighbour line (است که در) that the candidate omits, and ژنومیک vs ژنویک is hard to settle at this resolution."}
+{"id": "h0169", "match": true, "confidence": 0.6, "brief": "جمهوری آذربایجان پایان fits the visible letter forms; last word is faint."}
+{"id": "h0170", "match": true, "confidence": 0.5, "brief": "آسیب‌های ماهواره می‌شود matches; there may be an extra ـای on ماهواره (ماهواره‌ای) and the final period is not clearly visible."}
+{"id": "h0171", "match": true, "confidence": 0.7, "brief": "اما برآیند موضع‌گیری agrees with the image; spacing/ZWNJ in موضع‌گیری not verifiable from ink alone."}
+{"id": "h0172", "match": false, "confidence": 0.55, "brief": "In the image the rightmost (first) number is ۱۷۱٫۴۳۳۴, then ×, then ۵۲۲٫۷۵۲۶, with the dash at the far left end; the candidate has the operands in the reverse order and the dash leading. Separators also look like ٬ rather than ٫."}
+{"id": "h0173", "match": true, "confidence": 0.6, "brief": "عراقی‌ها، همه‌چیز نابود matches the visible words; ZWNJ placement in the first two words is an inference."}
+{"id": "h0174", "match": false, "confidence": 0.95, "brief": "The crop contains only a few disconnected dots and dashes, no legible letters; اسلامی گفت: is not present."}
+{"id": "h0175", "match": true, "confidence": 0.65, "brief": "سفر دو روزه fits the three word shapes; the final ه is a small loop."}
+{"id": "h0176", "match": false, "confidence": 0.8, "brief": "Image ends 'نیاز دارد', candidate has 'نیاز دارید' (extra ی)"}
+{"id": "h0177", "match": false, "confidence": 0.95, "brief": "Image shows only a lone 'ص' fragment; candidate 'غدیر و صاحب' has no support"}
+{"id": "h0178", "match": true, "confidence": 0.7, "brief": "Reads شمس تبریزی می‌آفریند with ZWNJ, consistent with line"}
+{"id": "h0179", "match": false, "confidence": 0.55, "brief": "Second word looks like 'رد' (البته رد درخواست), not 'این'"}
+{"id": "h0180", "match": false, "confidence": 0.8, "brief": "Image reads roughly 'مى‌پزند و یار'-type shapes; no 'سازد' and final word is not 'هر'"}
+{"id": "h0181", "match": false, "confidence": 0.95, "brief": "Image reads 'عملیات بریت...' ; candidate 'قزوین گفت:' is unrelated"}
+{"id": "h0182", "match": true, "confidence": 0.65, "brief": "انتقادهای بی‌پاسخ محتشمیان fits word count and letter shapes; ZWNJ plausible"}
+{"id": "h0183", "match": true, "confidence": 0.7, "brief": "خبرگزاری فارس: فرماندار matches the three segments"}

@@ -1,0 +1,96 @@
+{"id": "t0000", "match": true, "confidence": 0.85, "brief": "Matches: زینت‌آلات و وسایلی از طلا، نقره، الماس و نیز"}
+{"id": "t0001", "match": true, "confidence": 0.9, "brief": "Large 'است.' matches"}
+{"id": "t0002", "match": true, "confidence": 0.7, "brief": "Small script; reading consistent with گوگرد در کراتین که در ساختار مو و ناخن"}
+{"id": "t0003", "match": true, "confidence": 0.75, "brief": "Short line 'کرده بود.' consistent"}
+{"id": "t0004", "match": true, "confidence": 0.85, "brief": "'ایران شد.' matches"}
+{"id": "t0005", "match": true, "confidence": 0.85, "brief": "آدم‌خواری قرار گرفته، در عمق matches"}
+{"id": "t0006", "match": true, "confidence": 0.65, "brief": "Tiny script; word count/shape consistent with the long line"}
+{"id": "t0007", "match": true, "confidence": 0.7, "brief": "'و از شهرهای مهمی که بنا' consistent with visible strokes"}
+{"id": "t0008", "match": false, "confidence": 0.85, "brief": "image starts with an extra word (افتخاری) before تعریف; candidate drops it"}
+{"id": "t0009", "match": true, "confidence": 0.8, "brief": "word sequence and spacing agree with the line"}
+{"id": "t0010", "match": true, "confidence": 0.7, "brief": "letters and word breaks agree; آریایی‌ها/آن‌ها plausible ZWNJ"}
+{"id": "t0011", "match": true, "confidence": 0.9, "brief": "و ندارد matches; final period not visible but negligible"}
+{"id": "t0012", "match": true, "confidence": 0.7, "brief": "جزینی سپس تصریح کرد: ۳۰ درصد این fits the line"}
+{"id": "t0013", "match": true, "confidence": 0.7, "brief": "faint line but consistent with candidate"}
+{"id": "t0014", "match": true, "confidence": 0.95, "brief": "میزان محصول matches"}
+{"id": "t0015", "match": true, "confidence": 0.95, "brief": "دارد matches"}
+{"id": "t0016", "match": false, "confidence": 0.9, "brief": "Image reads 'شهر ژنو آماده شد' (three words: شهر / ژنو / آماده شد); candidate 'ژنو آغاز شده بود' has wrong words."}
+{"id": "t0017", "match": false, "confidence": 0.95, "brief": "Image line is 'وصل شده بود.'; candidate 'سپرد.' is entirely different."}
+{"id": "t0018", "match": true, "confidence": 0.95, "brief": "Letters, spacing and ZWNJ (بازی) match the image."}
+{"id": "t0019", "match": true, "confidence": 0.85, "brief": "یلان، دهلیز کوچه matches; کوچه appears written with a slight gap but same word."}
+{"id": "t0020", "match": true, "confidence": 0.6, "brief": "Tiny, faint line; reads as 'تحقیقات پاندا، یک طرح را برای تغذیه', consistent with candidate."}
+{"id": "t0021", "match": true, "confidence": 0.9, "brief": "نواخته می‌شود (ZWNJ) و موهای دم اسب است all match."}
+{"id": "t0022", "match": true, "confidence": 0.9, "brief": "معتاد هستند matches the image."}
+{"id": "t0023", "match": true, "confidence": 0.9, "brief": "بحمدالله عزم راسخ ملت و مسئولان matches the image."}
+{"id": "t0024", "match": true, "confidence": 0.9, "brief": "Word sequence and spacing agree with the handwritten line."}
+{"id": "t0025", "match": true, "confidence": 0.85, "brief": "برخی از مفسران پیشنهاد کرده‌اند که — matches; ZWNJ in کرده‌اند plausible for the joined handwritten word."}
+{"id": "t0026", "match": true, "confidence": 0.85, "brief": "یکی از بمب‌ها از فاصله ۱۵۰ متری به — matches, including the numeral ۱۵۰."}
+{"id": "t0027", "match": true, "confidence": 0.7, "brief": "Long line content and word order agree; image has no visible trailing period and ZWNJ placements cannot be fully resolved at this resolution."}
+{"id": "t0028", "match": true, "confidence": 0.9, "brief": "رکود طولانی یا بدتر اتفاق خواهد — matches."}
+{"id": "t0029", "match": true, "confidence": 0.85, "brief": "شعب اخذ رای در انتخابات شرکت — matches; diacritic on اخذ not transcribed, acceptable."}
+{"id": "t0030", "match": true, "confidence": 0.9, "brief": "امکان‌پذیر — matches."}
+{"id": "t0031", "match": false, "confidence": 0.9, "brief": "Image shows only two faint short words (roughly 'رسم خورد'), not the multi-word sentence لشکرکشی‌های بزرگی در این منطقه رقم خورد."}
+{"id": "t0032", "match": true, "confidence": 0.6, "brief": "Plausible reading; small final words hard to resolve, no clear discrepancy."}
+{"id": "t0033", "match": true, "confidence": 0.7, "brief": "Words and order consistent with the line."}
+{"id": "t0034", "match": true, "confidence": 0.75, "brief": "علاوه بر گندم، محصولات matches; left edge faint."}
+{"id": "t0035", "match": true, "confidence": 0.8, "brief": "All words legible and match."}
+{"id": "t0036", "match": false, "confidence": 0.7, "brief": "First word reads عربی, not بصری."}
+{"id": "t0037", "match": false, "confidence": 0.5, "brief": "Line appears to start with در دادگاه; candidate omits در."}
+{"id": "t0038", "match": true, "confidence": 0.8, "brief": "All words legible and match."}
+{"id": "t0039", "match": true, "confidence": 0.75, "brief": "Matches, including ZWNJ in رغبت‌های."}
+{"id": "t0040", "match": false, "confidence": 0.55, "brief": "image reads 'احساس تحقیری را نسبت به', candidate has 'تحقیرش'; first words 'تلاش کرد' also doubtful (image looks like 'تلاش/کزد')"}
+{"id": "t0041", "match": true, "confidence": 0.93, "brief": "wording and spacing agree with the line"}
+{"id": "t0042", "match": true, "confidence": 0.9, "brief": "agrees; faint image but words and order match"}
+{"id": "t0043", "match": false, "confidence": 0.6, "brief": "image has an extra word 'ما' above the line start before 'مرد در فروشگاه‌های', missing in candidate"}
+{"id": "t0044", "match": true, "confidence": 0.92, "brief": "agrees including 'بالأخره'"}
+{"id": "t0045", "match": true, "confidence": 0.9, "brief": "agrees"}
+{"id": "t0046", "match": true, "confidence": 0.9, "brief": "agrees"}
+{"id": "t0047", "match": true, "confidence": 0.85, "brief": "agrees; 'بهره برد' written as two words, dot at end"}
+{"id": "t0048", "match": true, "confidence": 0.8, "brief": "Words and order agree; image is low-res but letter shapes fit."}
+{"id": "t0049", "match": true, "confidence": 0.75, "brief": "Agrees including ZWNJ in مجموعه‌ها; 'ماحصل' reads as written."}
+{"id": "t0050", "match": true, "confidence": 0.5, "brief": "Compact scrawl reads roughly 'از بیرون'; an extra stroke/mark at left is ambiguous."}
+{"id": "t0051", "match": false, "confidence": 0.85, "brief": "Image shows two words (roughly 'مردم' + a second word), not the single word 'موسمی'."}
+{"id": "t0052", "match": true, "confidence": 0.8, "brief": "Word sequence and ZWNJ forms (نموده‌ایم، تلفظ‌های) agree."}
+{"id": "t0053", "match": true, "confidence": 0.8, "brief": "Agrees, including '۱' and ZWNJ in جدول‌های."}
+{"id": "t0054", "match": true, "confidence": 0.85, "brief": "All six words match the image."}
+{"id": "t0055", "match": false, "confidence": 0.6, "brief": "Image is a short stacked fragment of ~3 short lines; candidate wording does not clearly fit."}
+{"id": "t0056", "match": true, "confidence": 0.6, "brief": "نیز ۴۰۰ سهم در نظر گرفته; handwriting makes last word look like نگرفته, but plausible."}
+{"id": "t0057", "match": true, "confidence": 0.9, "brief": "پیام من، و پیامی را با همین محتوا انتشار دهند. matches candidate."}
+{"id": "t0058", "match": true, "confidence": 0.75, "brief": "برخوردهای تک‌بعدی; candidate uses space instead of ZWNJ, otherwise matches."}
+{"id": "t0059", "match": true, "confidence": 0.8, "brief": "پخش شود، و یا ابعاد آن گسترش یابد یا خیر. matches."}
+{"id": "t0060", "match": true, "confidence": 0.5, "brief": "Sentence and word count match; 'شوتی' uncertain vs ضربه‌ای in faint handwriting."}
+{"id": "t0061", "match": true, "confidence": 0.85, "brief": "از خط تولید درآمده باشد; candidate uses space instead of ZWNJ."}
+{"id": "t0062", "match": false, "confidence": 0.85, "brief": "Image has leading words (رئیس مرکز) before پزشکی زاهدان and 'نفر' before پرستار; candidate omits them."}
+{"id": "t0063", "match": true, "confidence": 0.6, "brief": "دفتر ... چیزی نوشته نمی‌شود; matches word count and ending, middle word faint."}
+{"id": "t0064", "match": false, "confidence": 0.6, "brief": "Image shows 'است' followed by a closing-parenthesis-like curve before the dot; candidate 'است.' omits it."}
+{"id": "t0065", "match": true, "confidence": 0.7, "brief": "Words match; چهار/چوب spacing ambiguous (could be چهار چوب)."}
+{"id": "t0066", "match": true, "confidence": 0.85, "brief": "Matches, including ZWNJ in می‌سازد."}
+{"id": "t0067", "match": true, "confidence": 0.8, "brief": "Matches; ZWNJ in مالباختگان consistent with joined script."}
+{"id": "t0068", "match": true, "confidence": 0.75, "brief": "Matches."}
+{"id": "t0069", "match": true, "confidence": 0.6, "brief": "Second token resembles a ۵, could be a detached ه."}
+{"id": "t0070", "match": false, "confidence": 0.75, "brief": "Image line reads 'روس به ازدواج سیاسی' ending in a stray 'ی'; 'با دخترانی' is not on this line."}
+{"id": "t0071", "match": true, "confidence": 0.75, "brief": "Matches."}
+{"id": "t0072", "match": true, "confidence": 0.93, "brief": "Matches; روشن‌فکران with ZWNJ as written."}
+{"id": "t0073", "match": true, "confidence": 0.95, "brief": "Matches."}
+{"id": "t0074", "match": false, "confidence": 0.95, "brief": "Image reads 'سد در آینده اتفاق'; candidate has different words ('باعث شد' vs 'سد', missing 'اتفاق')."}
+{"id": "t0075", "match": true, "confidence": 0.93, "brief": "Matches; مجموعه‌های / می‌پردازد with ZWNJ."}
+{"id": "t0076", "match": true, "confidence": 0.9, "brief": "Matches; comma after کسری as written."}
+{"id": "t0077", "match": true, "confidence": 0.85, "brief": "Matches; faint line, بی‌بی‌سی with ZWNJ."}
+{"id": "t0078", "match": true, "confidence": 0.95, "brief": "Matches."}
+{"id": "t0079", "match": true, "confidence": 0.92, "brief": "Matches; پیش‌تر with ZWNJ."}
+{"id": "t0080", "match": true, "confidence": 0.9, "brief": "Matches image word for word."}
+{"id": "t0081", "match": true, "confidence": 0.95, "brief": "Matches."}
+{"id": "t0082", "match": true, "confidence": 0.75, "brief": "Image reads 'آرا'; candidate 'آراء' is a spelling variant, rest matches."}
+{"id": "t0083", "match": false, "confidence": 0.6, "brief": "Candidate has extra 'با' before 'بمب‌های'; image appears to read 'روستا را بمب‌های بنزینی'. Tiny faint line, low-res."}
+{"id": "t0084", "match": true, "confidence": 0.9, "brief": "Matches ('اشاره کرد .')."}
+{"id": "t0085", "match": true, "confidence": 0.85, "brief": "Matches."}
+{"id": "t0086", "match": true, "confidence": 0.9, "brief": "Matches."}
+{"id": "t0087", "match": true, "confidence": 0.95, "brief": "Matches."}
+{"id": "t0088", "match": true, "confidence": 0.9, "brief": "«این هنر است» matches; final period present in both."}
+{"id": "t0089", "match": true, "confidence": 0.8, "brief": "«نداریم» برخاسته از چیست.» matches letter for letter, including closing guillemet and period."}
+{"id": "t0090", "match": true, "confidence": 0.75, "brief": "«آقای عبدالله» matches; hamza on آقا and small diacritics present; no extra words."}
+{"id": "t0091", "match": false, "confidence": 0.75, "brief": "Image reads «مسئول» (with hamza on و); candidate has «مسلول». Rest «مواجه بودیم.»» matches."}
+{"id": "t0092", "match": false, "confidence": 0.7, "brief": "Image line starts with «ها» (leftover from previous word «...ها») and ends with «اول» after «جایزه»; candidate omits both."}
+{"id": "t0093", "match": true, "confidence": 0.9, "brief": "«دبیرخانه جشنواره فیلم فجر خبر داد.» matches including final period."}
+{"id": "t0094", "match": false, "confidence": 0.55, "brief": "Image appears to read «دمکراسی صفا/صفای» without و and without «رً»; candidate «دموکراسی صرفاً» differs. Low-resolution line, so moderate confidence."}
+{"id": "t0095", "match": true, "confidence": 0.85, "brief": "«به گزارش خبرنگار سیاسی خبرگزاری» matches; no spacing/ZWNJ issues visible."}

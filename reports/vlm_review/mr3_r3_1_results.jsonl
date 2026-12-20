@@ -1,0 +1,136 @@
+{"id": "Y0136", "match": false, "confidence": 0.5, "brief": "Single closed loop with descending tail, reads more like ۸/۲ than ۴; digit '4' not supported."}
+{"id": "Y0137", "match": false, "confidence": 0.45, "brief": "Low baseline stroke with a tall connector and dot(s) above right; shape suggests شد/برد, not که (no ک bowl)."}
+{"id": "Y0138", "match": true, "confidence": 0.5, "brief": "Several alef-like vertical strokes on a baseline with dots; 'اا' plausible though possibly more letters (الا)."}
+{"id": "Y0139", "match": false, "confidence": 0.8, "brief": "Image shows ۰/۰۱-like digits over a rule (several circles plus a ۱); '11' misses the visible zeros and slash."}
+{"id": "Y0140", "match": true, "confidence": 0.55, "brief": "Blurry; a round ۰ followed by a stroke resembling ۱, '10' plausible."}
+{"id": "Y0141", "match": false, "confidence": 0.4, "brief": "Fragmentary thin strokes, three teeth + a final stroke; could be برابر but image is too faint to confirm; letters unresolved."}
+{"id": "Y0142", "match": true, "confidence": 0.5, "brief": "Curved final ح loop with teeth and a mark above; نکاح plausible."}
+{"id": "Y0143", "match": false, "confidence": 0.3, "brief": "Tiny faint clipped fragment at bottom of tile, illegible; 'ممکن' unverifiable."}
+{"id": "Y0144", "match": true, "confidence": 0.55, "brief": "Low-res; glyph sequence (ز/ر-like start, dotted middle, long tail into final bowl) is consistent with زمین; nothing contradicts."}
+{"id": "Y0145", "match": false, "confidence": 0.4, "brief": "Visible dots above the middle of the word; لحمه has no dotted letters. Reads more like نحوه/کُتب. Word shape otherwise single-word, so possibly a letter error."}
+{"id": "Y0146", "match": false, "confidence": 0.45, "brief": "Line is wide with several joined glyphs, a و-like loop at the left and a bracket-like mark; does not look like short افات (two alefs)."}
+{"id": "Y0147", "match": false, "confidence": 0.4, "brief": "Appears to be two words (خواهد + short word) rather than single جایی; spacing contradicts."}
+{"id": "Y0148", "match": true, "confidence": 0.35, "brief": "Tiny fragment, stacked strokes with a horizontal bar; could be ماده with bleed from adjacent line; cannot confirm letters."}
+{"id": "Y0149", "match": false, "confidence": 0.35, "brief": "Faint, broken strokes with a tall vertical and small loop; ص-و-ر-ت sequence not discernible; looks like است که. Very low confidence."}
+{"id": "Y0150", "match": false, "confidence": 0.4, "brief": "Crop shows three stacked short fragments (مثل / یک / د), not a single-line وارد."}
+{"id": "Y0151", "match": true, "confidence": 0.5, "brief": "Single word with ک/کا shape, joined middle and a long tail/underline ending left; consistent with کنند, with ن possibly swallowed into the join."}
+{"id": "Y0152", "match": false, "confidence": 0.55, "brief": "Line reads like حازم/خازم: initial letter has a ح/خ shape with dots above, no ت-like cluster; final letter looks م, not ه. 'تازه' does not fit."}
+{"id": "Y0153", "match": true, "confidence": 0.5, "brief": "Faint grey line; shape consistent with مجمع, single word. Low-resolution, not certain."}
+{"id": "Y0154", "match": true, "confidence": 0.6, "brief": "Sits-baseline word with ع/م bumps consistent with معمول/معمو; candidate 'معمو' matches visible letters, possibly a truncated final ل."}
+{"id": "Y0155", "match": true, "confidence": 0.45, "brief": "Faint, small; a س-like start and tooth cluster ending with ر is plausible. Cannot resolve better at this size."}
+{"id": "Y0156", "match": true, "confidence": 0.5, "brief": "Initial ل + ی + ر + ی shape visible; could also be سیری/نیری. Plausible match."}
+{"id": "Y0157", "match": false, "confidence": 0.5, "brief": "Word appears to be مثلث/مثلث-like: dots above final cluster suggest ث rather than ه; 'مثله' uncertain-to-wrong. Punctuation mark follows."}
+{"id": "Y0158", "match": true, "confidence": 0.5, "brief": "Faint; a short word with long ascender stroke at end consistent with کلیه."}
+{"id": "Y0159", "match": true, "confidence": 0.6, "brief": "امیر followed by a drawn box/bracket; letters consistent."}
+{"id": "Y0160", "match": true, "confidence": 0.8, "brief": "Image reads یعنی (یـعـنـی); matches."}
+{"id": "Y0161", "match": true, "confidence": 0.75, "brief": "Image reads بطور with attached ب-ط-و-ر; matches."}
+{"id": "Y0162", "match": true, "confidence": 0.5, "brief": "Scribble consistent with حسبه; low-res, points unreadable."}
+{"id": "Y0163", "match": true, "confidence": 0.5, "brief": "Reads نـدای with kashida-stretched letters; matches."}
+{"id": "Y0164", "match": true, "confidence": 0.55, "brief": "Reads مهمم/مهام; matches likely."}
+{"id": "Y0165", "match": false, "confidence": 0.6, "brief": "Image appears to read بعده (ب-ع-د-ه), not پیدا."}
+{"id": "Y0166", "match": false, "confidence": 0.6, "brief": "Image shows کنون/نوی-like shapes, not ترین (no ر)."}
+{"id": "Y0167", "match": true, "confidence": 0.6, "brief": "Reads شدیم (ش-د-ی-م); matches."}
+{"id": "Y0168", "match": false, "confidence": 0.55, "brief": "Image shows a multi-letter word starting with a د/ر-like hook followed by پ/ب and لا; no س-ل-ا-م shape. Likely the planted error."}
+{"id": "Y0169", "match": true, "confidence": 0.7, "brief": "سعید shape (initial س, teeth, ی, final د) consistent with the scrawl."}
+{"id": "Y0170", "match": true, "confidence": 0.55, "brief": "ک + teeth + ر/ت with long ascender; consistent with کاتر, low resolution."}
+{"id": "Y0171", "match": true, "confidence": 0.4, "brief": "Very noisy patch; ل-ا-م-like strokes visible, cannot confirm or refute لائم."}
+{"id": "Y0172", "match": true, "confidence": 0.7, "brief": "Digits '0/0 1' with separators; matches ۰/۰۱."}
+{"id": "Y0173", "match": false, "confidence": 0.45, "brief": "Heavily scribbled, multi-loop signature-like word wider than شمار; letters not verifiable."}
+{"id": "Y0174", "match": true, "confidence": 0.5, "brief": "ب/پ + ی + م + final ه-like tail; plausible بیمه."}
+{"id": "Y0175", "match": true, "confidence": 0.5, "brief": "ا + ت + ق/ف with final bowl; plausible اتاق."}
+{"id": "Y0176", "match": true, "confidence": 0.55, "brief": "Plausible: alef-ish tall stroke, tooth, final heh; low-res, letters consistent with اینه."}
+{"id": "Y0177", "match": true, "confidence": 0.5, "brief": "Two-part stacked word, dots below plausible for پیدا; low-res."}
+{"id": "Y0178", "match": false, "confidence": 0.6, "brief": "Image reads more like هفته (initial heh loop + ت + heh) than قیمت; no clear qaf bowl/two dots."}
+{"id": "Y0179", "match": true, "confidence": 0.4, "brief": "Faint gray patch; letter count/dots roughly fit نیسی, unreadable detail."}
+{"id": "Y0180", "match": true, "confidence": 0.8, "brief": "Compact محمد with shadda-like mark above; consistent."}
+{"id": "Y0181", "match": true, "confidence": 0.6, "brief": "Faint gray; tooth + tall stroke + final heh fits برای (could be بزاری)."}
+{"id": "Y0182", "match": false, "confidence": 0.9, "brief": "Image reads حذف (heh + zheh with dot + qaf/feh tail), not موزم."}
+{"id": "Y0183", "match": true, "confidence": 0.5, "brief": "Curved tooth/ain-like start + final dal fits اومد; low-res."}
+{"id": "Y0184", "match": false, "confidence": 0.5, "brief": "Image shows 'ریشه' followed by more letters, looks like 'ریشه‌ای' or 'ریشهای'; candidate omits the suffix (crop is partly cut)."}
+{"id": "Y0185", "match": false, "confidence": 0.6, "brief": "Image reads 'بمان' (or 'بماند'), not ' همان'."}
+{"id": "Y0186", "match": true, "confidence": 0.6, "brief": "Faint/low-quality crop; shape is consistent with 'خوبی'."}
+{"id": "Y0187", "match": false, "confidence": 0.6, "brief": "Image reads 'یاعور' (یا عور) in two groups, not 'یاضی'."}
+{"id": "Y0188", "match": false, "confidence": 0.55, "brief": "Image looks like 'فرمود' with a final letter, not 'قرود'."}
+{"id": "Y0189", "match": false, "confidence": 0.65, "brief": "Image reads 'جداپی'/'جدا یی' with dots below, not 'رانی'."}
+{"id": "Y0190", "match": true, "confidence": 0.6, "brief": "Cursive 'عرضه', joined script; plausible."}
+{"id": "Y0191", "match": false, "confidence": 0.5, "brief": "Image shows a longer word with dotted underline, cut off at bottom; not clearly 'زنبی'."}
+{"id": "Y0192", "match": true, "confidence": 0.7, "brief": "Image reads حاضر; letters and spacing agree."}
+{"id": "Y0193", "match": true, "confidence": 0.55, "brief": "Digits-only line consistent with ۱۳۸۲; crop is faint and clipped at the right edge."}
+{"id": "Y0194", "match": true, "confidence": 0.5, "brief": "Looks like بوده/بودم; final letter unclear at this resolution."}
+{"id": "Y0195", "match": false, "confidence": 0.5, "brief": "Image looks like رقیب/رگیت is questionable: trailing letters with two dots, not a clear final ت; likely wrong candidate."}
+{"id": "Y0196", "match": true, "confidence": 0.55, "brief": "Shape with ق loop and final ق consistent with رفیق."}
+{"id": "Y0197", "match": false, "confidence": 0.45, "brief": "Image looks like a longer word (مشهدی/مجتبی-like) with a distinct medial letter, not منعی."}
+{"id": "Y0198", "match": true, "confidence": 0.4, "brief": "Short low line, mostly a baseline stroke; plausible but too small to confirm letters."}
+{"id": "Y0199", "match": true, "confidence": 0.5, "brief": "Plausible مورد; first letter has a high ascender, could be ط-type instead."}
+{"id": "Y0200", "match": true, "confidence": 0.9, "brief": "Digits ۳۰, hyphen, ۱ laid out exactly as in the image"}
+{"id": "Y0201", "match": false, "confidence": 0.6, "brief": "Image shows two words (looks like «دیکره را» / «دیگر را»); candidate «نگرم» has different letters and word count"}
+{"id": "Y0202", "match": false, "confidence": 0.65, "brief": "Image shows two words with a clear «سهم»-like shape at right; «مثال» does not fit"}
+{"id": "Y0203", "match": true, "confidence": 0.5, "brief": "Letter count and shape (ن ج + teeth + ب) fit «نجیب»; image is small and low-contrast, final ب/ی strokes are uncertain"}
+{"id": "Y0204", "match": false, "confidence": 0.75, "brief": "Image shows a five-letter word with a final ر/د descender (like «ندارد»); candidate «اور» is far shorter"}
+{"id": "Y0205", "match": false, "confidence": 0.5, "brief": "Image looks like «باید»/«باقی»-shape with a leading ب; «یکی» does not fit well, though crop is faint"}
+{"id": "Y0206", "match": false, "confidence": 0.55, "brief": "Image shows an overlined word ending in «ای»/«یی»; candidate «امنایی» has an extra initial ا+م not visible"}
+{"id": "Y0207", "match": false, "confidence": 0.7, "brief": "Image shows a longer word with an initial آ/ا and م-like loop (like «آمده»); «تجه» does not fit"}
+{"id": "Y0208", "match": true, "confidence": 0.6, "brief": "Tiny crop; reads like نها with final ه, no contradiction visible"}
+{"id": "Y0209", "match": true, "confidence": 0.4, "brief": "Very faint/blurry line; letter shapes consistent with اسد but unresolvable at this resolution"}
+{"id": "Y0210", "match": true, "confidence": 0.7, "brief": "Single short word with dots above and ش-like tail, consistent with بیش"}
+{"id": "Y0211", "match": true, "confidence": 0.6, "brief": "Short word with ک/ر/د shapes consistent with کرد"}
+{"id": "Y0212", "match": false, "confidence": 0.55, "brief": "Crop shows only a final ها-like shape; initial ب of بها not visible"}
+{"id": "Y0213", "match": true, "confidence": 0.65, "brief": "Word with three dots above and final د, consistent with چند"}
+{"id": "Y0214", "match": true, "confidence": 0.6, "brief": "س-like teeth followed by final ت, consistent with است"}
+{"id": "Y0215", "match": true, "confidence": 0.5, "brief": "Very small crop; م then ه plausible for منه, low certainty"}
+{"id": "Y0216", "match": true, "confidence": 0.6, "brief": "Cropped script reads ص-ف-ی with final stroke; consistent with صفی, tail could belong to a following letter."}
+{"id": "Y0217", "match": true, "confidence": 0.5, "brief": "Tiny grey crop shows a ن-like start and looped ک/ه shape; plausible for نکه, low resolution."}
+{"id": "Y0218", "match": true, "confidence": 0.5, "brief": "Stacked strokes with two upper dots and a ی-like descender; compatible with های."}
+{"id": "Y0219", "match": true, "confidence": 0.4, "brief": "Line shows د + ر/ز teeth + final stroke; داز is plausible but ز vs ر dots not resolvable."}
+{"id": "Y0220", "match": false, "confidence": 0.55, "brief": "Three dots above a loop then a final ی-like tail with no second چ loop; reads more like one dotted letter + ی, so چچی is doubtful."}
+{"id": "Y0221", "match": false, "confidence": 0.5, "brief": "Faint crop shows short connected strokes unlike و-س-ط; no ط-like upright/loop seen."}
+{"id": "Y0222", "match": true, "confidence": 0.4, "brief": "Faint baseline strokes with a final tooth cluster; سرت is plausible, cannot resolve ر vs ز or ت dots."}
+{"id": "Y0223", "match": false, "confidence": 0.55, "brief": "Bold cursive line reads س + ع/خ-like loop + ت/ر shape (e.g. سفر/سعر); no ط-shaped ending, so سطح is doubtful."}
+{"id": "Y0224", "match": false, "confidence": 0.85, "brief": "Image reads 'چارپای' (چ-ا-ر-پ-ا-ی), not 'جان'"}
+{"id": "Y0225", "match": false, "confidence": 0.45, "brief": "Very faint; visible strokes look like 'رام' but final form is unclear"}
+{"id": "Y0226", "match": false, "confidence": 0.55, "brief": "Image appears 'ذارل' with a ر between ذ and ل, not 'ذیل'"}
+{"id": "Y0227", "match": false, "confidence": 0.55, "brief": "Image appears to end in a د ('واید'), candidate lacks final letter"}
+{"id": "Y0228", "match": true, "confidence": 0.3, "brief": "Faint grey; ends in '...ها' which is consistent, middle letters unreadable"}
+{"id": "Y0229", "match": true, "confidence": 0.7, "brief": "Consistent with 'نعل'; dotted underline obscures baseline"}
+{"id": "Y0230", "match": false, "confidence": 0.5, "brief": "Initial letter looks like ب/پ with dots ('بست'), not د"}
+{"id": "Y0231", "match": true, "confidence": 0.5, "brief": "Faint grey; letter shapes consistent with 'بود'"}
+{"id": "Y0232", "match": false, "confidence": 0.45, "brief": "Image shows a looped joined shape (like دلب/دلر) with no ز or ن shape visible; زدن not supported."}
+{"id": "Y0233", "match": false, "confidence": 0.4, "brief": "Shape reads like بدر/چپر with two dots below; no ی-ش tail as in پیش."}
+{"id": "Y0234", "match": false, "confidence": 0.5, "brief": "Visible letters are د-ر (بدر-like); candidate دان lacks ر and has ن."}
+{"id": "Y0235", "match": true, "confidence": 0.5, "brief": "A stray stroke then a joined word consistent with بعد; image too small to confirm spacing."}
+{"id": "Y0236", "match": true, "confidence": 0.3, "brief": "Very faint line; a joined short word with a tail, پسر is plausible but unverified."}
+{"id": "Y0237", "match": true, "confidence": 0.35, "brief": "Short joined word with final ر-like tail and dots above; کرب plausible but unverified."}
+{"id": "Y0238", "match": true, "confidence": 0.45, "brief": "Three joined letters with dots below, ندر plausible; possibly a final letter after ر."}
+{"id": "Y0239", "match": false, "confidence": 0.5, "brief": "Two dots above and a ل-like ascender with final د (جلد/چلد shape); no ز-ب-ز pattern of باز."}
+{"id": "Y0240", "match": true, "confidence": 0.8, "brief": "Image reads لعل; letters and single-word spacing agree."}
+{"id": "Y0241", "match": false, "confidence": 0.55, "brief": "Image looks like محم (initial م + ح with final م, dots below); میم (ی baseline stroke) does not fit well."}
+{"id": "Y0242", "match": true, "confidence": 0.65, "brief": "Image reads دید with a short trailing stroke; matches candidate closely enough."}
+{"id": "Y0243", "match": true, "confidence": 0.55, "brief": "Faint line, appears رمز; final letter shape ambiguous but compatible."}
+{"id": "Y0244", "match": true, "confidence": 0.65, "brief": "Image reads مگر (م + ک on baseline + ر); consistent with candidate."}
+{"id": "Y0245", "match": false, "confidence": 0.5, "brief": "Image appears to show آب / أب (alef with hamza-like mark over ب), not اگر."}
+{"id": "Y0246", "match": false, "confidence": 0.6, "brief": "Image looks like جسر/جسد (ج + س + ر/د with dot below), not جین (no ی tooth or double dots below visible)."}
+{"id": "Y0247", "match": false, "confidence": 0.7, "brief": "Image reads لعل (same word as Y0240, with ع dots/shape); candidate لول lacks the ع."}
+{"id": "Y0248", "match": true, "confidence": 0.55, "brief": "Faint, low-contrast crop; three-letter shape consistent with متر, dots not resolvable."}
+{"id": "Y0249", "match": true, "confidence": 0.8, "brief": "Faint crop; shape and dot placement consistent with این."}
+{"id": "Y0250", "match": true, "confidence": 0.8, "brief": "Three-tooth shape with three dots above, consistent with چند."}
+{"id": "Y0251", "match": true, "confidence": 0.45, "brief": "Messy scrawl; kaf+teeth shape could be کار, but final letter is not clearly a ر (could be که)."}
+{"id": "Y0252", "match": true, "confidence": 0.85, "brief": "ح + دا + کر with slash-like ک, matches حداکثر as one joined word."}
+{"id": "Y0253", "match": false, "confidence": 0.7, "brief": "Digits read as ۹.۶ (first digit a 9-like ۹, second a 6-like ۶); candidate ۶.۲ has both digits wrong."}
+{"id": "Y0254", "match": true, "confidence": 0.7, "brief": "Short word with لـت ascender-to-teeth, consistent with ملت."}
+{"id": "Y0255", "match": true, "confidence": 0.5, "brief": "Very small, light crop; shows a kaf-like stroke plus a hook, plausibly کار, could be کر/را."}
+{"id": "Y0256", "match": true, "confidence": 0.8, "brief": "Looks like «این»; faint ink, two dots visible, acceptable"}
+{"id": "Y0257", "match": false, "confidence": 0.75, "brief": "Image shows «کله‌ای» (extra ی after کله, joined); candidate lacks the final ی"}
+{"id": "Y0258", "match": true, "confidence": 0.6, "brief": "Faint «این» plausible; dots visible above, letters hard to read"}
+{"id": "Y0259", "match": false, "confidence": 0.7, "brief": "Image shows a short form with final hook, reads «هم»; candidate «هدم» has an extra د"}
+{"id": "Y0260", "match": true, "confidence": 0.75, "brief": "«نشده» — the initial ن is a short stroke before ش, acceptable"}
+{"id": "Y0261", "match": true, "confidence": 0.6, "brief": "«توی» plausible; faint, two dots above و area"}
+{"id": "Y0262", "match": false, "confidence": 0.6, "brief": "Image shows a joined word with two dots below (بگو-like); candidate «این» does not fit"}
+{"id": "Y0263", "match": false, "confidence": 0.6, "brief": "Image is a short single-letter form with one dot above (ب-like / «به»); candidate «منه» does not fit"}
+{"id": "Y0264", "match": true, "confidence": 0.6, "brief": "Short word ending in a final د-like hook; plausible عید, image tiny/cut off."}
+{"id": "Y0265", "match": true, "confidence": 0.5, "brief": "Small clipped word, consistent with علم; very low resolution."}
+{"id": "Y0266", "match": false, "confidence": 0.55, "brief": "Image shows a broader multi-stroke word with a long baseline, not a short مرز."}
+{"id": "Y0267", "match": true, "confidence": 0.35, "brief": "Faint grey fragment, illegible; no contradiction with خبر."}
+{"id": "Y0268", "match": false, "confidence": 0.6, "brief": "Image shows multiple disconnected strokes/words, not a single short ضرب."}
+{"id": "Y0269", "match": true, "confidence": 0.4, "brief": "Faint curved strokes, could be نوع; illegible."}
+{"id": "Y0270", "match": true, "confidence": 0.55, "brief": "Two lines: a baseline stroke above and a longer word below; خاندان plausible for lower line."}
+{"id": "Y0271", "match": false, "confidence": 0.55, "brief": "Tall vertical/looped shape, not consistent with های."}

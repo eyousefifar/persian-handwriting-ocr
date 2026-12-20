@@ -1,0 +1,96 @@
+{"id": "r0000", "match": true, "confidence": 0.95, "brief": "Single word 'در' matches image."}
+{"id": "r0001", "match": true, "confidence": 0.9, "brief": "'معنوی.' with trailing period matches image."}
+{"id": "r0002", "match": true, "confidence": 0.9, "brief": "'تجربه' matches image."}
+{"id": "r0003", "match": true, "confidence": 0.85, "brief": "'سناتور' matches image; final ر ligature slightly stylized."}
+{"id": "r0004", "match": false, "confidence": 0.85, "brief": "Image shows a single ligature/word resembling 'نمی' or 'بی'; not 'روزگار!'."}
+{"id": "r0005", "match": true, "confidence": 0.85, "brief": "'ممکن' matches image."}
+{"id": "r0006", "match": true, "confidence": 0.85, "brief": "'دل‌چسب' with ZWNJ matches image."}
+{"id": "r0007", "match": true, "confidence": 0.95, "brief": "'به' with a dot below matches image."}
+{"id": "r0008", "match": true, "confidence": 0.75, "brief": "Digits ۰٫۹۳۳۷ consistent with the shapes (circle, 9, two ۳ peaks, ۷); decimal separator not clearly visible."}
+{"id": "r0009", "match": true, "confidence": 0.4, "brief": "Only a single peaked stroke visible; could be a cursive به but the ه is not distinct. Unverified."}
+{"id": "r0010", "match": true, "confidence": 0.7, "brief": "Reads پیش رفت with a visible gap between the two parts and dots under پ/ش; letters agree, spacing differs from the joined candidate."}
+{"id": "r0011", "match": true, "confidence": 0.7, "brief": "Tall ا with a small ز tail at its base; consistent with از."}
+{"id": "r0012", "match": false, "confidence": 0.6, "brief": "Shapes look like کتابه (ک with raised stroke, تا, final ه), not گناه."}
+{"id": "r0013", "match": true, "confidence": 0.5, "brief": "Long stroke with hook, consistent with سیر; a small mark below is unexplained."}
+{"id": "r0014", "match": true, "confidence": 0.5, "brief": "Two strokes consistent with یک, but the ک head is faint and dots are not clear."}
+{"id": "r0015", "match": true, "confidence": 0.65, "brief": "Reads فوتبال with a small mark at the lower left that fits the comma."}
+{"id": "r0016", "match": true, "confidence": 0.8, "brief": "Faint 'شاخ' with dots above; matches."}
+{"id": "r0017", "match": true, "confidence": 0.9, "brief": "اموال clearly legible."}
+{"id": "r0018", "match": true, "confidence": 0.85, "brief": "Opening guillemet, 'بس', and small circle/period below; matches."}
+{"id": "r0019", "match": true, "confidence": 0.8, "brief": "مسئولیت پذیر with ZWNJ-joined پذیر; layout consistent."}
+{"id": "r0020", "match": true, "confidence": 0.9, "brief": "Single bold word یک."}
+{"id": "r0021", "match": true, "confidence": 0.85, "brief": "اسکینر legible."}
+{"id": "r0022", "match": true, "confidence": 0.9, "brief": "Three words من از درک in that order."}
+{"id": "r0023", "match": false, "confidence": 0.75, "brief": "Image shows 'عرب' (initial ع, not غ); trailing mark is a hamza/asterisk-like stroke above ب, not a comma."}
+{"id": "r0024", "match": true, "confidence": 0.85, "brief": "Image reads «وایمار» with a trailing stroke; candidate matches."}
+{"id": "r0025", "match": true, "confidence": 0.8, "brief": "Image reads «لبنان»; candidate matches."}
+{"id": "r0026", "match": true, "confidence": 0.9, "brief": "Image reads «سعادت»; candidate matches."}
+{"id": "r0027", "match": true, "confidence": 0.7, "brief": "Faint line; right-to-left reads «گلیمی که با», candidate word order matches."}
+{"id": "r0028", "match": true, "confidence": 0.6, "brief": "Only a short stroke visible; plausibly «به», low legibility."}
+{"id": "r0029", "match": true, "confidence": 0.85, "brief": "Image reads «تشکیل»; candidate matches."}
+{"id": "r0030", "match": true, "confidence": 0.9, "brief": "Image reads «در»; candidate matches."}
+{"id": "r0031", "match": true, "confidence": 0.8, "brief": "Image reads «جمله موارد سرپرستی» right-to-left; candidate matches."}
+{"id": "r0032", "match": false, "confidence": 0.9, "brief": "Image shows only a small curved stroke (partial/unclear), not the word نورانی."}
+{"id": "r0033", "match": true, "confidence": 0.85, "brief": "بیمارستان حضوردار (no space between حضور and دارد) with a trailing dot; candidate inserts a space."}
+{"id": "r0034", "match": true, "confidence": 0.9, "brief": "گلوی matches, including final ی and dots."}
+{"id": "r0035", "match": false, "confidence": 0.75, "brief": "Image reads «۵۷۹/ ۵۱۰۳۵» style digits (۵۷۹ then slash then ۵۱۰۳۵), candidate gives ۵۷۹٫۵۱۰۳ with decimal separator."}
+{"id": "r0036", "match": true, "confidence": 0.85, "brief": "تمجید matches (ت-م-ج-ی-د visible)."}
+{"id": "r0037", "match": true, "confidence": 0.8, "brief": "ماکس وبر with trailing comma-like mark; spacing plausible."}
+{"id": "r0038", "match": true, "confidence": 0.8, "brief": "رخ matches (ر + خ with dot above)."}
+{"id": "r0039", "match": true, "confidence": 0.8, "brief": "ساواکی matches, no ZWNJ needed."}
+{"id": "r0040", "match": true, "confidence": 0.9, "brief": "حق with a diacritic/overstroke above; letters and spacing agree."}
+{"id": "r0041", "match": true, "confidence": 0.85, "brief": "گلوله in a loose hand; final ه slightly open but consistent."}
+{"id": "r0042", "match": true, "confidence": 0.8, "brief": "می‌گیرند، اثرشان with ZWNJ after می; extra small stroke before اثر likely the comma tail."}
+{"id": "r0043", "match": true, "confidence": 0.7, "brief": "بله followed by a comma-like mark at the left end; matches بله،"}
+{"id": "r0044", "match": false, "confidence": 0.7, "brief": "Digits match (۶۸۷٫۲۳۲۵, ۹۶٫۴۱۳) but order is reversed: image has ۹۶٫۴۱۳ on the right (first) and ۶۸۷٫۲۳۲۵ on the left."}
+{"id": "r0045", "match": true, "confidence": 0.9, "brief": "قرآن with hamza over alef; clear match."}
+{"id": "r0046", "match": true, "confidence": 0.85, "brief": "توزیع, written with a stretched joined hand; letters agree."}
+{"id": "r0047", "match": true, "confidence": 0.8, "brief": "دارالفنون in a faint, slanted hand; plausible letter-by-letter match."}
+{"id": "r0048", "match": true, "confidence": 0.8, "brief": "Image reads بی‌تاب; letters and spacing agree."}
+{"id": "r0049", "match": true, "confidence": 0.5, "brief": "Heavy stroke; reads فحوای, but فناوی/فنوای is also plausible."}
+{"id": "r0050", "match": true, "confidence": 0.8, "brief": "ریسمان with final ن below; agrees."}
+{"id": "r0051", "match": true, "confidence": 0.55, "brief": "این اتفاق روح… agrees; final ی of روحیه‌ی is only partly legible and no clear ezafe mark."}
+{"id": "r0052", "match": false, "confidence": 0.6, "brief": "Image appears to have a leading ت and trailing ل/ا (تشیشلا-like); candidate شیشه lacks them."}
+{"id": "r0053", "match": true, "confidence": 0.6, "brief": "روحانی with a trailing dash/comma-like mark at the end; acceptable."}
+{"id": "r0054", "match": true, "confidence": 0.55, "brief": "است with long stretched kashida; final period is not clearly visible."}
+{"id": "r0055", "match": true, "confidence": 0.65, "brief": "همچنین, small script with extra dots below; legible as candidate."}
+{"id": "r0056", "match": false, "confidence": 0.6, "brief": "Image shows a toothed letter with dots above then a final letter with dot below (like ثبت/یت); no initial alef visible for 'است'."}
+{"id": "r0057", "match": false, "confidence": 0.6, "brief": "Digits ۱۹۸ and ۱۴۳۱ correct, but separator is a slash-like stroke, not '٫'; also looks like '۱۹۸' vs '۱۹۸' fine."}
+{"id": "r0058", "match": true, "confidence": 0.9, "brief": "شکر matches (extra stroke above is a handwriting mark)."}
+{"id": "r0059", "match": true, "confidence": 0.9, "brief": "شود. matches."}
+{"id": "r0060", "match": false, "confidence": 0.7, "brief": "First word reads امضای in the image, not اجرای; rest 'دستورات پادشاه.' matches."}
+{"id": "r0061", "match": true, "confidence": 0.95, "brief": "و matches."}
+{"id": "r0062", "match": true, "confidence": 0.9, "brief": "اول matches."}
+{"id": "r0063", "match": false, "confidence": 0.55, "brief": "Words بی امضا و مشاهدات match, but no comma visible after امضا and the image shows plain spacing rather than ZWNJ."}
+{"id": "r0064", "match": true, "confidence": 0.45, "brief": "Faint three-word line; words مستقیم / کالا / به appear present, but stroke order on the sheet is unclear and an extra small word (کرده?) seems to sit above-left; word order cannot be confirmed."}
+{"id": "r0065", "match": true, "confidence": 0.6, "brief": "Two-letter shape with a long descender reads as سم; crop is small and tail-heavy, so س/ص distinction is not certain."}
+{"id": "r0066", "match": false, "confidence": 0.55, "brief": "The image reads آموزشی / آموزگی (extra ی after ش) rather than آموزش."}
+{"id": "r0067", "match": true, "confidence": 0.7, "brief": "زخم with a final ی stroke and dot above; the thick slash at right is a separator stroke, not a letter."}
+{"id": "r0068", "match": true, "confidence": 0.75, "brief": "یک‌بار، بلکه بارها fits the strokes: یک‌بار + comma, بلکه, بارها; ZWNJ vs space in یک‌بار not resolvable from handwriting."}
+{"id": "r0069", "match": true, "confidence": 0.7, "brief": "از next to a vertical rule/separator line."}
+{"id": "r0070", "match": true, "confidence": 0.6, "brief": "بشود with a short stroke before it (likely a preceding letter fragment from the crop); terminal period not clearly visible."}
+{"id": "r0071", "match": true, "confidence": 0.5, "brief": "Faint, tall strokes consistent with پمپاژ; low resolution prevents letter-level confirmation."}
+{"id": "r0072", "match": true, "confidence": 0.8, "brief": "ژرف‌نگری with stretched کشیده; letters and ZWNJ consistent"}
+{"id": "r0073", "match": false, "confidence": 0.7, "brief": "Image reads دیر (د + ی + ر with long tail); no گ/ک shapes for دیگر"}
+{"id": "r0074", "match": true, "confidence": 0.6, "brief": "Faint ساغرم; letters consistent, low contrast"}
+{"id": "r0075", "match": true, "confidence": 0.9, "brief": "زنده‌یاد clear"}
+{"id": "r0076", "match": true, "confidence": 0.95, "brief": "Single و"}
+{"id": "r0077", "match": true, "confidence": 0.8, "brief": "طول clear"}
+{"id": "r0078", "match": true, "confidence": 0.75, "brief": "Heavy strokes, بورس consistent"}
+{"id": "r0079", "match": true, "confidence": 0.75, "brief": "از بعض دیگر, three words, spacing consistent"}
+{"id": "r0080", "match": false, "confidence": 0.85, "brief": "Image shows a single stroke like '/' (possibly a stray 'ا' or '1'); no 'یا' visible"}
+{"id": "r0081", "match": false, "confidence": 0.6, "brief": "Closing guillemets » appear after دعوت in the image, not opening « before it; letters otherwise match"}
+{"id": "r0082", "match": true, "confidence": 0.9, "brief": "آن with clear alef and nun; matches"}
+{"id": "r0083", "match": false, "confidence": 0.7, "brief": "Image reads «و داداری دولت»; candidate drops the د after initial ا (اداری vs داداری)"}
+{"id": "r0084", "match": true, "confidence": 0.9, "brief": "فوتبال followed by colon; matches"}
+{"id": "r0085", "match": true, "confidence": 0.9, "brief": "از; matches"}
+{"id": "r0086", "match": true, "confidence": 0.8, "brief": "سرچشمه with ZWNJ; matches ligature rendering"}
+{"id": "r0087", "match": true, "confidence": 0.9, "brief": "در; matches"}
+{"id": "r0088", "match": true, "confidence": 0.85, "brief": "هیتر fits the strokes (ه + ی + ت + ر); no spacing issue."}
+{"id": "r0089", "match": true, "confidence": 0.8, "brief": "اسم consistent with the three-letter ligature and final م."}
+{"id": "r0090", "match": false, "confidence": 0.85, "brief": "Image reads roughly «اربعا بلد برنامه‌های»; candidate «اذعان کرد: برنامه‌های» has wrong first two words and an absent colon."}
+{"id": "r0091", "match": true, "confidence": 0.8, "brief": "حزب fits; dot below the baseline consistent with ز."}
+{"id": "r0092", "match": true, "confidence": 0.8, "brief": "قوم fits the two dots over the initial stroke and final م."}
+{"id": "r0093", "match": true, "confidence": 0.65, "brief": "Words به واکنش نشان دادن fit; نشان/دادن gap in the image looks like a space or ZWNJ, not distinguishable in handwriting."}
+{"id": "r0094", "match": true, "confidence": 0.8, "brief": "سالم fits (س + ا + ل + م) with a broken/cut final stroke at the crop edge."}
+{"id": "r0095", "match": true, "confidence": 0.8, "brief": "آفتاب» fits; final closing guillemet visible at the left edge."}

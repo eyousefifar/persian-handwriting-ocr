@@ -1,0 +1,136 @@
+{"id": "PW0000", "match": true, "confidence": 0.55, "brief": "Single isolated و-shaped stroke with a detached dot below; nothing else legible, و plausible."}
+{"id": "PW0001", "match": true, "confidence": 0.4, "brief": "Very faint line; a د-like terminal at top right and a low tooth/wave, consistent with شد but barely legible."}
+{"id": "PW0002", "match": true, "confidence": 0.6, "brief": "۵۱۷۱ - then ۰٫۴۱۳۷ with ۴۱۳۷ clearly read; the ۰/٫ placement at the right end is slightly ambiguous."}
+{"id": "PW0003", "match": true, "confidence": 0.75, "brief": "۸۰۷۸ - ۰٫۸۱۸۹ read clearly; digit shapes and order agree."}
+{"id": "PW0004", "match": true, "confidence": 0.7, "brief": "۱۱۷٫۰۴۰۹ + ۰٫۰۵۵۲ read; handwritten ۴/۰ dots are sloppy but sequence fits."}
+{"id": "PW0005", "match": true, "confidence": 0.5, "brief": "+ -۴۹٫۸۱۵۷ part fits; leading digit of ۶۰۵۰ drawn as a hooked ۲-like glyph, ۶ vs ۷/۲ uncertain."}
+{"id": "PW0006", "match": true, "confidence": 0.7, "brief": "۰٫۳۳۸۷ × ۰٫۴۱۶۷ fits; thin strokes, ۳/۸ distinction is a bit shaky."}
+{"id": "PW0007", "match": true, "confidence": 0.6, "brief": "۸۸۱۴ - ۰٫۲۳۰۴ fits digit count and operator; ۲/۳ in ۲۳۰۴ and ۰/٫ order not fully certain."}
+{"id": "PW0008", "match": true, "confidence": 0.85, "brief": "۷۵۵۴ then a low dash/underscore then ۰٫۵۹۸۸; minus sign reading is acceptable"}
+{"id": "PW0009", "match": true, "confidence": 0.7, "brief": "Digits ۶۵۰۳ × ۸۷۷۳ agree; leading mark is a slash-like separator read as ۰٫ — borderline"}
+{"id": "PW0010", "match": false, "confidence": 0.6, "brief": "Third digit of ۹۹۲ looks like ۲ (flat base, same as the ۲ in ۴۱۳۳), candidate has ۹۹۳; rest agrees"}
+{"id": "PW0011", "match": true, "confidence": 0.9, "brief": "۰٫۹۸۵۸ × ۱۳۶٫۸۰۱۸ agrees with image"}
+{"id": "PW0012", "match": true, "confidence": 0.9, "brief": "۷۷۷٫۱۲۰۸ + ۹۱۱۲ agrees with image"}
+{"id": "PW0013", "match": false, "confidence": 0.8, "brief": "First number is ۰٫۶۶۵۵ (two identical د-shaped ۶s), candidate has ۵۶۵۵; ۰٫۳۳۵۳ agrees"}
+{"id": "PW0014", "match": false, "confidence": 0.6, "brief": "۱۱۷٫۰۴۰۹ agrees, but second number starts with ۹ (۹٫۰۵۵۲), candidate has leading ۰٫"}
+{"id": "PW0015", "match": true, "confidence": 0.4, "brief": "Tiny scribble reads approx. اب + a small letter; ادب، is plausible but not certain"}
+{"id": "PW0016", "match": true, "confidence": 0.5, "brief": "Cursive word with long final tail reads like مثبت; dots of ث/ت are not clearly visible, so س vs ث is uncertain."}
+{"id": "PW0017", "match": true, "confidence": 0.85, "brief": "۵۴۴۲ + -۱۱۹٫۰۸۳۸ matches; minus before ۱۱۹ is the short bar at top."}
+{"id": "PW0018", "match": true, "confidence": 0.9, "brief": "۸۵۸٫۹۴۲۵ - ۷۱۴۰ matches; a trailing period is visible after ۷۱۴۰ and is absent from the candidate."}
+{"id": "PW0019", "match": true, "confidence": 0.7, "brief": "۰٫۰۹۷۳ - -۲۳۳٫۲۱۴ matches, including both minus signs; last digit of ۲۱۴ is slightly ۸-like."}
+{"id": "PW0020", "match": true, "confidence": 0.9, "brief": "۵۱۷۱ - ۰٫۴۱۳۷ matches digit for digit."}
+{"id": "PW0021", "match": true, "confidence": 0.75, "brief": "-۹۴۹٫۶۱۳۳ - ۴۸۶۱ matches; ۶ glyphs are 9-like hooks, consistent with PW0022."}
+{"id": "PW0022", "match": true, "confidence": 0.8, "brief": "۲۰۶٫۷۹۰۶ - ۱۴۲٫۲۳۶۶ matches digit for digit."}
+{"id": "PW0023", "match": true, "confidence": 0.8, "brief": "رأی with hamza and final ی stroke matches."}
+{"id": "PW0024", "match": false, "confidence": 0.75, "brief": "Image has two lines (جای over رغم); candidate gives only the first word."}
+{"id": "PW0025", "match": true, "confidence": 0.8, "brief": "نیز matches the three-letter shape."}
+{"id": "PW0026", "match": false, "confidence": 0.85, "brief": "Image reads دریا; no چه present."}
+{"id": "PW0027", "match": false, "confidence": 0.45, "brief": "Shape reads as عمل (ع loop + م + ل); no dots for ش visible."}
+{"id": "PW0028", "match": true, "confidence": 0.85, "brief": "چند with three dots below and dot above ن matches."}
+{"id": "PW0029", "match": false, "confidence": 0.4, "brief": "Heavy overtraced strokes with tall ل-like ending; does not clearly read as همه."}
+{"id": "PW0030", "match": true, "confidence": 0.7, "brief": "هجو with dot below ج is consistent with the image."}
+{"id": "PW0031", "match": true, "confidence": 0.85, "brief": "Digits ۸۵۸٫۹۴۲۵ - ۷۱۴۰ match the handwritten numerals."}
+{"id": "PW0032", "match": true, "confidence": 0.85, "brief": "Handwritten 0/3387 x 0/4167 with slash decimal separator; candidate uses the decimal separator, digits and spacing agree."}
+{"id": "PW0033", "match": true, "confidence": 0.8, "brief": "858.9425 - 7140; digits, single dash and spacing agree."}
+{"id": "PW0034", "match": true, "confidence": 0.9, "brief": "7199 x 7482; clear, matches exactly."}
+{"id": "PW0035", "match": false, "confidence": 0.6, "brief": "Image reads -987.2325 - -96.413; candidate has 687 for the first number (6 instead of 9). Rest agrees."}
+{"id": "PW0036", "match": true, "confidence": 0.7, "brief": "156.7579 x 388.0258; scrawl is cramped but digits and spacing fit the candidate."}
+{"id": "PW0037", "match": true, "confidence": 0.8, "brief": "-804.5568 - 7610; thin faint handwriting, digits and dashes agree."}
+{"id": "PW0038", "match": true, "confidence": 0.85, "brief": "2213 - -225.4414; matches."}
+{"id": "PW0039", "match": true, "confidence": 0.85, "brief": "0/7964 x 6509; slash decimal separator, digits agree."}
+{"id": "PW0040", "match": true, "confidence": 0.85, "brief": "Image reads تکمیل; matches."}
+{"id": "PW0041", "match": true, "confidence": 0.8, "brief": "Image reads تعالی; matches."}
+{"id": "PW0042", "match": true, "confidence": 0.85, "brief": "Image reads مشغول; matches."}
+{"id": "PW0043", "match": true, "confidence": 0.85, "brief": "Image reads مشترک; matches."}
+{"id": "PW0044", "match": false, "confidence": 0.6, "brief": "Image shows two words: ظاهر then a separate word (looks like فری/قری), not the single word ظاهری."}
+{"id": "PW0045", "match": true, "confidence": 0.9, "brief": "Image reads تعاون; matches."}
+{"id": "PW0046", "match": true, "confidence": 0.85, "brief": "Image reads احزاب; matches."}
+{"id": "PW0047", "match": true, "confidence": 0.7, "brief": "Digits appear as ۳۸۸۴ + ۹۴۸٫۹۲۵۴; matches."}
+{"id": "PW0048", "match": true, "confidence": 0.7, "brief": "«یکدیگر» with closing guillemet visible; script matches."}
+{"id": "PW0049", "match": true, "confidence": 0.6, "brief": "می‌آید legible; trailing period not clearly visible but plausible."}
+{"id": "PW0050", "match": true, "confidence": 0.6, "brief": "Thick strokes read as سده‌های; letters consistent."}
+{"id": "PW0051", "match": true, "confidence": 0.7, "brief": "صحنه‌آرایی‌ها with trailing comma-like mark matches."}
+{"id": "PW0052", "match": true, "confidence": 0.85, "brief": "اقدامی احتیاطی clearly legible, two words."}
+{"id": "PW0053", "match": false, "confidence": 0.5, "brief": "Image digits read closer to -۸۰۵٫۵۵۶۸-۷۶۱۰; candidate has ۸۰۴ and a space before ۷۶۱۰ that the image lacks."}
+{"id": "PW0054", "match": true, "confidence": 0.6, "brief": "-۶۹۳٫۷۹۹۱ consistent with the image digits."}
+{"id": "PW0055", "match": true, "confidence": 0.6, "brief": "۷۳۲٫۴۹۸۷ × -۵۸۲٫۵۱۵۹ matches layout and digits."}
+{"id": "PW0056", "match": false, "confidence": 0.7, "brief": "Image reads 'جدی منتقل می‌کنند.' — candidate drops 'می' before کنند."}
+{"id": "PW0057", "match": true, "confidence": 0.55, "brief": "Faint line; 'آسوده خاطر باشیم' consistent with visible word shapes and trailing period."}
+{"id": "PW0058", "match": true, "confidence": 0.6, "brief": "Ifrače/beni-umayye/hoseyn word order and letter shapes agree; ZWNJ in بنی‌امیه not verifiable in handwriting."}
+{"id": "PW0059", "match": true, "confidence": 0.75, "brief": "مانع letter shapes (م ا ن ع) match the crop."}
+{"id": "PW0060", "match": true, "confidence": 0.5, "brief": "گری + final shape consistent with گریه; final ه is a small hook, uncertain."}
+{"id": "PW0061", "match": true, "confidence": 0.75, "brief": "کاهش: ک ا ه ش visible, dotted ک and ش present."}
+{"id": "PW0062", "match": true, "confidence": 0.7, "brief": "جامع: initial ج loop, ا, م, ع with upper stroke match."}
+{"id": "PW0063", "match": false, "confidence": 0.7, "brief": "Crop has two lines: 'وی' then a second line 'و'; candidate omits the second-line 'و'."}
+{"id": "PW0064", "match": true, "confidence": 0.4, "brief": "Tiny, clipped crop; short connected word consistent with پنیر, too small to confirm every letter"}
+{"id": "PW0065", "match": true, "confidence": 0.45, "brief": "Single angular stroke resembling a detached نه; no extra letters visible"}
+{"id": "PW0066", "match": true, "confidence": 0.45, "brief": "Two short strokes, plausibly ن + ه; heavy ink, no extra letters"}
+{"id": "PW0067", "match": true, "confidence": 0.35, "brief": "Very faint thin strokes; a tall initial stroke plus tail is consistent with گناه but unreadable at this size"}
+{"id": "PW0068", "match": true, "confidence": 0.6, "brief": "Four-letter connected word with initial خ-like hook, ي teeth, ل ascender and final ي; fits خیلی"}
+{"id": "PW0069", "match": true, "confidence": 0.5, "brief": "Short word with ه-like loop and final م tail; fits هم"}
+{"id": "PW0070", "match": true, "confidence": 0.55, "brief": "Looks like دیگه: د, ي teeth, گ, final ه; a stray dot-like mark below the baseline"}
+{"id": "PW0071", "match": true, "confidence": 0.6, "brief": "ن + ي teeth + م + final ا shape fits نیما; dot marks below the baseline"}
+{"id": "PW0072", "match": false, "confidence": 0.6, "brief": "Image reads closer to «آن»: single tall alef with a madda bar and a detached bowl at left; «آل» would need a separate alef beside the lam stem."}
+{"id": "PW0073", "match": true, "confidence": 0.7, "brief": "Faint handwriting consistent with «فعلی»: fa/ain teeth, lam-alef and final ya tail."}
+{"id": "PW0074", "match": false, "confidence": 0.55, "brief": "Top line matches «واحد», but the box also contains a second line (looks like «سردار»/«گردرد») not in the candidate; possibly a crop overlap."}
+{"id": "PW0075", "match": true, "confidence": 0.85, "brief": "Two teeth with a final hook: «تو»."}
+{"id": "PW0076", "match": true, "confidence": 0.8, "brief": "Meem-lam-ghayn shape with long descender: «مبلغ»."}
+{"id": "PW0077", "match": false, "confidence": 0.7, "brief": "Only one tall stroke with a small bottom hook is visible (like «ا»/«ل»); the ت tooth of «تا» is missing."}
+{"id": "PW0078", "match": true, "confidence": 0.7, "brief": "Consistent with «اینه»; thick vertical at the right edge is a border/scan artifact."}
+{"id": "PW0079", "match": true, "confidence": 0.75, "brief": "Be-re shape with a dot below: «بر»."}
+{"id": "PW0080", "match": true, "confidence": 0.5, "brief": "Scribble reads like مسلح/صلح with a long tail stroke; مسلح is plausible for the letter shapes."}
+{"id": "PW0081", "match": false, "confidence": 0.8, "brief": "Image shows a lone 'ت' (two dots above, short base); no 'ا' after it, so 'تا' has an extra alef."}
+{"id": "PW0082", "match": true, "confidence": 0.55, "brief": "Top line is 'لپ' followed by a lower fragment consistent with 'ه'; comma and spacing plausible."}
+{"id": "PW0083", "match": true, "confidence": 0.7, "brief": "Shows 'تو' with an accent stroke above; letters and single word fit."}
+{"id": "PW0084", "match": true, "confidence": 0.5, "brief": "Small crop shows a ک/گ-like head joined to م; 'گم' plausible, گ vs ک not clear at this size."}
+{"id": "PW0085", "match": false, "confidence": 0.55, "brief": "Only a vertical stroke with a dot below is visible; no joined 'ب' tooth, so 'با' is doubtful (looks like ب or ا alone)."}
+{"id": "PW0086", "match": true, "confidence": 0.7, "brief": "Shows 'سیر' with a separate dash underneath that can read as a full stop."}
+{"id": "PW0087", "match": true, "confidence": 0.45, "brief": "Large closed loop shape; could be a stylised 'چه' but crop is too coarse to confirm letters."}
+{"id": "PW0088", "match": true, "confidence": 0.55, "brief": "ناف + final letter with a dot; consistent with نافذ, final ذ vs other dotted letter not resolvable at this size"}
+{"id": "PW0089", "match": true, "confidence": 0.5, "brief": "عرو shape with final letter and three dots above; could be عروج or شروع/عرش variant, image too small to settle"}
+{"id": "PW0090", "match": true, "confidence": 0.6, "brief": "Faint شیر with a small mark after it; comma plausible but faint"}
+{"id": "PW0091", "match": false, "confidence": 0.5, "brief": "Image looks like a loop + tall letter (حب/جچ-like), no clear غ or final م; candidate غم does not fit"}
+{"id": "PW0092", "match": true, "confidence": 0.45, "brief": "Thin stroke then a small ما-like shape; plausible but very light handwriting"}
+{"id": "PW0093", "match": false, "confidence": 0.35, "brief": "Single bowl-shaped curve like ص/ض, not an obvious جز"}
+{"id": "PW0094", "match": true, "confidence": 0.4, "brief": "Long stroke with a hook at left, could be به; mostly cropped stroke"}
+{"id": "PW0095", "match": true, "confidence": 0.5, "brief": "آر…یچر-like scribble with alef and final ر; matches آرمیچر roughly"}
+{"id": "PW0096", "match": false, "confidence": 0.6, "brief": "Image shows 'د' + 'تش'-like shape (three dots), no alef; 'شاید' does not fit."}
+{"id": "PW0097", "match": false, "confidence": 0.4, "brief": "Faint line reads like 'استال/اسـتـال'; no visible ن/ق/ل pattern for 'انتقال'; low confidence."}
+{"id": "PW0098", "match": true, "confidence": 0.5, "brief": "Single long diagonal stroke; plausible shorthand for 'یک' but ambiguous."}
+{"id": "PW0099", "match": true, "confidence": 0.5, "brief": "Two strokes 'ر' + 'ل/د'-like curve; consistent with 'رد', ambiguous."}
+{"id": "PW0100", "match": true, "confidence": 0.6, "brief": "Shape with two upper dots and a 'و'-like tail; consistent with 'تو'."}
+{"id": "PW0101", "match": false, "confidence": 0.9, "brief": "Image shows 'سیستم' plus another word below ('لیا'/'لبا'); not 'یک'."}
+{"id": "PW0102", "match": false, "confidence": 0.4, "brief": "Very faint cursive with a long ascender and trailing stroke; no clear 'بزرگ' letters."}
+{"id": "PW0103", "match": true, "confidence": 0.4, "brief": "Two ر-like descending strokes; could be 'زر' or 'رر'; no dot clearly visible."}
+{"id": "PW0104", "match": true, "confidence": 0.7, "brief": "Looks like است with a final stroke; dot not clearly visible but plausible."}
+{"id": "PW0105", "match": true, "confidence": 0.85, "brief": "به with dot below and final ه hook."}
+{"id": "PW0106", "match": true, "confidence": 0.85, "brief": "بر with dot below; ascender of ر at left."}
+{"id": "PW0107", "match": true, "confidence": 0.7, "brief": "Cursive ملکه: م loop, ل ascender, ک, ه; plausible."}
+{"id": "PW0108", "match": false, "confidence": 0.8, "brief": "Three dots below with two vertical strokes: looks like پٌل/ی with diacritics — likely پل plus a tanwin mark or plain; dots render as three, not پل alone."}
+{"id": "PW0109", "match": true, "confidence": 0.6, "brief": "Faint به-like shape; low ink, uncertain."}
+{"id": "PW0110", "match": true, "confidence": 0.8, "brief": "بر with a dot below the initial tooth."}
+{"id": "PW0111", "match": true, "confidence": 0.75, "brief": "Faint پل with three dots below."}
+{"id": "PW0112", "match": false, "confidence": 0.6, "brief": "Image reads آباقا خان with a visible gap; candidate joins as آباقاخان"}
+{"id": "PW0113", "match": true, "confidence": 0.7, "brief": "جرئت with hamza mark, consistent"}
+{"id": "PW0114", "match": true, "confidence": 0.7, "brief": "بزرگ, consistent"}
+{"id": "PW0115", "match": false, "confidence": 0.5, "brief": "Image looks like تبحر/تیر shapes; تبحر not clearly supported"}
+{"id": "PW0116", "match": false, "confidence": 0.7, "brief": "Image reads سامع (seen-alef-mein-ain), not شاخص"}
+{"id": "PW0117", "match": false, "confidence": 0.4, "brief": "Image looks like ارسی/الرسی; اتریشی not confirmed"}
+{"id": "PW0118", "match": true, "confidence": 0.45, "brief": "Short stroke consistent with کد but ambiguous, could be کل"}
+{"id": "PW0119", "match": true, "confidence": 0.5, "brief": "Looped form plausible for هم, ambiguous"}
+{"id": "PW0120", "match": true, "confidence": 0.75, "brief": "افزایش readable; final letter slightly س-like but consistent with sloppy ش"}
+{"id": "PW0121", "match": true, "confidence": 0.8, "brief": "ذهنم matches"}
+{"id": "PW0122", "match": true, "confidence": 0.85, "brief": "زیبا matches"}
+{"id": "PW0123", "match": false, "confidence": 0.6, "brief": "image reads ما (rounded م + ا), not یا"}
+{"id": "PW0124", "match": false, "confidence": 0.7, "brief": "single large loop with a hooked head, like ه/ە; no two-letter من shape"}
+{"id": "PW0125", "match": true, "confidence": 0.6, "brief": "faint با, consistent"}
+{"id": "PW0126", "match": true, "confidence": 0.7, "brief": "را matches"}
+{"id": "PW0127", "match": true, "confidence": 0.45, "brief": "loop with descending tail could be یخ; uncertain"}
+{"id": "PW0128", "match": true, "confidence": 0.6, "brief": "Tall stroke with hooked base and flat extension to the right; consistent with ما."}
+{"id": "PW0129", "match": true, "confidence": 0.55, "brief": "Ligature with sub-linear tail (غ) and final vertical (ا); consistent with غوغا, cramped handwriting."}
+{"id": "PW0130", "match": true, "confidence": 0.8, "brief": "Two-stroke word with a descender; consistent with بر."}
+{"id": "PW0131", "match": true, "confidence": 0.7, "brief": "Low slanted strokes with a dot below; consistent with به."}
+{"id": "PW0132", "match": false, "confidence": 0.6, "brief": "Only a single thin stroke with a curve at the bottom; no tooth/initial stroke visible for تا."}
+{"id": "PW0133", "match": false, "confidence": 0.75, "brief": "Three-tooth shape (س/ش/پ-like) with dot below; به would be a single low stroke."}
+{"id": "PW0134", "match": true, "confidence": 0.5, "brief": "Two humps ending in a tall right-hand stroke; loosely consistent with نه, uncertain."}
+{"id": "PW0135", "match": true, "confidence": 0.5, "brief": "Long flat curved stroke with a dot below; plausible به, low certainty."}

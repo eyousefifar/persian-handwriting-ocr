@@ -10,3 +10,9 @@ __pycache__/
 # Extra synthetic fonts are fetched by synth/fetch_fonts.py
 synth/fonts_extra/*
 !synth/fonts_extra/SOURCES.json
+# Native decoder cache/build and stroke training outputs
+fastdecode/_cache/
+fastdecode/_build/
+stroke/cache/
+stroke/samples/
+stroke/checkpoint*.pt

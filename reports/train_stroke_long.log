@@ -1,0 +1,49 @@
+5.19M parameters; 28592 training lines (222 writers, 57 characters, 18.8 points per character), 400 validation lines (38 writers); cuda
+step     1  loss 11.1280  lr 1.67e-06  grad 34.56  6,081 points/s
+step   500  loss 3.4811  lr 5.00e-04  grad 571.00  187,709 points/s
+step  1000  loss 0.0699  lr 4.97e-04  grad 210.37  187,431 points/s
+step  1000  validation loss -0.8005
+step  1500  loss -1.3379  lr 4.92e-04  grad 452.37  184,521 points/s
+step  2000  loss -1.9713  lr 4.85e-04  grad 670.84  187,698 points/s
+step  2000  validation loss -2.1328
+step  2500  loss -2.6917  lr 4.74e-04  grad 433.92  165,542 points/s
+step  3000  loss -2.9378  lr 4.62e-04  grad 557.96  184,823 points/s
+step  3000  validation loss -3.3814
+step  3500  loss -3.1255  lr 4.47e-04  grad 2709.49  185,700 points/s
+step  4000  loss -3.3179  lr 4.30e-04  grad 716.39  187,911 points/s
+step  4000  validation loss -3.4466
+step  4500  loss -3.3589  lr 4.11e-04  grad 1342.46  184,159 points/s
+step  5000  loss -3.6048  lr 3.90e-04  grad 615.73  191,866 points/s
+step  5000  validation loss -3.6395
+step  5500  loss -3.9858  lr 3.68e-04  grad 577.84  167,853 points/s
+step  6000  loss -3.9352  lr 3.45e-04  grad 944.78  155,739 points/s
+step  6000  validation loss -3.0645
+step  6500  loss -4.1162  lr 3.20e-04  grad 416.23  157,318 points/s
+step  7000  loss -4.4985  lr 2.95e-04  grad 405.37  186,358 points/s
+step  7000  validation loss -3.8385
+step  7500  loss -4.7377  lr 2.70e-04  grad 1003.92  186,023 points/s
+step  8000  loss -5.1194  lr 2.45e-04  grad 1110.50  184,498 points/s
+step  8000  validation loss -4.1895
+step  8500  loss -5.0602  lr 2.20e-04  grad 684.02  185,372 points/s
+step  9000  loss -5.2564  lr 1.95e-04  grad 732.22  185,050 points/s
+step  9000  validation loss -3.3881
+step  9500  loss -5.5314  lr 1.71e-04  grad 1345.60  183,960 points/s
+step 10000  loss -5.5945  lr 1.48e-04  grad 796.37  186,571 points/s
+step 10000  validation loss -4.0107
+step 10500  loss -5.6930  lr 1.27e-04  grad 682.22  186,069 points/s
+step 11000  loss -5.8360  lr 1.07e-04  grad 790.70  185,167 points/s
+step 11000  validation loss -3.8757
+step 11500  loss -5.8744  lr 8.84e-05  grad 484.48  185,000 points/s
+step 12000  loss -5.9141  lr 7.22e-05  grad 741.78  184,618 points/s
+step 12000  validation loss -4.6855
+step 12500  loss -6.0567  lr 5.81e-05  grad 568.41  184,872 points/s
+step 13000  loss -6.0648  lr 4.64e-05  grad 201.93  185,750 points/s
+step 13000  validation loss -3.7621
+step 13500  loss -6.0986  lr 3.71e-05  grad 149.82  187,343 points/s
+step 14000  loss -6.1622  lr 3.04e-05  grad 366.98  185,636 points/s
+step 14000  validation loss -4.0441
+step 14500  loss -6.1948  lr 2.64e-05  grad 544.43  185,011 points/s
+step 15000  loss -6.2249  lr 2.50e-05  grad 292.75  187,333 points/s
+step 15000  validation loss -3.9664
+wrote stroke/checkpoint_long.pt (21 MB)
+[{"step": 1000, "val": -0.8004763340950012}, {"step": 2000, "val": -2.132844161987305}, {"step": 3000, "val": -3.3814287853240965}, {"step": 4000, "val": -3.4466253662109376}, {"step": 5000, "val": -3.6395147800445558}, {"step": 6000, "val": -3.064534692764282}, {"step": 7000, "val": -3.8385486221313476}, {"step": 8000, "val": -4.1894755363464355}, {"step": 9000, "val": -3.388109426498413}, {"step": 10000, "val": -4.010689277648925}, {"step": 11000, "val": -3.8756528091430664}, {"step": 12000, "val": -4.685530643463135}, {"step": 13000, "val": -3.7621440792083742}, {"step": 14000, "val": -4.044107666015625}, {"step": 15000, "val": -3.96642936706543}]

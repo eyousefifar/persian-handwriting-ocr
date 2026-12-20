@@ -1,0 +1,136 @@
+{"id": "X0000", "match": false, "confidence": 0.55, "brief": "Image reads 'این موضوع' followed by a longer trailing word (looks like 'ایشان'/'رانی'), not a bare 'را'; candidate likely drops/shortens the last word."}
+{"id": "X0001", "match": false, "confidence": 0.75, "brief": "Image has more words after 'در مراجعات' (a second word, then 'پاسخ نم...'); candidate 'در مراجعات فقهی،' is truncated and the second word does not read as 'فقهی'."}
+{"id": "X0002", "match": false, "confidence": 0.7, "brief": "Image is two lines: 'اسلامی ایران' then 'را آشکار'; candidate omits the second line and adds a comma not clearly present."}
+{"id": "X0003", "match": false, "confidence": 0.7, "brief": "Image reads 'طی عمده‌ای از' (with a stray letter below); 'چند ماه' does not appear."}
+{"id": "X0004", "match": true, "confidence": 0.8, "brief": "'علل اصلی ناراحتی' consistent with the image; spacing looks like three separate words."}
+{"id": "X0005", "match": true, "confidence": 0.6, "brief": "'آشنایی ما شروع شد.' consistent; a possible leading 'و' at the start of the line is not in the candidate."}
+{"id": "X0006", "match": true, "confidence": 0.55, "brief": "Matches 'مخدر به حداکثر مجازات، یعنی' for most of the line, but the line appears longer on the right with a leading word not captured."}
+{"id": "X0007", "match": true, "confidence": 0.55, "brief": "Large script reads 'بود، و بر...' ; the tail of the last word is ambiguous, could be 'برابر' rather than 'بر'."}
+{"id": "X0008", "match": true, "confidence": 0.85, "brief": "عمیق‌تر می‌کند. matches; final period not visible but within tolerance."}
+{"id": "X0009", "match": false, "confidence": 0.7, "brief": "Image has an extra trailing word after واشنگتن (looks like مکس/مکث) that the candidate omits."}
+{"id": "X0010", "match": true, "confidence": 0.9, "brief": "می‌توانید غذاهایی matches."}
+{"id": "X0011", "match": false, "confidence": 0.6, "brief": "Image shows an additional word at the end after بهار (reads like مادر / ما در) that the candidate omits."}
+{"id": "X0012", "match": true, "confidence": 0.9, "brief": "می‌تواند کلمه‌ها را matches."}
+{"id": "X0013", "match": true, "confidence": 0.85, "brief": "بخشی هم کشف می‌شود matches."}
+{"id": "X0014", "match": false, "confidence": 0.55, "brief": "Word order/letters differ: image reads نامزد [ایابی] نقش [شید]; candidate has نقش دوم شدید. Handwriting is hard to read, so low certainty."}
+{"id": "X0015", "match": true, "confidence": 0.5, "brief": "Visible part (عبور می‌کند، هفته گذشته بازگشایی) matches; leading words are clipped at the top of the image and cannot be confirmed."}
+{"id": "X0016", "match": false, "confidence": 0.3, "brief": "Tiny faint scribble; five words visible but not legible enough to confirm letters 'شهر به تو همکاری'."}
+{"id": "X0017", "match": true, "confidence": 0.9, "brief": "Clearly 'تصور کنیم.' with final dot."}
+{"id": "X0018", "match": false, "confidence": 0.8, "brief": "Image shows only 'باز می‌گردد.'; candidate has extra leading 'کرد مصر،' and joins بازمی."}
+{"id": "X0019", "match": true, "confidence": 0.85, "brief": "'به شدت انتقاد کرد' visible; ZWNJ vs space in به‌شدt not distinguishable in handwriting."}
+{"id": "X0020", "match": false, "confidence": 0.6, "brief": "Image shows 'کرد(مصا) امسال' plus a second word below ('می‌کنیم'?); candidate only has 'امسال به'."}
+{"id": "X0021", "match": true, "confidence": 0.5, "brief": "Very small mark consistent with 'به' but too faint to be sure."}
+{"id": "X0022", "match": true, "confidence": 0.9, "brief": "'و این دقیقاً' clearly legible."}
+{"id": "X0023", "match": true, "confidence": 0.6, "brief": "'زندانی دیگر' clear; preceding '۱۱' plausible but compressed."}
+{"id": "X0024", "match": true, "confidence": 0.8, "brief": "Single word, letter shapes consistent with ولادیمیر; spacing fine."}
+{"id": "X0025", "match": false, "confidence": 0.75, "brief": "Image line is short (about three words, looks like نزدیک با ادراک); candidate adds ارتباط and reads نزدیکی instead of نزدیک. Extra word not present."}
+{"id": "X0026", "match": true, "confidence": 0.7, "brief": "Five short spaced words consistent with سی و سه هزار و."}
+{"id": "X0027", "match": false, "confidence": 0.55, "brief": "Image shows a word می before استعفاء plus a mark below; candidate omits می and renders the mark as a comma. Partial transcription."}
+{"id": "X0028", "match": true, "confidence": 0.75, "brief": "Bold single word بپردازد with a dot/underline beneath; consistent with candidate plus period."}
+{"id": "X0029", "match": true, "confidence": 0.7, "brief": "Four word groups in order مهدوی / بنیان‌گذار / گروه / فلسفه; ZWNJ in بنیان‌گذار plausible from joined shape."}
+{"id": "X0030", "match": true, "confidence": 0.65, "brief": "Four words consistent with سرطانی / در / بدنم / باشد; letter shapes legible enough, no spacing issue seen."}
+{"id": "X0031", "match": true, "confidence": 0.7, "brief": "Three words شیراز / برگزار / شد with spacing consistent; period acceptable."}
+{"id": "X0032", "match": true, "confidence": 0.9, "brief": "بگذاری از تماشای matches"}
+{"id": "X0033", "match": true, "confidence": 0.9, "brief": "صدق است. matches, final period present"}
+{"id": "X0034", "match": true, "confidence": 0.85, "brief": "پیدا کرده‌اند matches; ZWNJ plausible for the joined-looking کرده‌اند"}
+{"id": "X0035", "match": true, "confidence": 0.6, "brief": "very faint small line; word count and shape consistent with اسلام پیشرفته‌ترین حکومت را دارد"}
+{"id": "X0036", "match": true, "confidence": 0.85, "brief": "تأثر و تأسف کرد. matches"}
+{"id": "X0037", "match": true, "confidence": 0.85, "brief": "و جاه‌طلبی نیست. matches"}
+{"id": "X0038", "match": true, "confidence": 0.85, "brief": "خویشاوند این matches"}
+{"id": "X0039", "match": false, "confidence": 0.8, "brief": "digit is ۹۹۴ in image, candidate has ۳۹۴; rest (ماده ... مشتری) matches"}
+{"id": "X0040", "match": false, "confidence": 0.55, "brief": "Faint, small script; reading is hard. Line appears to end with 'مقرر'/'تقرر'-like word after 'مستقیماً به'; candidate's 'به جلسه مجمع عمومی آمد' does not fit visible word count (fewer words, ends on right)."}
+{"id": "X0041", "match": false, "confidence": 0.5, "brief": "Image reads roughly 'حاضر نیستند مذاکره' with a finalalefic shape after مذاکره; spacing/ZWNJ uncertain; letters mostly plausible but line is short and candidate omits trailing stroke."}
+{"id": "X0042", "match": false, "confidence": 0.6, "brief": "Image shows a word like 'کشف شد' (or 'کشت شد') without the leading '۱۹۹۸'; no digits visible on the line."}
+{"id": "X0043", "match": true, "confidence": 0.7, "brief": "'شوروی در' then a squiggle; candidate order 'میز شوروی در' plausible for RTL reading 'شوروی در میز' — order questionable but letters fit."}
+{"id": "X0044", "match": false, "confidence": 0.5, "brief": "Line has 'پالایشگاه' plus an underlined word resembling 'آسیاب'/'اصلی' and more to the right (looks like 'استراتژیک' or similar); candidate is only a partial match."}
+{"id": "X0045", "match": false, "confidence": 0.65, "brief": "Image shows 'تنظیم و' and a word with 'خلق' plus an extra right-hand word; candidate has more words than visible and punctuation that is not present."}
+{"id": "X0046", "match": false, "confidence": 0.4, "brief": "Image reads 'را به صورت' at left plus an additional longer word ('کامل'/'جامع') to the right; candidate omits it."}
+{"id": "X0047", "match": false, "confidence": 0.5, "brief": "Image shows three word groups; 'روحانیت، علیه' plausible but leading 'ویژه' not clearly present and word order differs."}
+{"id": "X0048", "match": true, "confidence": 0.85, "brief": "Matches: گوپتا، یک محقق برجسته در"}
+{"id": "X0049", "match": true, "confidence": 0.8, "brief": "Matches: لئونارد اویلر، به عنوان ویراستار"}
+{"id": "X0050", "match": true, "confidence": 0.85, "brief": "Matches: ترجمه جدیدی را"}
+{"id": "X0051", "match": true, "confidence": 0.85, "brief": "Matches: به سلطان محمود"}
+{"id": "X0052", "match": false, "confidence": 0.7, "brief": "Image has an extra word after کاروانسرای (looks like غار/خانه) that the candidate omits"}
+{"id": "X0053", "match": false, "confidence": 0.55, "brief": "Handwriting reads as a short word like انباره‌ای/انباره‌هایی نیست, not پیش‌پاافتاده‌ای نیست; letter count and shape disagree"}
+{"id": "X0054", "match": true, "confidence": 0.6, "brief": "Faint line; consistent with ۴ به ما اجازه‌ی تصمیم‌گیری راجع‌به مطلوبیت, no clear discrepancy"}
+{"id": "X0055", "match": false, "confidence": 0.8, "brief": "Image starts with و وحشت زیاد، خود; the leading با دستپاچگی is not present"}
+{"id": "X0056", "match": true, "confidence": 0.75, "brief": "Five words match: چشم شما در دیدن سرعت"}
+{"id": "X0057", "match": true, "confidence": 0.7, "brief": "Matches incl. final dot: پنجاه و نه به خدمت وظیفه فراخوانده"}
+{"id": "X0058", "match": true, "confidence": 0.8, "brief": "برگزاری جشن‌های سالگرد matches; ZWNJ plausible"}
+{"id": "X0059", "match": true, "confidence": 0.5, "brief": "Faint/small line; word count and ending روسی، فرانسه، انگلیسی، fit"}
+{"id": "X0060", "match": false, "confidence": 0.7, "brief": "Image has a fourth word (باید) after که; candidate omits it"}
+{"id": "X0061", "match": false, "confidence": 0.5, "brief": "Image appears to continue after زمان with another word (e.g. قاجار/آقامحمد) not in candidate"}
+{"id": "X0062", "match": true, "confidence": 0.5, "brief": "Long faint line; phrase structure and ending آمریکا در آتن، fit"}
+{"id": "X0063", "match": true, "confidence": 0.5, "brief": "Faint line; گوک پس از شرکت در برنامه ... جنوبی، با fits"}
+{"id": "X0064", "match": true, "confidence": 0.7, "brief": "Visible part reads سرمربی فعلی ... چوکا نیز در; 'تیم فوتبال' is tiny/faint at this resolution, cannot be confirmed letter by letter; no contradiction."}
+{"id": "X0065", "match": true, "confidence": 0.75, "brief": "Visible: خوش‌وقت شدم و مجذوب ایشان شدم و; 'از آن روز' not legible in the image but line seems to continue faintly; spacing/ZWNJ in خوش‌وقت consistent."}
+{"id": "X0066", "match": true, "confidence": 0.7, "brief": "Visible: صنعتی غرب نجف‌آباد آغاز شد. with final period; leading 'گازرسانی شهرک' not visible at this resolution. نجف‌آباد ZWNJ plausible."}
+{"id": "X0067", "match": true, "confidence": 0.7, "brief": "Visible: تگرگ به درشتی تخم‌مرغ; leading 'رگبارهای شدید' not visible/legible. No punctuation at end, consistent with candidate."}
+{"id": "X0068", "match": true, "confidence": 0.65, "brief": "Visible: دکتر سید عطاءالله at line end; 'عصر دیروز در دفتر' faint/not resolvable. No contradiction."}
+{"id": "X0069", "match": false, "confidence": 0.5, "brief": "Visible part reads تواضعش و محب... شیرین مطلوب او خیلی; the second word after و looks like محبت/محبش rather than 'محضر' (no distinct ض). Uncertain at this resolution."}
+{"id": "X0070", "match": true, "confidence": 0.8, "brief": "Visible: نیمه‌گرمسیری می‌روید. with final period and ZWNJ in نیمه‌گرمسیری; leading 'گرمسیری و' faint."}
+{"id": "X0071", "match": true, "confidence": 0.7, "brief": "Reads آقای ناصر ذوالفقاری شهردار; no comma visible after ذوالفقاری but handwriting may omit it; leading 'آقای' small."}
+{"id": "X0072", "match": true, "confidence": 0.8, "brief": "این مجموعه بر خلاف روند ضبط — word sequence and spacing fit the line"}
+{"id": "X0073", "match": true, "confidence": 0.75, "brief": "در وزن پنجاه و چهار کیلوگرم — six words, shape and extent consistent"}
+{"id": "X0074", "match": false, "confidence": 0.6, "brief": "Line reads roughly «خواب ... برمی‌خاست.»; first word is short, not «ساختمان،»"}
+{"id": "X0075", "match": true, "confidence": 0.75, "brief": "در منطقه‌ای که دره سیلیکون نامیده — sequence and ZWNJ in منطقه‌ای fit"}
+{"id": "X0076", "match": true, "confidence": 0.7, "brief": "رژیم صهیونیستی، عقب‌نشینی — three segments with comma match"}
+{"id": "X0077", "match": false, "confidence": 0.6, "brief": "Image has only two words (چیزی ... نداشته); candidate's «داشته، چیزی فروگذار نکرده» does not fit"}
+{"id": "X0078", "match": false, "confidence": 0.45, "brief": "Image shows ~3 words ending «ریال چک»; «مبلغ پنج میلیون» is not visible — low confidence, image is faint"}
+{"id": "X0079", "match": true, "confidence": 0.55, "brief": "Bold line ends «اقتصاد» after «ما یعنی»; «نقطه ضعف» is hard to confirm at this resolution"}
+{"id": "X0080", "match": false, "confidence": 0.55, "brief": "Image appears to continue after معتبرترین (looks like 'ها بودی' at the left end); candidate is truncated"}
+{"id": "X0081", "match": false, "confidence": 0.7, "brief": "Image ends with 'را' written below the line after مغناطیسی; candidate omits it"}
+{"id": "X0082", "match": false, "confidence": 0.6, "brief": "Only 'تا' and final word resemble; first words in image look like 'ایست/ایر ...' not 'سنگری انداخت'; likely the planted error"}
+{"id": "X0083", "match": true, "confidence": 0.5, "brief": "Very faint line; visible strokes consistent with ولی به هیچ وجه + second-line بنی..."}
+{"id": "X0084", "match": false, "confidence": 0.5, "brief": "Only 'اعتراف کرد.' is visible; no 'و خانه‌ها' before it in the image"}
+{"id": "X0085", "match": true, "confidence": 0.6, "brief": "Faint but word shapes and count fit و نقد آثار کارل مارکس"}
+{"id": "X0086", "match": true, "confidence": 0.55, "brief": "Faint; consistent with به سفارش پدر، روز... ending unclear"}
+{"id": "X0087", "match": true, "confidence": 0.5, "brief": "Faint; first words fit جریان تندرو، صرفاً به دنبال; final word unclear"}
+{"id": "X0088", "match": true, "confidence": 0.6, "brief": "Line reads ~'...عیاد، قضاوت دیدار تیم‌های ملی ایران و' plus a short trailing word; consistent with candidate, small script so low confidence."}
+{"id": "X0089", "match": true, "confidence": 0.5, "brief": "Very small script; word count and visible terms (احتمال، آمار، ریاضی مالی، جبر خطی، علوم کامپیوتر، ژنتیک جمعیت) fit."}
+{"id": "X0090", "match": false, "confidence": 0.6, "brief": "Image appears to continue after 'پروفسور' with a short word (e.g. 'کوتاه' with a descender) that the candidate omits."}
+{"id": "X0091", "match": false, "confidence": 0.7, "brief": "Image shows a short phrase of two words ('مبانی مساجد'-like), not the four-word 'اساس معماری مساجد'."}
+{"id": "X0092", "match": false, "confidence": 0.55, "brief": "Image seems to end with a word after 'زوج‌های' ('مجنس'-like) that the candidate lacks."}
+{"id": "X0093", "match": true, "confidence": 0.5, "brief": "Ends with 'برای دفت چشم زخم' as in candidate; opening words are cursive and only approximately legible."}
+{"id": "X0094", "match": true, "confidence": 0.55, "brief": "'صنعت موزاییک‌سازی، توسط هنرمندان' consistent with the slanted script; comma/ZWNJ not verifiable."}
+{"id": "X0095", "match": true, "confidence": 0.55, "brief": "'... لوله نفت باکو - جیهان به طول ...' fits the image; leading word and trailing digits are too small to confirm exactly."}
+{"id": "X0096", "match": true, "confidence": 0.93, "brief": "«را نیز می‌برید.» — matches letters, spacing and ZWNJ."}
+{"id": "X0097", "match": false, "confidence": 0.85, "brief": "Image reads «تشیع در زمان اولجایتو رسمی شد،»; candidate reverses the word order («رسمی شد، تشیع در ...»)."}
+{"id": "X0098", "match": true, "confidence": 0.7, "brief": "«۹ بازی شکستی نداشته‌اند، اگرچه» fits the line; digits and the crowded middle word are hard to read at this resolution."}
+{"id": "X0099", "match": true, "confidence": 0.92, "brief": "«عراقی منطقه را به‌خوبی دیدیم و» — matches; ZWNJ in به‌خوبی consistent with the joined script."}
+{"id": "X0100", "match": true, "confidence": 0.9, "brief": "«مواد از کشور ما عبور می‌کند که» — matches."}
+{"id": "X0101", "match": true, "confidence": 0.95, "brief": "«آلمان و پرتغال،» — matches."}
+{"id": "X0102", "match": false, "confidence": 0.75, "brief": "Image has extra words before the comma (looks like «از لی سد، دیوار سمت»); candidate starts at «مسجد،» and drops the opening words."}
+{"id": "X0103", "match": false, "confidence": 0.88, "brief": "Image line only shows «، اوج شکوفایی خود رسید.»; candidate prefixes «امپراطوران بیزانسی به», which is not written on the line."}
+{"id": "X0104", "match": false, "confidence": 0.55, "brief": "Image line appears shorter (~6 words); 'قوانین دست‌وپاگیر' not discernible, wording looks different from candidate"}
+{"id": "X0105", "match": true, "confidence": 0.8, "brief": "Faint line, but reads as 'بیست ... محکوم می‌شود' consistent with candidate"}
+{"id": "X0106", "match": true, "confidence": 0.85, "brief": "Long line; 'اسلام پیشرفته‌ترین', 'به‌هیچ‌وجه', 'تمدن' visible and word count matches"}
+{"id": "X0107", "match": true, "confidence": 0.9, "brief": "'اصول و همچنین' matches"}
+{"id": "X0108", "match": true, "confidence": 0.95, "brief": "'حزب سبز ایران' matches"}
+{"id": "X0109", "match": true, "confidence": 0.75, "brief": "Faint line; 'تصمیم‌گیری' and 'مطلوبیت' plausible"}
+{"id": "X0110", "match": true, "confidence": 0.8, "brief": "Three-word line with comma after second word; consistent with candidate"}
+{"id": "X0111", "match": true, "confidence": 0.85, "brief": "'گسترش خود را می‌طلبید' matches"}
+{"id": "X0112", "match": false, "confidence": 0.6, "brief": "First word reads بذار/بذرار, not قرار; rest (نگرفت و یا تحت‌الشعاع) plausible."}
+{"id": "X0113", "match": true, "confidence": 0.7, "brief": "از روی خط دروازه برگرداند. fits word count and letters."}
+{"id": "X0114", "match": false, "confidence": 0.5, "brief": "Line appears to have three words (…رسید، چیزی، بخصصد); candidate drops the last word."}
+{"id": "X0115", "match": false, "confidence": 0.65, "brief": "Image has a third word (نجسی) after کارگاه هنرهای; candidate omits it."}
+{"id": "X0116", "match": true, "confidence": 0.6, "brief": "واژگانی جداگانه‌ای دارد. consistent with the faint line."}
+{"id": "X0117", "match": false, "confidence": 0.45, "brief": "Image seems to show only رجال ترجیح می‌دهد.; 'در فن' not clearly present."}
+{"id": "X0118", "match": true, "confidence": 0.45, "brief": "Very faint line; ends in …که تکواژها, roughly consistent, low certainty."}
+{"id": "X0119", "match": false, "confidence": 0.4, "brief": "Word order/content looks like مادرها اصلاح بذرها rather than بذرهای مادر و اصلاح‌شده،."}
+{"id": "X0120", "match": true, "confidence": 0.8, "brief": "Line reads اکنون همگام درباره بازار حرف می‌زنند، اما در آن هنگام مجبور; words and spacing agree."}
+{"id": "X0121", "match": true, "confidence": 0.8, "brief": "Line reads ذوب دفع از بسته‌های طبیعی سیکل بهتر... ordering matches as written; agrees word for word as far as legible."}
+{"id": "X0122", "match": false, "confidence": 0.9, "brief": "Image shows a short line (پرسند کارنامه اقدام کرده‌اند); candidate adds نسبت‌به مشاهده و پرینت and differs in the first word."}
+{"id": "X0123", "match": true, "confidence": 0.85, "brief": "پس از آن‌که مبلغ ذخیره matches, including ZWNJ in آن‌که."}
+{"id": "X0124", "match": true, "confidence": 0.9, "brief": "حقوق مالکیت matches."}
+{"id": "X0125", "match": true, "confidence": 0.75, "brief": "Image reads در واشنگتن آغاز with a leading truncated letter; candidate کانادا در واشنگتن آغاز plausible but first word not legible."}
+{"id": "X0126", "match": true, "confidence": 0.85, "brief": "Same text as X0123; line reads پس از آن‌که مبلغ ذخیره."}
+{"id": "X0127", "match": true, "confidence": 0.85, "brief": "چون بروکلی، matches with trailing comma."}
+{"id": "X0128", "match": true, "confidence": 0.6, "brief": "Visible 'افق می‌روند' fits; faint stroke after افق may be a ی or diacritic, line is left-cropped."}
+{"id": "X0129", "match": true, "confidence": 0.7, "brief": "Faint line; 'یا بیست نفر در ... آن‌چه' consistent, middle words hard to read."}
+{"id": "X0130", "match": true, "confidence": 0.95, "brief": "Exactly 'ممکن و میسر'."}
+{"id": "X0131", "match": true, "confidence": 0.9, "brief": "'و وحدت را ادامه دهیم؛ در حقیقت روح' matches visible text."}
+{"id": "X0132", "match": false, "confidence": 0.75, "brief": "Image reads 'مغلوب حریف چیزی شد و راهیابی به' with no 'از' and no 'چینی'; candidate has 'حریف چینی شد و از راهیابی'."}
+{"id": "X0133", "match": true, "confidence": 0.95, "brief": "'در سال‌های ۲۰۰۵ و ۲۰۱۰' matches."}
+{"id": "X0134", "match": true, "confidence": 0.9, "brief": "'یاسوج در دامنه سپیدپوش کوه دنا' matches visible text."}
+{"id": "X0135", "match": true, "confidence": 0.85, "brief": "Visible 'وحشت‌زده دوباره فریاد کشید و به گریه افتاد' matches."}

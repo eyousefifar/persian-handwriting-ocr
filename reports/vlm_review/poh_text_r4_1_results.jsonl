@@ -1,0 +1,136 @@
+{"id": "PT0136", "match": true, "confidence": 0.8, "brief": "Word count and sequence fit the line; spacing/ZWNJ plausible for cursive handwriting."}
+{"id": "PT0137", "match": true, "confidence": 0.75, "brief": "All words present in order; comma and جمعه‌شب join are plausible readings."}
+{"id": "PT0138", "match": false, "confidence": 0.7, "brief": "Image shows only 'گریه و' (two tokens); candidate adds a leading 'و'."}
+{"id": "PT0139", "match": false, "confidence": 0.8, "brief": "Image shows only 'تقدیم کند.'; candidate has extra initial word 'غزنوی'."}
+{"id": "PT0140", "match": true, "confidence": 0.9, "brief": "'سفر کرد.' matches with final period."}
+{"id": "PT0141", "match": true, "confidence": 0.9, "brief": "'روم بود.' matches."}
+{"id": "PT0142", "match": true, "confidence": 0.85, "brief": "'آغاز شد.' matches."}
+{"id": "PT0143", "match": true, "confidence": 0.7, "brief": "'غول پیکر' matches; image spacing looks slightly open, ZWNJ vs space uncertain."}
+{"id": "PT0144", "match": true, "confidence": 0.6, "brief": "Image reads ترجمه محمد شهبا; a trailing flourish after شهبا is not clearly a letter"}
+{"id": "PT0145", "match": false, "confidence": 0.55, "brief": "Image appears to have a third word after تا (خالی/خالی-), candidate stops at خواست تا"}
+{"id": "PT0146", "match": true, "confidence": 0.7, "brief": "تصویر در fits the two words; و in تصویر is a short stroke"}
+{"id": "PT0147", "match": true, "confidence": 0.6, "brief": "خبر داد with final dot; second word could also read دارد"}
+{"id": "PT0148", "match": true, "confidence": 0.55, "brief": "Plausible reading of غول درونش که شد; word order in the scrawl is ambiguous"}
+{"id": "PT0149", "match": true, "confidence": 0.4, "brief": "Faint line; word count and ظرف‌شویی shape are consistent, cannot confirm letters"}
+{"id": "PT0150", "match": true, "confidence": 0.7, "brief": "آن‌ها موفق شدند matches; final dot not visible"}
+{"id": "PT0151", "match": true, "confidence": 0.6, "brief": "مردم‌شناسی تشکیل fits the two words"}
+{"id": "PT0152", "match": false, "confidence": 0.6, "brief": "Image reads roughly «این دوباره، ری» — last word looks like «ری/یری», not «جزو» (no ج/ز shape)."}
+{"id": "PT0153", "match": true, "confidence": 0.5, "brief": "«از روش‌های تصدیق» fits the teeth of ش/ه and final ق loop; handwriting ambiguous."}
+{"id": "PT0154", "match": true, "confidence": 0.9, "brief": "«طمأنینه می‌بخشد.» with final period matches."}
+{"id": "PT0155", "match": false, "confidence": 0.7, "brief": "Image has only «گاز هلیوم را می‌سوزاند.» — no «هیدروژن،» word before گاز."}
+{"id": "PT0156", "match": true, "confidence": 0.8, "brief": "«تازه‌منتشرشده در» with joined compound matches."}
+{"id": "PT0157", "match": true, "confidence": 0.4, "brief": "Very faint line; word count and visible endings (ملی و ... بود.) are consistent, cannot verify letters."}
+{"id": "PT0158", "match": true, "confidence": 0.9, "brief": "«آتش‌سوزی» matches."}
+{"id": "PT0159", "match": true, "confidence": 0.45, "brief": "Faint line; visible «خاک گرجستان تا ... جیهان در ترکیه احداث» consistent with candidate."}
+{"id": "PT0160", "match": true, "confidence": 0.7, "brief": "Faint but letter shapes and word count agree with candidate."}
+{"id": "PT0161", "match": true, "confidence": 0.75, "brief": "Word sequence and spacing appear to agree."}
+{"id": "PT0162", "match": true, "confidence": 0.6, "brief": "Two words 'شده' and 'است.'; ZWNJ vs space not resolvable from handwriting."}
+{"id": "PT0163", "match": true, "confidence": 0.55, "brief": "Four words consistent with candidate; faint strokes, low resolution."}
+{"id": "PT0164", "match": true, "confidence": 0.7, "brief": "Country names and order agree; comma after فرانسه not visibly distinct from space."}
+{"id": "PT0165", "match": false, "confidence": 0.6, "brief": "Image shows roughly five words (در این زمینه صورت ...); candidate's 'نیز' and 'که' are not visible."}
+{"id": "PT0166", "match": true, "confidence": 0.5, "brief": "Very faint line; phrase length and repeated مشمولین / خدمت shapes are consistent."}
+{"id": "PT0167", "match": true, "confidence": 0.7, "brief": "Word count and visible key terms (حجت‌الإسلام، سلیمی، دادگاه، مدیرمسئول، خرداد، دوشنبه) agree."}
+{"id": "PT0168", "match": true, "confidence": 0.9, "brief": "Matches: در مجموع این ۵ فعالیت حدود ۶۵ درصد از کل مصرف انرژی"}
+{"id": "PT0169", "match": true, "confidence": 0.9, "brief": "Matches, including لطفاً and رئیس‌جمهور with ZWNJ"}
+{"id": "PT0170", "match": true, "confidence": 0.7, "brief": "Faint line; reads as اگر زیر شکم لاک‌پشت بیضی‌شکل و محدب, no discrepancy seen"}
+{"id": "PT0171", "match": false, "confidence": 0.95, "brief": "Image has «این فیلم به کارگردانی» only; candidate appends «دیوید» which is not in the line"}
+{"id": "PT0172", "match": true, "confidence": 0.9, "brief": "Matches: اتحاد محکمی بین ادبیات وحشت"}
+{"id": "PT0173", "match": true, "confidence": 0.75, "brief": "Long faint line; wording consistent, ends with می‌آید."}
+{"id": "PT0174", "match": true, "confidence": 0.9, "brief": "Matches: انعکاسی برمی‌خوریم."}
+{"id": "PT0175", "match": true, "confidence": 0.85, "brief": "Matches: که قدمتش به نیم قرن"}
+{"id": "PT0176", "match": false, "confidence": 0.9, "brief": "Image has only three words: سرش را برید; candidate adds a leading 'اتوبوس' not present."}
+{"id": "PT0177", "match": true, "confidence": 0.85, "brief": "این دیدار در چارچوب matches; spacing fine."}
+{"id": "PT0178", "match": true, "confidence": 0.85, "brief": "هنوز مذاکره طرف‌های matches; ZWNJ in طرف‌های plausible for joined handwriting."}
+{"id": "PT0179", "match": true, "confidence": 0.85, "brief": "سیمای جمهوری اسلامی matches."}
+{"id": "PT0180", "match": true, "confidence": 0.88, "brief": "بین‌الملل، پیش‌نویس matches; comma and ZWNJs consistent with image."}
+{"id": "PT0181", "match": true, "confidence": 0.7, "brief": "Faint line but consistent with همه فقها را تقسیم به اقسام مزبور نموده."}
+{"id": "PT0182", "match": true, "confidence": 0.75, "brief": "اوسین تلاش کرد احساس تحقیرش را نسبت به consistent with image."}
+{"id": "PT0183", "match": true, "confidence": 0.85, "brief": "زیرسیستم فرمان همچنین یک سیگنال تصدیق را تولید نموده و به محض دریافت matches word count and shapes."}
+{"id": "PT0184", "match": true, "confidence": 0.8, "brief": "Words and spacing agree; ZWNJ in موزاییک‌سازی consistent with joined handwriting."}
+{"id": "PT0185", "match": true, "confidence": 0.85, "brief": "و ظرفی از توپ‌های تنیس را درون آن خالی کرده بودم. reads identically."}
+{"id": "PT0186", "match": true, "confidence": 0.85, "brief": "نشان می‌دهد و می‌پرسد او کیست. matches, including final period."}
+{"id": "PT0187", "match": true, "confidence": 0.85, "brief": "بزرگ‌ترین کشور دنیا که با تمام matches; ZWNJ in بزرگ‌ترین plausible."}
+{"id": "PT0188", "match": true, "confidence": 0.75, "brief": "حتی شیرین عبادی، فریب این شوخی consistent with strokes; کاملاً not visible as separate word."}
+{"id": "PT0189", "match": true, "confidence": 0.65, "brief": "Faint line; readable as دانشکده تربیت معلم بهبهان به زمین زده شد. No contradicting word."}
+{"id": "PT0190", "match": true, "confidence": 0.85, "brief": "ابوترابی با قامتی بلند و قدم‌هایی استوار، matches, including final comma."}
+{"id": "PT0191", "match": true, "confidence": 0.8, "brief": "می‌آوردند که با یکدیگر تفاوت جزئی داشتند. matches with ZWNJ forms."}
+{"id": "PT0192", "match": true, "confidence": 0.6, "brief": "گفت که نسخه fits; last word's tail is small in the image"}
+{"id": "PT0193", "match": true, "confidence": 0.85, "brief": "دره سیلیکون matches"}
+{"id": "PT0194", "match": true, "confidence": 0.85, "brief": "حاشیه‌ای بر matches, ZWNJ after ای visible"}
+{"id": "PT0195", "match": true, "confidence": 0.5, "brief": "ام.اچ.ام اشرف، فرستاده plausible; image is faint and tiny"}
+{"id": "PT0196", "match": true, "confidence": 0.85, "brief": "گفتنی است دادگاه ویژه ضد تروریستی matches"}
+{"id": "PT0197", "match": false, "confidence": 0.4, "brief": "image reads شرقی هند، سریلانکا و غیره می‌شد. with no comma after شرقی; candidate adds one (low resolution)"}
+{"id": "PT0198", "match": true, "confidence": 0.9, "brief": "سرایت ویروس matches"}
+{"id": "PT0199", "match": true, "confidence": 0.9, "brief": "انتخاب کرد. matches"}
+{"id": "PT0200", "match": true, "confidence": 0.9, "brief": "قاره هند و میانمار است matches; initial qaaf with superscript alef maqsura visible."}
+{"id": "PT0201", "match": true, "confidence": 0.8, "brief": "که متعلق به دوره سلجوقیان و اواخر matches; faint but legible."}
+{"id": "PT0202", "match": true, "confidence": 0.9, "brief": "استوار بود matches, with trailing full stop visible."}
+{"id": "PT0203", "match": true, "confidence": 0.85, "brief": "رنسانس شروع matches."}
+{"id": "PT0204", "match": true, "confidence": 0.85, "brief": "و نیمه‌مخروبه شده است matches; ZWNJ between نیمه and مخروبه reasonable."}
+{"id": "PT0205", "match": true, "confidence": 0.5, "brief": "Faint line; word count and shapes consistent with نزدیکی یک مقر نظامی هم یک نظامی و, but cannot resolve all letters with certainty."}
+{"id": "PT0206", "match": false, "confidence": 0.85, "brief": "Image shows three words (روح/روج عرفان/عرصان معاصر); no سهراب، prefix and no comma present — candidate has an extra leading word."}
+{"id": "PT0207", "match": true, "confidence": 0.8, "brief": "قطب مثبت clearly visible; leading به matches the final-form heh at the start."}
+{"id": "PT0208", "match": false, "confidence": 0.72, "brief": "Image reads right-to-left as 'خوزستان و استانی' (rightmost word starts with خ, top dot); candidate has 'استان خوزستان و انتهای' — word order reversed and 'انتهای' instead of 'استانی'."}
+{"id": "PT0209", "match": true, "confidence": 0.85, "brief": "'جنگ‌ها و لشکرکشی‌های بزرگی در این' matches letters, spacing and ZWNJ."}
+{"id": "PT0210", "match": true, "confidence": 0.7, "brief": "'یازده فقره سرقت از داخل خودروها' matches; leading 'و' at far right is a short stroke, plausibly present."}
+{"id": "PT0211", "match": true, "confidence": 0.65, "brief": "Faint line but consistent with 'اسلامی، رئیس‌کل دادگستری استان و رئیس شورای شهر'; ZWNJ in رئیس‌کل fits the joined shape."}
+{"id": "PT0212", "match": true, "confidence": 0.55, "brief": "Very small, cramped script; word count and shapes consistent with 'کلمه بگویند پیام اصلی این جمله چیست.'"}
+{"id": "PT0213", "match": true, "confidence": 0.55, "brief": "'امپراطوران بیزانسی به اوج' fits the shapes; left 'به اوج' is cramped and faint, slight uncertainty."}
+{"id": "PT0214", "match": true, "confidence": 0.8, "brief": "'نتیجه چیزی نبود جز واپاشی' matches letters and spacing."}
+{"id": "PT0215", "match": true, "confidence": 0.75, "brief": "'بخشی مصرف، بخشی ترانزیت و' matches; trailing 'و' at left present."}
+{"id": "PT0216", "match": true, "confidence": 0.6, "brief": "Faint line; word count and shape fit 'بر همین است که'."}
+{"id": "PT0217", "match": true, "confidence": 0.75, "brief": "Two words with ZWNJ compound and final period; fits."}
+{"id": "PT0218", "match": true, "confidence": 0.75, "brief": "Three words; 'منطقه زیدان در' fits shapes."}
+{"id": "PT0219", "match": true, "confidence": 0.55, "brief": "Word count matches; 'دو سر بال' ambiguous in small hand."}
+{"id": "PT0220", "match": false, "confidence": 0.55, "brief": "Image appears to read 'کتاب منتشر' followed by a connected continuation (possibly 'شد' merged); candidate's spacing may be off."}
+{"id": "PT0221", "match": true, "confidence": 0.65, "brief": "'با کمک‌های رجب' fits; final word small and unclear."}
+{"id": "PT0222", "match": true, "confidence": 0.75, "brief": "'بود، توقیف شد.' with comma and period fits."}
+{"id": "PT0223", "match": false, "confidence": 0.8, "brief": "Image ends in 'خواجه‌نئین.' (bold script); candidate 'میسر خواهد' does not fit the ending word."}
+{"id": "PT0224", "match": false, "confidence": 0.85, "brief": "Image reads 'او فتح را تبدیل' (فتح, تبدیل); candidate has 'قصه را تخیل' — wrong words."}
+{"id": "PT0225", "match": true, "confidence": 0.8, "brief": "Member of jonesh 'عدم' fits; spacing looks right."}
+{"id": "PT0226", "match": true, "confidence": 0.85, "brief": "Three words 'وزیر خارجه مصر' as in image."}
+{"id": "PT0227", "match": true, "confidence": 0.6, "brief": "Faint line; word sequence and count consistent with 'میرزا ابوتراب، عموی میرزا بزرگ حکیم قزوینی'."}
+{"id": "PT0228", "match": true, "confidence": 0.8, "brief": "پوشاک، خودرو و خانه‌های لوکس consistent, ZWNJ in خانه‌های appropriate."}
+{"id": "PT0229", "match": true, "confidence": 0.45, "brief": "Very faint; overall sequence plausible. Second word after 'سرخ' could be 'هم' rather than 'دوم'; rest (کمونیستی داخلی و خارجی ... ایالات متحده آمریکا ... متمرکز بود) fits."}
+{"id": "PT0230", "match": true, "confidence": 0.75, "brief": "سنگبری، دور سر حاجی چرخید، سنگ‌های بزرگ سیاه مثل سنگ لحد روی سینه‌اش نشست و نفسش را تنگ fits the image; ZWNJ in سنگ‌های/سینه‌اش ok."}
+{"id": "PT0231", "match": true, "confidence": 0.75, "brief": "داشته باشید که نشان دهد دیازپام مصرف می‌کنید. matches the visible words."}
+{"id": "PT0232", "match": false, "confidence": 0.4, "brief": "Faint line; opening words plausibly هنری کیسینجر، کمیسیونی, but final word looks unlike اجازه"}
+{"id": "PT0233", "match": false, "confidence": 0.6, "brief": "Line starts at سعدآباد (no تجسمی) and has a short extra word below at left that the candidate lacks"}
+{"id": "PT0234", "match": true, "confidence": 0.45, "brief": "Very faint; word count and shape consistent with candidate"}
+{"id": "PT0235", "match": false, "confidence": 0.75, "brief": "First word reads محصولات, not فراوان"}
+{"id": "PT0236", "match": true, "confidence": 0.85, "brief": "Clear; matches آب ممکن است خنک یا نیم‌گرم باشد"}
+{"id": "PT0237", "match": true, "confidence": 0.85, "brief": "Clear; matches میلیون‌ها تن سنگ معدن ایجاد شده"}
+{"id": "PT0238", "match": true, "confidence": 0.4, "brief": "Faint; second word not legible enough to confirm فارسی بود"}
+{"id": "PT0239", "match": true, "confidence": 0.45, "brief": "Faint; ends آغاز شد, middle word not clearly legible as عباس"}
+{"id": "PT0240", "match": true, "confidence": 0.6, "brief": "Line reads یک‌جانبه مجبور with a faint trailing به; resolution is too low to confirm the final word."}
+{"id": "PT0241", "match": true, "confidence": 0.85, "brief": "مصرف پیش‌بینی‌شده fits the image; compound with ZWNJ is consistent with the joined handwriting."}
+{"id": "PT0242", "match": true, "confidence": 0.8, "brief": "Five words in the same order as the faint line; تشریف بیاورند و مسائل را مطرح کنند is plausible and nothing contradicts it."}
+{"id": "PT0243", "match": true, "confidence": 0.55, "brief": "Trailing مصر و عثمانی fits; the first word has a long initial stroke that could be ایرانی rather than سنتی, but it cannot be resolved at this resolution."}
+{"id": "PT0244", "match": false, "confidence": 0.7, "brief": "The line continues after شرطی with که (and possibly more); the candidate stops at شرطی and drops the final word(s)."}
+{"id": "PT0245", "match": true, "confidence": 0.8, "brief": "تبعات و آثار منفی matches the three-word line."}
+{"id": "PT0246", "match": true, "confidence": 0.85, "brief": "بحث بر سر آن نیست matches, including the نه suffix on نیست."}
+{"id": "PT0247", "match": true, "confidence": 0.8, "brief": "اگر بحران نقدینگی ادامه یابد، رکود matches the faint line, word count and order included."}
+{"id": "PT0248", "match": true, "confidence": 0.7, "brief": "Faint line, but words and spacing agree with the candidate."}
+{"id": "PT0249", "match": false, "confidence": 0.85, "brief": "Image reads something like 'ای صاحب ... فتنه علی امیر'; candidate 'اصحاب فتنه قبل‌از' does not fit word count or letters."}
+{"id": "PT0250", "match": true, "confidence": 0.85, "brief": "می‌توانید غذاهایی چون بروکلی، توت، matches including trailing comma."}
+{"id": "PT0251", "match": true, "confidence": 0.7, "brief": "بالاخره دولت ژوئن plausible; possible small mark before ژوئن unclear."}
+{"id": "PT0252", "match": false, "confidence": 0.5, "brief": "Line appears to end at 'سوزانده و'; trailing 'با' not visible."}
+{"id": "PT0253", "match": false, "confidence": 0.8, "brief": "Image reads 'دموکراس/دموکراتیک و نوشته‌شده', not 'مک کی و نوشته‌شده'."}
+{"id": "PT0254", "match": true, "confidence": 0.6, "brief": "Words match; image seems to have spaces 'سیستان و بلوچستان' rather than ZWNJ form."}
+{"id": "PT0255", "match": true, "confidence": 0.85, "brief": "سنگ‌تراشی، لعاب و matches the thick-ink line."}
+{"id": "PT0256", "match": false, "confidence": 0.85, "brief": "Image reads «برخوردهای احساسی، قدیمی»; candidate omits the final word «قدیمی»"}
+{"id": "PT0257", "match": true, "confidence": 0.9, "brief": "«بعضی ناظران می‌گویند که داعش اکنون» matches line"}
+{"id": "PT0258", "match": false, "confidence": 0.95, "brief": "Image reads «از سال‌های آینده بوده است»; candidate «بنزین، اتومبیل‌های الکتریکی بوده است.» is unrelated"}
+{"id": "PT0259", "match": true, "confidence": 0.8, "brief": "«با ایجاد و آشکارسازی» matches; «و» detached as in image"}
+{"id": "PT0260", "match": false, "confidence": 0.85, "brief": "Image reads «حواس‌شان سال‌های…»; candidate «کنونی هزاران سال پیش» is unrelated"}
+{"id": "PT0261", "match": true, "confidence": 0.75, "brief": "«اخذ کد پستی و کد ملی» plausible reading; «و» joined to preceding word in image"}
+{"id": "PT0262", "match": true, "confidence": 0.7, "brief": "«نیز بهره کافی ببریم.» plausible; «کافی» detached in candidate, joined in image"}
+{"id": "PT0263", "match": true, "confidence": 0.85, "brief": "«در سیکل‌های انقباضی،» matches line"}
+{"id": "PT0264", "match": true, "confidence": 0.9, "brief": "نقش ملودراماتیک دارد — matches."}
+{"id": "PT0265", "match": true, "confidence": 0.9, "brief": "مارات سافین از روسیه — matches."}
+{"id": "PT0266", "match": false, "confidence": 0.55, "brief": "First word looks like «جامد» (final د), not «جامه»/«جامعه»; rest «را تعیین نمود» matches. Low-res, uncertain."}
+{"id": "PT0267", "match": true, "confidence": 0.75, "brief": "«بچه» در هتل رقم زده — matches; glyphs consistent, image faint."}
+{"id": "PT0268", "match": false, "confidence": 0.8, "brief": "Line reads only «تأسیس شده‌است.» — no «ایران» at the start."}
+{"id": "PT0269", "match": true, "confidence": 0.4, "brief": "Very small dense cursive; word count and ending «لیبرالیسم» plausible, cannot verify letters."}
+{"id": "PT0270", "match": false, "confidence": 0.5, "brief": "Image appears to read «سی‌ام ژوئیه‌ی ۲۰۰۱ بود» (spelled ordinal), candidate has «۳۰». Faint, uncertain."}
+{"id": "PT0271", "match": true, "confidence": 0.5, "brief": "Looks like «حل در تعارض نظر شیخ»; final ی of «حلی» not clearly visible."}

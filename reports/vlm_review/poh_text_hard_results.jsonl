@@ -1,0 +1,96 @@
+{"id": "u0000", "match": false, "confidence": 0.6, "brief": "Image reads 'حضور پرشور و دانشمند مردم'; candidate has 'باشعور'. Otherwise consistent."}
+{"id": "u0001", "match": true, "confidence": 0.85, "brief": "Words and order agree with the short line."}
+{"id": "u0002", "match": false, "confidence": 0.7, "brief": "Image begins with 'مرد' ('مرد آن آقا پول می‌دهند تا آن را بازنویسی'); candidate omits it."}
+{"id": "u0003", "match": false, "confidence": 0.75, "brief": "Image starts 'شما می‌گویید ... خرید کنید، بعد معادل خرید فیلم‌نامه به'; candidate 'که بازنویسی شود' is not what is written."}
+{"id": "u0004", "match": true, "confidence": 0.7, "brief": "Single short word 'کند' with final stroke; plausible."}
+{"id": "u0005", "match": true, "confidence": 0.7, "brief": "Words and order agree; 'بدهید' partly cut at line edge."}
+{"id": "u0006", "match": true, "confidence": 0.5, "brief": "Tiny line; word count and visible word shapes are consistent, not fully legible at this resolution."}
+{"id": "u0007", "match": false, "confidence": 0.5, "brief": "First word looks like 'این' and line ends at 'به طور'; candidate adds 'حق تکثیر یا' and a second line 'یکی/کلی ...' is not covered. Uncertain."}
+{"id": "u0008", "match": true, "confidence": 0.8, "brief": "Image shows the full line: کلی به استفاده بدون اجازه و مجوز از آثار تحت کپی رایت; wording and spacing agree."}
+{"id": "u0009", "match": false, "confidence": 0.7, "brief": "Image has an extra word after قوانین (approx. 'حق نشر'); candidate omits it."}
+{"id": "u0010", "match": true, "confidence": 0.9, "brief": "گفته می‌شود. with ZWNJ matches; final period not clearly visible but acceptable."}
+{"id": "u0011", "match": false, "confidence": 0.85, "brief": "Image line starts with extra words (بند/سر، حنجره،) before گلو; candidate omits them."}
+{"id": "u0012", "match": true, "confidence": 0.6, "brief": "Long line largely agrees (خانم‌های باردار ... بیماری‌های ... مسری، عفونت); small words hard to resolve at this resolution, possible minor difference in the middle list."}
+{"id": "u0013", "match": false, "confidence": 0.8, "brief": "Image line reads only مراجعه کنند; candidate adds پزشک which is not on this line."}
+{"id": "u0014", "match": true, "confidence": 0.85, "brief": "او آن‌قدر به گردهمایی‌های اوپک بی‌اعتنا بود ... وارد می‌شد. matches word-for-word with ZWNJ."}
+{"id": "u0015", "match": true, "confidence": 0.9, "brief": "وکیل شیراز از کریم‌خان زند به یادگار مانده است. matches."}
+{"id": "u0016", "match": false, "confidence": 0.55, "brief": "Image line has 'بازار' and 'مسجد' but also extra words (something like 'زرگ، بازار بزرگی‌ها و مسجد ... شعار'); 'ارگ' and 'حمام' not visible. Word set differs."}
+{"id": "u0017", "match": false, "confidence": 0.4, "brief": "Region shows only a two-line tail ('رقم' / 'خورد'); the long candidate sentence (لشکرکشی‌های بزرگی در این منطقه) is not present in the image region."}
+{"id": "u0018", "match": true, "confidence": 0.7, "brief": "Image reads 'و در / ۳۰ سال'; candidate 'در ۳۰ سال' — possible leading 'و' is a clipped fragment, otherwise identical."}
+{"id": "u0019", "match": true, "confidence": 0.85, "brief": "Matches 'تحول بزرگی بود و' in three lines."}
+{"id": "u0020", "match": true, "confidence": 0.75, "brief": "Second line reads 'گذشته'; the line above it is a clipped fragment of the previous region."}
+{"id": "u0021", "match": true, "confidence": 0.7, "brief": "Image shows 'نیز / جنگ‌ها' with ZWNJ; final 'و' faint/small but consistent."}
+{"id": "u0022", "match": true, "confidence": 0.6, "brief": "Image lines: 'در این منطقه' / 'خاورمیانه' / 'در ...'; candidate words all present, order plausibly the same."}
+{"id": "u0023", "match": true, "confidence": 0.6, "brief": "Large text 'شاهد ... ۶۰ سال' with faint 'گذشته'; consistent with candidate, low-res limits certainty."}
+{"id": "u0024", "match": false, "confidence": 0.55, "brief": "First word looks like 'مراسم' (long ر-ا-س-م stroke), not the short 'به زعم'; rest 'جیمز رابرتسون در آینده چنین' fits. Low resolution, so not certain."}
+{"id": "u0025", "match": true, "confidence": 0.7, "brief": "Three lines; word count and line breaks agree with the image; no visible extra or missing word."}
+{"id": "u0026", "match": true, "confidence": 0.7, "brief": "Single slanted line; 'ژوئن یک هزار و نهصد و شصت و هفت' numerals and 'به شمار می‌آید' tail are visible in the image."}
+{"id": "u0027", "match": true, "confidence": 0.75, "brief": "Line length and final 'معلوم بود' agree; 'نتیجه‌اش' spacing in image is consistent with candidate."}
+{"id": "u0028", "match": true, "confidence": 0.7, "brief": "Two lines with 'إن‌شاءالله مسئولیت‌هایی را بپذیرند' on the second, as in the image."}
+{"id": "u0029", "match": true, "confidence": 0.65, "brief": "Bold line ending in 'مونتاژ'; separator after 'می‌گیرند' could be a colon rather than '؛', otherwise fits."}
+{"id": "u0030", "match": true, "confidence": 0.7, "brief": "Short bold line; 'استعاره‌ای و یا مونتاژ تمثیلی ... است' matches word shapes."}
+{"id": "u0031", "match": true, "confidence": 0.7, "brief": "Short line 'شراب عاشقان در ساغری ریخت' matches word count and shapes."}
+{"id": "u0032", "match": true, "confidence": 0.5, "brief": "Four words match in count; first word ('ممیز') faint and unreadable, 'پنج درصد بود' plausible."}
+{"id": "u0033", "match": true, "confidence": 0.55, "brief": "Two lines; 'این میزان در مورد داروی ... پارین / ... آسپرین به ترتیب هشت ممیز پنج و ...' consistent; very faint."}
+{"id": "u0034", "match": true, "confidence": 0.6, "brief": "'آذرماه یک هزار و سیصد و' fits the line shape and word count."}
+{"id": "u0035", "match": true, "confidence": 0.4, "brief": "Opening words fit ('... که ما در ... شوش و ...تپه ...'); trailing 'مستقر بودیم، عملیات بزرگ' not clearly visible in the faint image."}
+{"id": "u0036", "match": false, "confidence": 0.5, "brief": "Image line has several words (looks like '...ماه هزار و سیصد و شصت'), not a single word 'شصت.'."}
+{"id": "u0037", "match": true, "confidence": 0.5, "brief": "Word count and ending '... روز هشت' fit; middle words too faint to verify 'بستان' / 'چزابه' / ZWNJ."}
+{"id": "u0038", "match": true, "confidence": 0.45, "brief": "'... گفت: درحال‌حاضر ۳ هزار و ۲۰ پرستار در' roughly fits; leading 'پزشکی زاهدان' and spacing of 'درحال‌حاضر' unverifiable."}
+{"id": "u0039", "match": true, "confidence": 0.6, "brief": "Four words 'بیماران خدمات ارائه می‌کنند.' consistent with the larger, clearer hand."}
+{"id": "u0040", "match": false, "confidence": 0.55, "brief": "Image line has more word clusters than the 3-word candidate; extra words before/after 'رئیس دانشگاه علوم' appear present (candidate likely truncated)."}
+{"id": "u0041", "match": true, "confidence": 0.4, "brief": "Very dense, crossed-out line; visible 'استان سیستان‌وبلوچستان' and a final 'سطح'-like word, order hard to confirm."}
+{"id": "u0042", "match": true, "confidence": 0.85, "brief": "Reads 'فتحعلی اویسی نام برد.' with a leading stray mark; spacing consistent."}
+{"id": "u0043", "match": false, "confidence": 0.5, "brief": "Image shows 'می‌توان فیلم' plus a further word on the left (e.g. 'نمود'/'می‌شود'); candidate appears incomplete."}
+{"id": "u0044", "match": true, "confidence": 0.6, "brief": "Consistent with 'فرهی، عزت‌الله انتظامی،' with ZWNJ in عزت‌الله; strokes partly merge."}
+{"id": "u0045", "match": true, "confidence": 0.7, "brief": "Reads 'از بازیگران معروف این'; word breaks match."}
+{"id": "u0046", "match": true, "confidence": 0.55, "brief": "Ends with 'بیتا' and a 'از' at right; middle words consistent with 'خسرو شکیبایی،' but are cursive-heavy."}
+{"id": "u0047", "match": true, "confidence": 0.45, "brief": "Short line consistent with 'تا بیانیه گروه ابتکار'; small, faint handwriting, 'گروه ابتکار' only partially legible."}
+{"id": "u0048", "match": false, "confidence": 0.55, "brief": "Line has several words (roughly '... می‌شود'); candidate is a single word."}
+{"id": "u0049", "match": true, "confidence": 0.7, "brief": "Word count and shapes fit 'روز بعد آرنولد تلاش کرد'."}
+{"id": "u0050", "match": true, "confidence": 0.4, "brief": "Faint, two short segments; plausible for the candidate but not legible at this resolution."}
+{"id": "u0051", "match": false, "confidence": 0.5, "brief": "Image shows only a short phrase (~2 words), candidate is a full clause; top of line may be cut off."}
+{"id": "u0052", "match": true, "confidence": 0.45, "brief": "Two-line block ending in 'رطوبت' and 'روی تابلوی...'; digits not verifiable."}
+{"id": "u0053", "match": false, "confidence": 0.5, "brief": "Layout fits (…تن, number, …تن) but the digits in the image do not clearly read ۴۲۰۰ or ۳۰۰۰; 'تالار' doubtful."}
+{"id": "u0054", "match": false, "confidence": 0.6, "brief": "Image reads 'تن قیر ۶۰۷۰ و'; candidate drops 'تن' and trailing 'و'."}
+{"id": "u0055", "match": false, "confidence": 0.5, "brief": "Image shows only a short final word ('می‌شود/می‌رود'); no 'عرضه' visible."}
+{"id": "u0056", "match": true, "confidence": 0.75, "brief": "Line reads گفتنی است، در / این حال، درگذشت. Candidate is the first line; matches (ZWNJ fine, spacing plausible)."}
+{"id": "u0057", "match": true, "confidence": 0.9, "brief": "و چشم‌هایش را آن‌چنان گشوده — large clear hand; matches."}
+{"id": "u0058", "match": true, "confidence": 0.6, "brief": "Tiny faint line; candidate words appear consistent with it; ! not verifiable at this resolution."}
+{"id": "u0059", "match": true, "confidence": 0.7, "brief": "پردازش، مجموعه‌ای از عناصر مرتبط با هم است ... matches the visible line."}
+{"id": "u0060", "match": true, "confidence": 0.8, "brief": "... اقدام‌های تروریستی ازپیش‌طراحی‌شده را به‌شدت محکوم کرد — image starts mid-sentence with stray marks; spacing ازپش fits joined script."}
+{"id": "u0061", "match": false, "confidence": 0.6, "brief": "Image shows امور خارجه پاکستان، دیشب انفجارهای (انفجارهای appears as انفجارهای اسلام‌آباد?) followed by a crossed-out continuation; candidate ends 'را به' — last word looks like 'اسلام‌آباد' partially, uncertain."}
+{"id": "u0062", "match": false, "confidence": 0.85, "brief": "Image line reads 'طارق الس far حکمر... مودودت' with strikethrough; candidate 'طارق' alone omits the rest of the line."}
+{"id": "u0063", "match": true, "confidence": 0.75, "brief": "الطاف، سخن‌گوی وزارت خارجه — candidate stops at وزارت; image has a further word (خارجه)."}
+{"id": "u0064", "match": true, "confidence": 0.45, "brief": "Three-line block; words appear consistent (محمد فیاض تحصیلات ابتدایی ... همدان ... و پس از آن در), but the scan is small and letter-level detail cannot be confirmed."}
+{"id": "u0065", "match": true, "confidence": 0.7, "brief": "Single line matches قم علوم مقدماتی را آموخت."}
+{"id": "u0066", "match": true, "confidence": 0.4, "brief": "Two dense lines; overall shape and visible words (خداوند انسان ... نکرده است) fit, exact letters unverifiable at this resolution."}
+{"id": "u0067", "match": true, "confidence": 0.55, "brief": "Three short lines (یک مقر نظامی / هم یک / نظامی و) consistent with the candidate."}
+{"id": "u0068", "match": true, "confidence": 0.8, "brief": "در over عملیات, matches."}
+{"id": "u0069", "match": true, "confidence": 0.85, "brief": "Large script reads انتحاری."}
+{"id": "u0070", "match": true, "confidence": 0.8, "brief": "Large script reads در شرق."}
+{"id": "u0071", "match": false, "confidence": 0.4, "brief": "First short line looks like a numeral followed by a letter (۲م), not a bare ۲; second line غیرنظامی is written joined in the image while candidate has it split."}
+{"id": "u0072", "match": false, "confidence": 0.8, "brief": "Image reads 'موصلی' then joined 'درنزدیکی' and a third short line (looks like 'آب...دُم'); candidate drops the ی, splits the second word, and omits the third line."}
+{"id": "u0073", "match": false, "confidence": 0.6, "brief": "Image has parenthesized '(زخمی)' and the next line looks like 'شده‌اند.' rather than 'شدند.'; candidate flattens two lines and loses parentheses."}
+{"id": "u0074", "match": true, "confidence": 0.7, "brief": "Long line; words, spacing and ZWNJ forms (هرآن‌چه، می‌شد، زیان) agree with the handwriting within legibility."}
+{"id": "u0075", "match": true, "confidence": 0.85, "brief": "'همه در گذشته جزو محصولات' matches the line word for word."}
+{"id": "u0076", "match": true, "confidence": 0.9, "brief": "'وارداتی به حساب می‌آمد.' matches."}
+{"id": "u0077", "match": true, "confidence": 0.8, "brief": "'سرنگ‌های مناسب تزریق انسولین،' matches; handwriting is joined but spacing is plausible."}
+{"id": "u0078", "match": true, "confidence": 0.85, "brief": "'نوارهای تست قند ادرار، انسولین و' matches."}
+{"id": "u0079", "match": true, "confidence": 0.7, "brief": "Two-line small text; phrase order and words consistent with the candidate; low resolution limits letter-level certainty."}
+{"id": "u0080", "match": false, "confidence": 0.5, "brief": "Very small script. Visible words roughly fit 'حسین محجوبی متولد یک هزار و سیصد و بیست / و هفت در رشت است که در «دلیران تنگستان»', but trailing 'ایفاگر نقش' is not visible at the left end of line 2; low confidence."}
+{"id": "u0081", "match": true, "confidence": 0.9, "brief": "Reads 'سید محمد دکتر بود.' as in the candidate."}
+{"id": "u0082", "match": false, "confidence": 0.75, "brief": "Second line ends with 'نیست' in the image; candidate omits it (reads 'آنان به زیروبم نیست')."}
+{"id": "u0083", "match": false, "confidence": 0.5, "brief": "Faint line appears longer: 'دقت و تسلط بر اعصاب/اعصار'; candidate stops at 'دقت و تسلط'. Low confidence."}
+{"id": "u0084", "match": false, "confidence": 0.85, "brief": "Image reads 'ربا گردآورده می‌باشد.', not 'این صنعت زیبا و سودآور می‌باشد.'"}
+{"id": "u0085", "match": false, "confidence": 0.8, "brief": "Image reads 'مردم گیلان در زمینه تولید' plus 'ربا'; candidate has 'سوادکوه', 'نوع، کیفیت و'."}
+{"id": "u0086", "match": false, "confidence": 0.8, "brief": "Image reads 'رنگ‌هایی را می‌دهد', not 'وجود نگاه می‌کنم، آثار ضعف و'."}
+{"id": "u0087", "match": false, "confidence": 0.75, "brief": "Image reads 'تقدیرنامه', not 'قدرشناسی'."}
+{"id": "u0088", "match": true, "confidence": 0.8, "brief": "وقتی فرزندی را با تمام matches word order and spacing."}
+{"id": "u0089", "match": true, "confidence": 0.8, "brief": "را در چشم‌هایش می‌بینم. matches, including final period."}
+{"id": "u0090", "match": true, "confidence": 0.6, "brief": "Opening word is a low, stretched scribble consistent with سطح; rest آب بالاست. matches."}
+{"id": "u0091", "match": true, "confidence": 0.75, "brief": "از دیماه تا خردادماه می‌باشد که matches; small script, ZWNJ reads as joined."}
+{"id": "u0092", "match": true, "confidence": 0.8, "brief": "مناسب‌ترین فصل کشتی‌رانی matches word order and spacing."}
+{"id": "u0093", "match": false, "confidence": 0.55, "brief": "Image shows a short extra word before در کارون (three words), candidate has only two."}
+{"id": "u0094", "match": false, "confidence": 0.7, "brief": "Word order differs: image reads سربازخانه(ی) به سوی خود, candidate starts with به سوی."}
+{"id": "u0095", "match": true, "confidence": 0.75, "brief": "ستون‌های بی‌پایان تانک‌ها و نفربرها matches word count and order."}

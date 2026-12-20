@@ -1,0 +1,136 @@
+{"id": "M0000", "match": true, "confidence": 0.8, "brief": "Handwritten 'د' with a short tail; no spacing issues."}
+{"id": "M0001", "match": true, "confidence": 0.75, "brief": "Single vertical stroke reading as '1' with a baseline tick."}
+{"id": "M0002", "match": true, "confidence": 0.5, "brief": "Blurry low-res crop; connected lettering consistent with 'دو'."}
+{"id": "M0003", "match": true, "confidence": 0.7, "brief": "Very faint single stroke consistent with 'ا'."}
+{"id": "M0004", "match": true, "confidence": 0.85, "brief": "Single 'ن' bowl with dot above."}
+{"id": "M0005", "match": false, "confidence": 0.85, "brief": "Crop contains two text lines (multi-word, with dots/eligibles); candidate 'آن' matches neither."}
+{"id": "M0006", "match": false, "confidence": 0.9, "brief": "Image shows a 'د'-like single letter with no ک/ه; candidate 'که' is wrong."}
+{"id": "M0007", "match": false, "confidence": 0.9, "brief": "Crop appears blank; candidate '3' is not visible in image."}
+{"id": "M0008", "match": false, "confidence": 0.5, "brief": "Crop shows a lam-alef-like ligature (لا) with a tall stroke, not a bare alef with madda"}
+{"id": "M0009", "match": true, "confidence": 0.6, "brief": "Short two-letter shape consistent with در on a baseline"}
+{"id": "M0010", "match": false, "confidence": 0.5, "brief": "Shape shows dotted rounded letters (like ود/پ) rather than نو"}
+{"id": "M0011", "match": true, "confidence": 0.6, "brief": "Digit six glyph with underline; Latin '6' vs Persian ۶ not distinguishable"}
+{"id": "M0012", "match": true, "confidence": 0.6, "brief": "Single vertical stroke with base, consistent with 1"}
+{"id": "M0013", "match": false, "confidence": 0.5, "brief": "Wide multi-segment word with two dot rows; too long for می"}
+{"id": "M0014", "match": true, "confidence": 0.4, "brief": "Grey crop, small word with one dot above; plausible که, low certainty"}
+{"id": "M0015", "match": false, "confidence": 0.55, "brief": "Has a dot above and a tall stroke; در has no dots"}
+{"id": "M0016", "match": false, "confidence": 0.85, "brief": "Image shows a circled/oval he-like loop with an X-like stroke inside; plain 'ه' does not capture it"}
+{"id": "M0017", "match": true, "confidence": 0.7, "brief": "Small 'نه' shape: dot above, tooth and final loop; plausible"}
+{"id": "M0018", "match": false, "confidence": 0.6, "brief": "Crop is nearly blank with a faint short vertical mark; no clear digit '1'"}
+{"id": "M0019", "match": true, "confidence": 0.6, "brief": "Connected low stroke with small loop and tail; consistent with 'به'"}
+{"id": "M0020", "match": true, "confidence": 0.8, "brief": "Short dash and tall vertical stroke: reads as '1'"}
+{"id": "M0021", "match": false, "confidence": 0.55, "brief": "Two faint curved strokes resembling a small closed shape, not a single vertical '1'"}
+{"id": "M0022", "match": true, "confidence": 0.6, "brief": "Tall slanted stroke crossed by a lower stroke; '۱' plausible"}
+{"id": "M0023", "match": false, "confidence": 0.6, "brief": "Low horizontal baseline stroke with a small upright in the middle; no final 'د' bowl, so 'مد' is doubtful"}
+{"id": "M0024", "match": true, "confidence": 0.5, "brief": "Faint crop; a ب-style tooth followed by a final stroke with dots, consistent with با; too faint to be sure."}
+{"id": "M0025", "match": false, "confidence": 0.85, "brief": "Crop shows a Persian letter shape (looped ه/ب-like form with a tail), not a digit 1."}
+{"id": "M0026", "match": true, "confidence": 0.45, "brief": "Small crop; two-part form with a short stroke over a final curve, compatible with را but not clearly legible."}
+{"id": "M0027", "match": false, "confidence": 0.55, "brief": "Only two thin vertical strokes visible, no loop for م; reads more like ال/لی than ما."}
+{"id": "M0028", "match": true, "confidence": 0.4, "brief": "Single low horizontal stroke with a tail; could be a sloppy ها but no clear ه loop."}
+{"id": "M0029", "match": true, "confidence": 0.5, "brief": "Two joined forms with dots above the first, consistent with شل; small blurry crop."}
+{"id": "M0030", "match": false, "confidence": 0.8, "brief": "Shows a dotted letter (ن/ت-like) plus a vertical alef stroke, not a digit 1."}
+{"id": "M0031", "match": false, "confidence": 0.7, "brief": "Shows a slanted stroke with a loop beneath (letter-like), not the digit ۱."}
+{"id": "M0032", "match": false, "confidence": 0.55, "brief": "Image shows a loop with a descender/tail (looks like با/پا), not در"}
+{"id": "M0033", "match": true, "confidence": 0.6, "brief": "Faint two-glyph numeral, consistent with ۲۳"}
+{"id": "M0034", "match": true, "confidence": 0.65, "brief": "Small two-letter shape consistent with در"}
+{"id": "M0035", "match": true, "confidence": 0.5, "brief": "Short word with looped body, plausibly من; image very small"}
+{"id": "M0036", "match": false, "confidence": 0.8, "brief": "Image is a circled digit ① (one inside a circle), not he ه"}
+{"id": "M0037", "match": false, "confidence": 0.5, "brief": "Shape is two stacked horizontal strokes like ن/ب form, not clearly من"}
+{"id": "M0038", "match": true, "confidence": 0.75, "brief": "Tall alef with re-shaped bowl below, consistent with را"}
+{"id": "M0039", "match": false, "confidence": 0.5, "brief": "Image shows a C-like hook followed by two strokes (e.g. ۴۲/۲۱), not 11"}
+{"id": "M0040", "match": false, "confidence": 0.6, "brief": "Line shows only a cropped gray block/edge of a stroke; no readable 'به' visible."}
+{"id": "M0041", "match": false, "confidence": 0.5, "brief": "Crop shows a small hook/curve fragment (looks like 'ی' tail or digit); not a clear '9'."}
+{"id": "M0042", "match": true, "confidence": 0.7, "brief": "Single short slanted stroke consistent with '۱'."}
+{"id": "M0043", "match": true, "confidence": 0.8, "brief": "Shape like '۷' (or 'ل' hook); ۷ plausible."}
+{"id": "M0044", "match": true, "confidence": 0.6, "brief": "Small tooth-like fragment consistent with 'و'."}
+{"id": "M0045", "match": true, "confidence": 0.5, "brief": "Two small hooks plus a stroke; 'ی' plausible but ambiguous."}
+{"id": "M0046", "match": false, "confidence": 0.5, "brief": "Image shows a horizontal bar plus small dots/dashes; 'و' not supported."}
+{"id": "M0047", "match": false, "confidence": 0.5, "brief": "Image shows small scattered fragments; 'در' not visible."}
+{"id": "M0048", "match": false, "confidence": 0.5, "brief": "Crop shows a longer form (looks like 'الا'/'لا' with a tail), not a lone 'ا'; tiny crop, low certainty"}
+{"id": "M0049", "match": true, "confidence": 0.95, "brief": "Digits 19 clearly visible"}
+{"id": "M0050", "match": true, "confidence": 0.55, "brief": "Faint small gray crop consistent with 'د', not clearly resolvable"}
+{"id": "M0051", "match": false, "confidence": 0.45, "brief": "Faint crop looks like a single 'و'/'ه' shape, no clear 'ها'; low certainty"}
+{"id": "M0052", "match": true, "confidence": 0.55, "brief": "Shows 'جز...' with final letter; consistent with 'جذب' but could read 'جزئ'"}
+{"id": "M0053", "match": false, "confidence": 0.75, "brief": "Word starts with an initial م loop, not ک; reads like 'مکسیب'/'ملسید' — likely the deliberate wrong one"}
+{"id": "M0054", "match": true, "confidence": 0.6, "brief": "Faint crop shows 'ا' plus a small mark, plausible 'از'"}
+{"id": "M0055", "match": true, "confidence": 0.7, "brief": "Consistent with 'را'"}
+{"id": "M0056", "match": true, "confidence": 0.6, "brief": "Tiny curved stroke at crop edge, consistent with a single و; crop is mostly cut off."}
+{"id": "M0057", "match": true, "confidence": 0.5, "brief": "Small low blob with two joined bumps, plausible for ها; low resolution."}
+{"id": "M0058", "match": true, "confidence": 0.45, "brief": "Narrow column of two or three small descending strokes, consistent with در; very small and faint."}
+{"id": "M0059", "match": true, "confidence": 0.6, "brief": "Flat baseline stroke with a curved tail and dots/marks above, fits ده; partial dotted line below is a guide."}
+{"id": "M0060", "match": true, "confidence": 0.5, "brief": "Single smooth open hook with no teeth or dots, fits an isolated ی better than س; resolution is low."}
+{"id": "M0061", "match": false, "confidence": 0.55, "brief": "Shows one small compact tooth-like blob, not the two distinct descending strokes of در; looks like a single-letter fragment."}
+{"id": "M0062", "match": true, "confidence": 0.6, "brief": "Right side has a tall vertical alef-like stroke joined to a low ب form, fits با."}
+{"id": "M0063", "match": true, "confidence": 0.5, "brief": "Looped joined form with a tail, plausible for می; crop is clipped."}
+{"id": "M0064", "match": false, "confidence": 0.4, "brief": "Ink shows a joined shape with a final tooth/dal-like tail (like 'هد'/'هدّ'); final ه open form with alef not clearly seen; image very small."}
+{"id": "M0065", "match": false, "confidence": 0.3, "brief": "Very faint grey fragment; strokes suggest a lam-alef-like tall stroke rather than clear 'ها'; unreadable with confidence."}
+{"id": "M0066", "match": false, "confidence": 0.4, "brief": "Single vertical stroke over a horizontal baseline; could be 'ا'/'ت' mark or '1'; not clearly a numeral 1."}
+{"id": "M0067", "match": false, "confidence": 0.4, "brief": "Multiple stacked letters with dots and ascenders (resembles 'میشود'/'می‌کند'), more than two letters; not 'هم'."}
+{"id": "M0068", "match": true, "confidence": 0.5, "brief": "Single short slanted stroke, consistent with '1' (or an alef); nothing contradicting."}
+{"id": "M0069", "match": false, "confidence": 0.45, "brief": "Joined baseline word ending with two teeth and an upward tail, resembles 'شد'/'عدد'; 'تو' not supported."}
+{"id": "M0070", "match": false, "confidence": 0.45, "brief": "Starts with a tall alef-like stroke followed by a با-like loop with two dots below; reads closer to 'با'/'ابا' than 'بر'."}
+{"id": "M0071", "match": false, "confidence": 0.5, "brief": "Shows a tall vertical stroke with a small attached piece below, no به loop with three dots; reads as 'ا'/'1ا' rather than 'به'."}
+{"id": "M0072", "match": false, "confidence": 0.75, "brief": "Two tall joined vertical strokes with a crossbar; reads like 'لا'/'الا', not 'ر'."}
+{"id": "M0073", "match": false, "confidence": 0.5, "brief": "Connected multi-letter word with dots; not a lone 'ی'. Image very small."}
+{"id": "M0074", "match": false, "confidence": 0.5, "brief": "Several connected letters with a tall stroke; more than two letters, not 'در'. Image very small."}
+{"id": "M0075", "match": true, "confidence": 0.55, "brief": "Tiny single vertical stroke in a narrow strip; consistent with 'ا'."}
+{"id": "M0076", "match": true, "confidence": 0.35, "brief": "Faint small mark on grey strip; could be 'هم' but unreadable at this size."}
+{"id": "M0077", "match": true, "confidence": 0.5, "brief": "Tall stroke with a dot; plausible 'از', image very small."}
+{"id": "M0078", "match": true, "confidence": 0.5, "brief": "Single looped letter shape; consistent with 'ج' (or 'ع'); low resolution."}
+{"id": "M0079", "match": true, "confidence": 0.35, "brief": "Blurry grey strip, short word with a dot; plausible 'از', unreadable at this size."}
+{"id": "M0080", "match": true, "confidence": 0.7, "brief": "Short stroke over a ک-shaped hook; consistent with یک"}
+{"id": "M0081", "match": true, "confidence": 0.6, "brief": "Low connected stroke with two dots; consistent with فت"}
+{"id": "M0082", "match": true, "confidence": 0.9, "brief": "Single numeral ١ stroke"}
+{"id": "M0083", "match": true, "confidence": 0.5, "brief": "Faint grey crop; hook + slanted stroke, compatible with به"}
+{"id": "M0084", "match": true, "confidence": 0.5, "brief": "Faint grey crop; slash + dot, compatible with با"}
+{"id": "M0085", "match": false, "confidence": 0.8, "brief": "Image clearly reads که (ک hook + ه), not و"}
+{"id": "M0086", "match": true, "confidence": 0.9, "brief": "Single vertical alef stroke"}
+{"id": "M0087", "match": false, "confidence": 0.6, "brief": "Image shows a ج/ح-like curve with a loop (جو/حب-like), not کل"}
+{"id": "M0088", "match": false, "confidence": 0.5, "brief": "Crop shows a joined letter with dots above the tail (reads like بر/سر), not dotless در"}
+{"id": "M0089", "match": true, "confidence": 0.45, "brief": "Two short disconnected strokes consistent with در; very small, a dot below is possible"}
+{"id": "M0090", "match": false, "confidence": 0.7, "brief": "First glyph is a ۲ (not ۴) followed by a short hook; does not read as ۴۰"}
+{"id": "M0091", "match": true, "confidence": 0.45, "brief": "Faint short stroke with a tooth and tail, plausible بر; too faint to be sure"}
+{"id": "M0092", "match": false, "confidence": 0.6, "brief": "Glyph is a curved ر-like letter with a stroke beneath, not a straight ا"}
+{"id": "M0093", "match": true, "confidence": 0.6, "brief": "Small ر followed by a vertical stroke, consistent with را"}
+{"id": "M0094", "match": true, "confidence": 0.7, "brief": "Initial ه joined to ا, consistent with ها"}
+{"id": "M0095", "match": true, "confidence": 0.7, "brief": "Single closed-loop digit with descending tail, reads as ۹"}
+{"id": "M0096", "match": false, "confidence": 0.75, "brief": "Boxed glyph reads as digit '3' (or '۶'), not 'به'"}
+{"id": "M0097", "match": true, "confidence": 0.6, "brief": "Single stroke '۱' with a faint curved mark at left; plausibly '1'"}
+{"id": "M0098", "match": false, "confidence": 0.4, "brief": "Crop nearly blank; no visible '3'"}
+{"id": "M0099", "match": true, "confidence": 0.4, "brief": "Faint vertical stroke consistent with 'ا'"}
+{"id": "M0100", "match": true, "confidence": 0.9, "brief": "Clear '۱' over an underline"}
+{"id": "M0101", "match": true, "confidence": 0.6, "brief": "Two small hooks consistent with 'در'"}
+{"id": "M0102", "match": false, "confidence": 0.6, "brief": "Word has an initial toothed letter before a looped م (reads like 'بومن'/'چمن'); 'من' misses the first letter"}
+{"id": "M0103", "match": false, "confidence": 0.7, "brief": "Shows a ligature like 'لا'/'لد', not 'و'"}
+{"id": "M0104", "match": true, "confidence": 0.7, "brief": "Two-letter form consistent with عد (ع + د with tail)"}
+{"id": "M0105", "match": true, "confidence": 0.5, "brief": "Only a faint vertical stroke visible; consistent with 1, very low ink"}
+{"id": "M0106", "match": true, "confidence": 0.45, "brief": "Rotated crop; loop + descending tail with dots could be می, hard to resolve at this size"}
+{"id": "M0107", "match": true, "confidence": 0.6, "brief": "Two joined forms with two dots above and tail below; consistent with یک"}
+{"id": "M0108", "match": true, "confidence": 0.6, "brief": "Three separate marks with dots; consistent with نه"}
+{"id": "M0109", "match": false, "confidence": 0.55, "brief": "Crop shows a multi-stroke rounded squiggle (looks like two digits, e.g. ٢٥/25) rather than a single 4"}
+{"id": "M0110", "match": false, "confidence": 0.6, "brief": "Crop shows a multi-letter word with a final tall/looped letter (resembles مهر/محمد-like), not a short می"}
+{"id": "M0111", "match": true, "confidence": 0.55, "brief": "Short word with two dots above and a tail; consistent with تب, low resolution"}
+{"id": "M0112", "match": false, "confidence": 0.4, "brief": "sliver is cut at top edge; only a small hooked stroke with dots visible, no clear به shape"}
+{"id": "M0113", "match": true, "confidence": 0.5, "brief": "short two-stroke fragment at top consistent with در, rest cut off"}
+{"id": "M0114", "match": false, "confidence": 0.5, "brief": "only a tiny dot/speck visible, no alef stroke"}
+{"id": "M0115", "match": true, "confidence": 0.5, "brief": "curved stroke with a dot above, consistent with از"}
+{"id": "M0116", "match": true, "confidence": 0.5, "brief": "noisy grey patch; shape with dots below could be به"}
+{"id": "M0117", "match": true, "confidence": 0.5, "brief": "cut-off strokes at top edge, weakly consistent with ده"}
+{"id": "M0118", "match": true, "confidence": 0.6, "brief": "looped joined shape with dots, consistent with هر"}
+{"id": "M0119", "match": true, "confidence": 0.5, "brief": "faint strokes with dots, consistent with با"}
+{"id": "M0120", "match": false, "confidence": 0.5, "brief": "Tiny single hook stroke, looks like a lone 'د'; no 'ب' body or 'ه' visible"}
+{"id": "M0121", "match": false, "confidence": 0.4, "brief": "Dark crop shows a baseline-connected form with a tail ( resembling 'را' or 'ز'), not a lone 'و'"}
+{"id": "M0122", "match": true, "confidence": 0.6, "brief": "Two-letter shape: 'م' initial plus final 'ا'; consistent with 'ما'"}
+{"id": "M0123", "match": true, "confidence": 0.55, "brief": "'ی' with two marks below joined to final 'ا'; consistent with 'یا'"}
+{"id": "M0124", "match": false, "confidence": 0.4, "brief": "Faint multi-letter word on baseline with several humps, looks like 'عدل'/'عبد'; 'دار' not clearly supported"}
+{"id": "M0125", "match": false, "confidence": 0.45, "brief": "Very faint single curved stroke, looks like one letter ('د'/'و'); not a two-letter 'ما'"}
+{"id": "M0126", "match": true, "confidence": 0.45, "brief": "Two stacked strokes: an initial 'د' shape over a tooth-like 'ر'; plausible 'در' but faint"}
+{"id": "M0127", "match": true, "confidence": 0.55, "brief": "Word with 'ا' + 'ص' + 'ل' + final 'ی' and a diacritic above; consistent with 'اصلی' (possibly 'اصول')"}
+{"id": "M0128", "match": false, "confidence": 0.5, "brief": "Image shows a cross stroke plus a joined letter and a ۲-like tail (closer to حضر/خبر); no clear آ + ر."}
+{"id": "M0129", "match": true, "confidence": 0.6, "brief": "Single vertical stroke with a small tick, consistent with '1'."}
+{"id": "M0130", "match": false, "confidence": 0.45, "brief": "Looks like a three-letter joined word (تق/على-like with two dots below and a final shape), not just ته."}
+{"id": "M0131", "match": false, "confidence": 0.4, "brief": "Shows a ۳-like shape with a ۹-like hook above; could be ۳۹/۲۹ rather than ۳۱."}
+{"id": "M0132", "match": false, "confidence": 0.4, "brief": "Short baseline with dots, no tall alef visible before ر; reads more like رأ/رد."}
+{"id": "M0133", "match": true, "confidence": 0.55, "brief": "Faint small round shape consistent with م."}
+{"id": "M0134", "match": false, "confidence": 0.4, "brief": "Tall ascender with a loop at the bottom and a tail below (ط/ی-like), not the هم pattern."}
+{"id": "M0135", "match": true, "confidence": 0.35, "brief": "Very faint grey crop; small two-part mark could be در but barely legible."}

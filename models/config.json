@@ -1,0 +1,8 @@
+{
+  "name": "Ketab OCR",
+  "package": "ketab-ocr",
+  "default_version": "v9",
+  "versions": ["v9", "v8", "v7", "v6", "v5", "v4", "v3"],
+  "reader": {"line_height": 48, "decoder": "ctc", "parameters": "5.6M", "files": "models/<version>.onnx, pytorch/<version>.safetensors"},
+  "book_models": {"lines": "book/lines.onnx", "layout": "book/layout.onnx", "couplets": "book/couplets.onnx", "english": "book/english.onnx", "tables": "book/tables.onnx"}
+}
