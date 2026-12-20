@@ -16,3 +16,5 @@ fastdecode/_build/
 stroke/cache/
 stroke/samples/
 stroke/checkpoint*.pt
+ketab-ocr/
+models/.cache/

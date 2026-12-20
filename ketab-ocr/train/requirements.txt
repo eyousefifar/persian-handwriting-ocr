@@ -1,5 +1,0 @@
-ketab-ocr
-torch
-safetensors
-onnx
-onnxscript
